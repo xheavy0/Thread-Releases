@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "catalog": {
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace"
+    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -9,8 +14,8 @@
         "appUserModelId": "com.threadforge.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974.png",
-          "sha256": "caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf7951ff538cd9c6e81c6a216dee8f03707256d642b74ccdea1a75ecd4eb89bf.png",
+          "sha256": "cf7951ff538cd9c6e81c6a216dee8f03707256d642b74ccdea1a75ecd4eb89bf"
         },
         "name": "Threadforge",
         "description": "Code editor and workspace for AI agents.",
@@ -21,8 +26,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "dev.threadmap.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891.png",
-          "sha256": "9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0.png",
+          "sha256": "45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0"
         },
         "name": "ThreadMap",
         "description": "Local architecture maps, dependency graphs, and change tracking for your codebases.",
@@ -33,8 +38,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadnote.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/e6b13ab0b9e6208155c554f3621fe8e2dd52f084ae869f1802dd0d0e5fbadcec.png",
-          "sha256": "e6b13ab0b9e6208155c554f3621fe8e2dd52f084ae869f1802dd0d0e5fbadcec"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/242bd75b97cc94d7d73d2f0437913ea16ed2d4b2a3d2134acdded7c2290e50a4.png",
+          "sha256": "242bd75b97cc94d7d73d2f0437913ea16ed2d4b2a3d2134acdded7c2290e50a4"
         },
         "name": "Threadnote",
         "description": "Your notes, ideas, and personal knowledge space.",
@@ -44,8 +49,8 @@
         "repository": "xheavy0/Threadshot",
         "releaseRepository": "xheavy0/Thread-Releases",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16.png",
-          "sha256": "688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775.png",
+          "sha256": "ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775"
         },
         "name": "Threadshot",
         "description": "Capture your screen and annotate images.",
@@ -56,8 +61,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadstorage.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ce0d8471ba8be6a031daa6aaa16ee14bf2406a8030acb2707d4c77f12c33e282.png",
-          "sha256": "ce0d8471ba8be6a031daa6aaa16ee14bf2406a8030acb2707d4c77f12c33e282"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/baa75029abd1b839c91147eaea14a83eea697480971da1f65dea6d7d06aa7789.png",
+          "sha256": "baa75029abd1b839c91147eaea14a83eea697480971da1f65dea6d7d06aa7789"
         },
         "name": "ThreadStorage",
         "description": "Your files and cloud storage in one place.",
@@ -68,8 +73,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadforge.threadvoice",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee.png",
-          "sha256": "847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5700900739daa8ed0f32c75e79d404aa7c859b90882e47617c8116955f1de86a.png",
+          "sha256": "5700900739daa8ed0f32c75e79d404aa7c859b90882e47617c8116955f1de86a"
         },
         "name": "ThreadVoice",
         "description": "Voice-to-text dictation across Windows apps.",
@@ -93,8 +98,8 @@
         "appUserModelId": "com.threadcalendar.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a.png",
-          "sha256": "4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/e16168af44a7af7b4328103c1c0e0cc9a7b3cf780bb5f83aa42275ae5fe7e654.png",
+          "sha256": "e16168af44a7af7b4328103c1c0e0cc9a7b3cf780bb5f83aa42275ae5fe7e654"
         },
         "name": "Threadline",
         "description": "Calendar, precise project timelines, and reminders connected to ThreadNote.",
@@ -105,8 +110,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadaura.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9.png",
-          "sha256": "25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179.png",
+          "sha256": "aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179"
         },
         "name": "ThreadAura",
         "description": "Wallpapers, animations, and a scene editor.",
@@ -130,8 +135,8 @@
         "appUserModelId": "com.threaduninstal.desktop",
         "shortcutIcon": "assets/app.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/bc07608b9ad98459d4183f1b0a3553cc9b509f7637bc3154e02b1d467b5ee234.png",
-          "sha256": "bc07608b9ad98459d4183f1b0a3553cc9b509f7637bc3154e02b1d467b5ee234"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/60f11c41f3bec4064b6296c612942e2c076c7902e91ce211494dcb1a1dfe6545.png",
+          "sha256": "60f11c41f3bec4064b6296c612942e2c076c7902e91ce211494dcb1a1dfe6545"
         },
         "name": "Threaduninstal",
         "description": "Uninstall Windows apps, review leftovers, and restore cleanup backups.",
@@ -141,8 +146,8 @@
         "repository": "xheavy0/ThreadMail",
         "releaseRepository": "xheavy0/Thread-Releases",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3.png",
-          "sha256": "5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/84ba83871ac4426303c8f04a0c7d3f32361a3ca2a07937467e92e92f1848df34.png",
+          "sha256": "84ba83871ac4426303c8f04a0c7d3f32361a3ca2a07937467e92e92f1848df34"
         },
         "name": "ThreadMail",
         "description": "A unified inbox for managing your email.",
@@ -153,8 +158,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadplan.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693.png",
-          "sha256": "a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f2eeeb4b3390719dd9c007f802ed85cb6353530a5acfc85ab4ee27a3e89a703b.png",
+          "sha256": "f2eeeb4b3390719dd9c007f802ed85cb6353530a5acfc85ab4ee27a3e89a703b"
         },
         "name": "Threadplan",
         "description": "Tasks, habits, and plans for Windows and Android.",
@@ -213,8 +218,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadboard.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/6c348885ad8a440d48ed06c9993f39092ec13de729ae97620f027efc19d33c38.png",
-          "sha256": "6c348885ad8a440d48ed06c9993f39092ec13de729ae97620f027efc19d33c38"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62.png",
+          "sha256": "51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62"
         },
         "name": "ThreadBoard",
         "description": "A desktop GitHub client for repositories, pull requests, issues and Actions, with multiple accounts.",
@@ -274,8 +279,8 @@
         "appUserModelId": "com.threadagentflow.desktop",
         "shortcutIcon": "icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ff5ba24584372eee827a5f249a56d39ec33d003fb04488dd780d87a83f5a1987.png",
-          "sha256": "ff5ba24584372eee827a5f249a56d39ec33d003fb04488dd780d87a83f5a1987"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c.png",
+          "sha256": "2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c"
         },
         "name": "ThreadAgentFlow",
         "description": "Build visual workflows and chat with AI agents, tools and persistent memory.",
@@ -345,8 +350,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadplay.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6.png",
-          "sha256": "561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd.png",
+          "sha256": "8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd"
         },
         "name": "ThreadPlay",
         "description": "Skinnable local music player: tags, covers and synced lyrics, sound-reactive turntable, playlists and imports from YouTube, Spotify and Apple Music links.",
@@ -357,18 +362,13 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadgrab.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6.png",
-          "sha256": "746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe.png",
+          "sha256": "cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe"
         },
         "name": "ThreadGrab",
         "description": "Video and playlist downloader: YouTube, Vimeo and 1,800+ sites (or any page with a video) in the best quality, kept in a library that plays in VLC with one click.",
         "category": "desktop"
       }
-    ],
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace"
     ]
   },
   "releases": [
@@ -1122,36 +1122,36 @@
     },
     {
       "repository": "xheavy0/ThreadPlay",
-      "tag_name": "threadplay-v1.0.10",
-      "body": "# ThreadPlay 1.0.10\n\nThreadPlay 1.0.10 adds audiobooks, kept apart from your music, and uses less memory. It also brings a profile cover, a quicker library search, a compact Import page, and discography downloads that skip the albums you already have.\n\n## What's new in 1.0.10\n\n### Audiobooks\n\n- **A section of its own**, beside Podcasts in the menu. Books never show up in Songs, Artists, your listening stats, Wrapped or Last.fm.\n- **Three ways to add a book:**\n  - **Free audiobooks.** Search by title or author and download classics read by LibriVox volunteers (public domain), with their covers.\n  - **From a link.** A video, or a playlist of a book's chapters. The author and title come from the link, or you type them.\n  - **From this PC.** Pick a book's folder; the files stay where they are and leave your music library.\n- **Sorted by author**, or by title, recently added or recently listened, with a search box.\n- **Picks up where you left off**, a few seconds back so you hear the last words again. **Continue listening** shows the books you're in the middle of.\n- **Its own speed** (0.75× to 2×), separate from the music's.\n- Chapters play **in order** and stop at the end of the book. Shuffle, crossfade and autoplay don't touch them. You can mark a book as finished.\n\n### Uses less memory\n\n- **About a third less memory.** A minute after starting, ThreadPlay measured about 550 MB instead of 849 MB. Its graphics memory is capped at a size that's plenty for a music player.\n- When ThreadPlay is minimized or in the tray, it **gives memory back** to Windows.\n- **Milkdrop and the 3D visualizer** release their graphics memory when you close them. Before, every time you opened Milkdrop it stayed in memory.\n- Spinning records and moving backgrounds only take graphics memory **while music plays**.\n\n### Your profile\n\n- **Cover.** Put a wide picture at the top of your profile, and use **Adjust photo** to size it and move it into place.\n\n### Library\n\n- **Search Your Library.** The magnifier beside the sort button opens a small search window: playlists, artists and albums as you type. Use ↑ ↓ and Enter to open one.\n\n### Import\n\n- **Get discography from the artist page.** The button sits beside play and shuffle on every artist page, and in its **⋯** menu. It opens Import with that artist already searched.\n- **Albums you already have aren't ticked.** They're marked **In your library**, so a discography download only brings what's missing.\n- **A compact Import page.** The sources are one row of small chips, the link field is shorter, and the Spotify tip is one line that opens when you click it.\n\n### About the artist\n\n- **Change** on the right panel's **About the artist** card lets you:\n  - find a picture online\n  - switch to the next stage photo\n  - use the artist photo\n  - pick a file from your computer\n  - go back to the automatic picture\n\n### Fixes\n\n- **Long titles** on Home and your profile no longer cut off the bottom of letters such as g and y.\n\n## Install\n\nDownload **ThreadPlay-1.0.10-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
-      "published_at": "2026-11-29T18:17:33Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.0.10",
+      "tag_name": "threadplay-v1.1.0",
+      "body": "# ThreadPlay 1.1.0\n\nThreadPlay 1.1.0 shows a song's full name at any window size. It also imports Audiomack links, and the ThreadPlay phone app now sees more of your computer: its skin, lyrics, recent plays and play counts.\n\n## What's new in 1.1.0\n\n### Full song names\n\n- **Now Playing never cuts a name short.** In a half-screen window, or with the right panel open, a long name wraps onto a second line instead of ending in \"…\". Long names get a slightly smaller size so they take fewer lines.\n- **The record makes room.** It shrinks to fit the space left under a two- or three-line name. In a very short window it steps aside, so the name always shows in full.\n- **The right panel** shows the whole name too.\n\n### Import\n\n- **Audiomack links.** Paste a song, album or playlist link from audiomack.com. ThreadPlay reads the full track list, including long albums, then finds each song on YouTube Music like a Spotify import.\n- **Links from other sites** download from their own page. Before, they were mistaken for YouTube links and failed.\n- If a site doesn't offer a separate audio stream, ThreadPlay now **falls back to the best format it has**.\n\n### ThreadPlay on your phone\n\nThe phone app can now:\n\n- **follow the computer's skin**;\n- **show lyrics**, synced, with the timing you set for each song on the computer (Now Playing − / +);\n- **sort and group** by genre and year;\n- **list recent plays and play counts**.\n\nAudiobooks stay out of the phone's music library.\n\n## Install\n\nDownload **ThreadPlay-1.1.0-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
+      "published_at": "2026-11-30T10:09:57Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.1.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "size": 292,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.0.10/SHA256SUMS.txt",
-          "digest": "sha256:b29fc77088434e406f992de8e190d95375b794cd33f192e134cb247eeba6d980"
+          "size": 290,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.0/SHA256SUMS.txt",
+          "digest": "sha256:e05de593a945a10dbe7f0997205c031d991a2bc51febb875f6fe41c009d870f6"
         },
         {
-          "name": "ThreadPlay-1.0.10-win32-x64.zip",
-          "size": 5658069,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.0.10/ThreadPlay-1.0.10-win32-x64.zip",
-          "digest": "sha256:3d88b5d3f734b95f2d81c9f38abf481f6684f900fcafd30757b74bdd5308a9da"
+          "name": "ThreadPlay-1.1.0-win32-x64.zip",
+          "size": 5679066,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.0/ThreadPlay-1.1.0-win32-x64.zip",
+          "digest": "sha256:00e2c1886a978cf818a4d3ae8cb2feb6adec9c9d72d9155b535fe2d288d3d3c5"
         },
         {
-          "name": "ThreadPlay-1.0.10-windows-x64-setup.exe",
-          "size": 4470666,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.0.10/ThreadPlay-1.0.10-windows-x64-setup.exe",
-          "digest": "sha256:459c67acb9528b34ddf6755143836f48de184b567e7e3ab128f1d951e5fa29be"
+          "name": "ThreadPlay-1.1.0-windows-x64-setup.exe",
+          "size": 4485405,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.0/ThreadPlay-1.1.0-windows-x64-setup.exe",
+          "digest": "sha256:ab1acd7f82512425a1caeec791df8e6215add4d8f44a9317c4535ddaca1af307"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 315,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.0.10/toolbox-manifest.json",
-          "digest": "sha256:56e59d8a0ccc85379c9c165b8d9eeb00f6f0e9e2ca639e06f3b3953fbc827114"
+          "size": 314,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.0/toolbox-manifest.json",
+          "digest": "sha256:a02a9edfd3585f415ece7c92b444f84b5da9397817969898aa867c2b4f7afb9d"
         }
       ]
     },
