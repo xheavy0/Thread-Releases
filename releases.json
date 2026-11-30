@@ -1157,36 +1157,36 @@
     },
     {
       "repository": "xheavy0/ThreadGrab",
-      "tag_name": "threadgrab-v1.0.0",
-      "body": "# ThreadGrab 1.0.0\n\nThreadGrab downloads videos, playlists and channels in the best quality the site offers, keeps everything in one library, and plays any video in VLC with a single click.\n\n## Download\n\n- **YouTube, Vimeo and 1,800+ sites** through yt-dlp: X, Instagram, TikTok, Facebook, Twitch, Reddit, SoundCloud and more.\n- **Best quality by default**: the best video and audio streams are merged by ffmpeg (4K / 8K, 60 fps, HDR when the site has it). You can cap the resolution (2160p … 480p), choose MP4 or MKV, prefer H.264 for compatibility, embed subtitles, or take audio only (original or MP3).\n- **Playlists and channels**: tick the videos you want. Each playlist gets its own folder with numbered files. Videos already in your library are left unticked, so **Check for new videos** fetches only what was added since.\n- **Vimeo without an account**: vimeo.com videos, showcases, albums and channels are read through Vimeo's embed player, up to 4K.\n- **Any page with a video on it**: when a site isn't supported, **Find the video on the page** opens it in a ThreadGrab window. That window catches the streams the page plays (HLS, DASH, MP4/WebM files, embedded YouTube, Vimeo and Dailymotion players) and lists them for download. Pop-ups are blocked.\n- **Sites behind bot checks** are retried automatically while posing as Chrome.\n\n## Library and playback\n\n- Covers, search, filters (videos, audio, outside playlists) and sorting. Playlists appear in the sidebar.\n- **One click plays in VLC.** **Play all** opens the list as a VLC playlist.\n- Show in folder, open the original page, download again, or delete (files go to the Recycle Bin).\n\n## Queue\n\n- Two downloads at a time by default.\n- Pause and resume: partial files continue where they stopped.\n- Cancel cleans up partial files.\n- Progress on the taskbar button, and a notification when a download finishes in the background.\n\n## Notes\n\n- On first start ThreadGrab downloads yt-dlp (~24 MB) and yt-dlp's ffmpeg build (~90 MB) into `%LOCALAPPDATA%\\com.threadgrab.app\\tools`. yt-dlp updates itself every two days.\n- YouTube needs a JavaScript runtime to offer every format. ThreadGrab uses Node.js or Deno when one is installed.\n- DRM-protected services (Netflix, Disney+, Spotify, …) cannot be downloaded.\n",
-      "published_at": "2026-11-30T07:39:23Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadgrab-v1.0.0",
+      "tag_name": "threadgrab-v1.1.0",
+      "body": "# ThreadGrab 1.1.0\n\nThreadGrab now speaks Georgian.\n\n## Georgian interface (ქართული)\n\n- Pick **English** or **ქართული** on the welcome screen, or later under **Settings → Language**. **Automatic** follows the main Windows display language.\n- Every screen is translated: downloads, library, playlists, settings, *Find the video on the page*, menus and dialogs.\n- Download progress, error messages and the \"download finished\" notification are shown in the chosen language too.\n- Georgian text uses Noto Sans Georgian, bundled with the app, so it looks the same on every PC.\n\n## Smaller fixes\n\n- The playlist page buttons wrap instead of running off the edge in narrow windows.\n- Settings shows the app version.\n\n## Notes\n\n- Your settings, library and download list carry over from 1.0.0. The language starts on **Automatic**.\n- On first start ThreadGrab downloads yt-dlp (~24 MB) and yt-dlp's ffmpeg build (~90 MB) into `%LOCALAPPDATA%\\com.threadgrab.app\\tools`. yt-dlp updates itself every two days.\n- DRM-protected services (Netflix, Disney+, Spotify, …) cannot be downloaded.\n",
+      "published_at": "2026-11-30T17:34:03Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadgrab-v1.1.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 290,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.0.0/SHA256SUMS.txt",
-          "digest": "sha256:1d121fe2d4903934cb9f3609b57e84023298210ae3f432acf34826fe8d79d720"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.1.0/SHA256SUMS.txt",
+          "digest": "sha256:7b8503d33ee2b128f0f3f49242f81d7b74eee2896dbe5f8492cfc325064aa88a"
         },
         {
-          "name": "ThreadGrab-1.0.0-win32-x64.zip",
-          "size": 4050581,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.0.0/ThreadGrab-1.0.0-win32-x64.zip",
-          "digest": "sha256:8c681481d448813e3dd6850e2db842d79eab6784b9449ee8150707e457cbfe8b"
+          "name": "ThreadGrab-1.1.0-win32-x64.zip",
+          "size": 4172593,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.1.0/ThreadGrab-1.1.0-win32-x64.zip",
+          "digest": "sha256:affb1055b566762407b657959c735c8873e04ada12592110b18a2853eccc8b53"
         },
         {
-          "name": "ThreadGrab-1.0.0-windows-x64-setup.exe",
-          "size": 3136735,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.0.0/ThreadGrab-1.0.0-windows-x64-setup.exe",
-          "digest": "sha256:e3cea67b86fb22afd6a938ca96e9a9427d782b93625c8003ffa194e1200bc44e"
+          "name": "ThreadGrab-1.1.0-windows-x64-setup.exe",
+          "size": 3258838,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.1.0/ThreadGrab-1.1.0-windows-x64-setup.exe",
+          "digest": "sha256:f3f4cde05469df858f176eb69d5f2c949f52bf7d48bdda80f7acf56bb10fc769"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 450,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.0.0/toolbox-manifest.json",
-          "digest": "sha256:bd37ad43301f63ef0e6b64f1123a32d149fd0c3424c74e7a1cfef8b723fc82f1"
+          "size": 472,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadgrab-v1.1.0/toolbox-manifest.json",
+          "digest": "sha256:4f127e9f33793452be071920c6b3846a5b09762ac1133d0236e4266c9d2c6fbe"
         }
       ]
     }
