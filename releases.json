@@ -1122,36 +1122,36 @@
     },
     {
       "repository": "xheavy0/ThreadPlay",
-      "tag_name": "threadplay-v1.1.1",
-      "body": "# ThreadPlay 1.1.1\n\nThreadPlay 1.1.1 makes big downloads, such as a whole discography, finish instead of failing song after song. When something does fail, it says why and lets you try again with one click.\n\n## What's new in 1.1.1\n\n### Downloads that finish\n\n- **A gentler pace.** Searches and downloads now share one limit of three at a time. A whole discography used to send so many requests at once that YouTube blocked the PC for a while.\n- **Waits out YouTube's break.** When YouTube asks for a pause (\"confirm you're not a bot\"), every download stops for a few minutes and then carries on by itself. The download list shows how long is left. Pauses get longer if YouTube keeps asking (2, 5, 15 and 30 minutes). A song is skipped only after three pauses.\n- **Premium quality doesn't break downloads.** If ThreadPlay can't read your browser's YouTube sign-in, it downloads in normal quality instead of failing every song, and tells you once. Chrome and Edge lock their sign-in while they're open, so Firefox is the one to pick for YouTube Premium quality.\n\n### When a download fails\n\n- **The real reason.** You see what YouTube said, for example \"This video is unavailable\", instead of a general \"Nothing could be downloaded\".\n- **Try again** on a failed download.\n- **Try N again** on a finished one that skipped some songs. Only those songs are fetched, and they join the same playlist.\n- **Try all again** at the top of the list when several downloads failed.\n\n### Library\n\n- **Search in Your Library** stays inside the library panel. It takes the panel's width, even when the panel is narrow, and follows the panel when you resize it.\n\n## Install\n\nDownload **ThreadPlay-1.1.1-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
-      "published_at": "2026-11-30T16:36:03Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.1.1",
+      "tag_name": "threadplay-v1.1.2",
+      "body": "# ThreadPlay 1.1.2\n\nThreadPlay 1.1.2 gives downloaded albums proper folder names, keeps your library together when a folder is renamed, and tidies the Artists page in narrow windows.\n\n## What's new in 1.1.2\n\n### Folder names\n\n- **Names keep their look.** An album such as \"The Early Years 1970: Devi/ation\" now gets the folder \"The Early Years 1970 - Devi∕ation\". Windows doesn't allow `/` or `:` in a folder name, and ThreadPlay used to replace them with spaces (\"Devi ation\"). Now a slash becomes a look-alike slash, a colon becomes a dash, and spaces don't double up.\n- **No empty folders.** If no song of an album downloads, its folder is removed again instead of being left empty.\n- **Earlier downloads are still found.** Songs and folders saved under the old names are reused, so nothing is downloaded twice.\n\n### Library\n\n- **Renamed folders don't lose songs.** If you rename a folder and only its punctuation changes (for example \"8 18\" to \"8-18\"), the next scan finds its songs again. Their playlists, likes and play counts go with them. Before, a song that also existed in another folder under the same file name could end up marked as missing.\n\n### Artists page\n\n- **The search box stays beside the sort buttons.** In a narrower window it gets smaller instead of dropping onto a line of its own on the right. When there's really no room, it takes a full-width row under the buttons.\n\n## Install\n\nDownload **ThreadPlay-1.1.2-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
+      "published_at": "2026-11-30T17:43:05Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.1.2",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 290,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.1/SHA256SUMS.txt",
-          "digest": "sha256:382f7af5e5da9c0d9689d3d46f36127142aac4a9624b78496034991137c6e920"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.2/SHA256SUMS.txt",
+          "digest": "sha256:8f7105ec2da339abd5dc3d6086143a5a6043ef4c08d37d2433afc1fcd3328646"
         },
         {
-          "name": "ThreadPlay-1.1.1-win32-x64.zip",
-          "size": 5688137,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.1/ThreadPlay-1.1.1-win32-x64.zip",
-          "digest": "sha256:7dfa4b9a8943b5451a70d2b26d1031f41e99ab52a53e21fc73a74290e7a3cb16"
+          "name": "ThreadPlay-1.1.2-win32-x64.zip",
+          "size": 5689214,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.2/ThreadPlay-1.1.2-win32-x64.zip",
+          "digest": "sha256:ff3f34bf814c87ac3a9421c1be914cdcdd223cd7f8e7c1185699b0e289b06d1c"
         },
         {
-          "name": "ThreadPlay-1.1.1-windows-x64-setup.exe",
-          "size": 4492508,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.1/ThreadPlay-1.1.1-windows-x64-setup.exe",
-          "digest": "sha256:ad734e3e64b51e440e0eee8b38f86d3c28e4fc391b3602bbd9b2926a3fdd653e"
+          "name": "ThreadPlay-1.1.2-windows-x64-setup.exe",
+          "size": 4493282,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.2/ThreadPlay-1.1.2-windows-x64-setup.exe",
+          "digest": "sha256:f9b92ec7cbc11f4556151d8a1b367e1d700d3e40126f1eee9454505f3eacd2fe"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 314,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.1/toolbox-manifest.json",
-          "digest": "sha256:99dd7077ef9f4bc2210bd42724e0d5fef69d6e6911517f2ac8ed5e27e9819a4e"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.2/toolbox-manifest.json",
+          "digest": "sha256:21a0233fc7ec082a19a54a09f582efd4c0fed15afc5d3775f3c484abf1bb0a21"
         }
       ]
     },
