@@ -349,6 +349,18 @@
       "name": "ThreadPlay",
       "description": "Skinnable local music player: tags, covers and synced lyrics, sound-reactive turntable, playlists and imports from YouTube, Spotify and Apple Music links.",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadGrab",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "com.threadgrab.app",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6.png",
+        "sha256": "746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6"
+      },
+      "name": "ThreadGrab",
+      "description": "Video and playlist downloader: YouTube, Vimeo and 1,800+ sites (or any page with a video) in the best quality, kept in a library that plays in VLC with one click.",
+      "category": "desktop"
     }
   ],
   "excludedRepositories": [
