@@ -335,7 +335,7 @@
         "sha256": "1ca0614c5233788b6d98a5259e43633886d207a29832da799faa40b0b10da488"
       },
       "name": "ThreadDock",
-      "description": "A widget dock for Windows 11 (Tauri + React)",
+      "description": "Widget dock for Windows 11: 125 live widgets (AI limits, system, weather, music, GitHub, home network and more), the open and pinned apps of every monitor, and Clawd typing while Claude Code works.",
       "category": "desktop"
     },
     {
