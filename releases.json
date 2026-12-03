@@ -626,36 +626,36 @@
     },
     {
       "repository": "xheavy0/ThreadAccount",
-      "tag_name": "threadaccount-v0.5.3",
-      "body": "ThreadAccount 0.5.3 დამოკიდებულებების უსაფრთხოების განახლებაა: lockfile-ში `rustls-webpki` 0.103.15-დან 0.103.16-ზე გადადის (RUSTSEC-2026-0382). ThreadAccount ამ crate-ს არ აკავშირებს (`reqwest` `native-tls`-ით მუშაობს), ამიტომ აპის ქცევა არ იცვლება — ეს ვერსია დამოკიდებულებების სკანერს სუფთას ხდის.\n\n- `src-tauri/Cargo.lock`: `rustls-webpki` 0.103.15 → 0.103.16. აპის ფუნქციები, მონაცემები და ინტერფეისი უცვლელია.\n\nინსტალერი: `npm.cmd run dist` → `release/ThreadAccount-0.5.3-Setup.exe` (მიმდინარე მომხმარებლისთვის, `%LOCALAPPDATA%\\ThreadAccount`).\n\nშემოწმება: 67 JavaScript და 29 Rust ტესტი, 35 ბრაუზერის და 15 Dashboard სცენარი. Desktop smoke ტესტი ამ ვერსიაზე არ გაშვებულა.\n",
-      "published_at": "2026-10-22T19:43:03Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadaccount-v0.5.3",
+      "tag_name": "threadaccount-v0.5.4",
+      "body": "ThreadAccount 0.5.4 CLI-ზე მიბმულ ანგარიშებს აღარ წყვეტს, Cursor-ს Grok-ით ცვლის და Anthropic/OpenAI API-ის ხარჯის თვალყურის დევნებას ამატებს.\n\n- **კავშირი აღარ წყდება**: Codex/Claude CLI პროფილზე მიბმული ანგარიში CLI-ის საკუთარ განახლებებს მიჰყვება და ძველ ასლს აღარ იყენებს; ვადაგასულ Codex-ის ავტორიზაციას ოფიციალური CLI პროფილშივე ანახლებს. refresh token აპში არ კოპირდება, ამიტომ CLI სისტემიდან აღარ გამოდის. განახლებული ავტორიზაცია ინახება მაშინაც, როცა მომდევნო მოთხოვნა ვერ შესრულდა ან ანგარიში ამასობაში შეიცვალა. Claude „sign-in expired“-ს მხოლოდ უარყოფილ ავტორიზაციაზე აჩვენებს; ქსელის შეცდომა და 429 ავტომატურად მეორდება. ავტომატური განახლება შეცდომიან ანგარიშს თანდათან უფრო იშვიათად ამოწმებს (მაქსიმუმ 30 წუთში ერთხელ).\n- **Grok (ყოფილი Cursor)**: `grok login`-ის შემდეგ აპი ავტორიზაციას `~/.grok/auth.json`-დან (ან `GROK_HOME`-დან) კითხულობს. Cursor-ის ანგარიშით შესული Grok-ისთვის კვირის ან თვის included usage და გეგმა Cursor-ის dashboard-იდან მოდის, xAI-ის ანგარიშით შესულისთვის — კრედიტები Grok CLI-ის billing-იდან. refresh token არ ინახება; აპი CLI-ის უახლეს ავტორიზაციას მიჰყვება. ძველი Cursor-ის სტრიქონები ისტორიითურთ ავტომატურად Grok-ად გადადის.\n- **API spend** (`#spend`): Settings → API spend → **Add Admin key** (Anthropic `sk-ant-admin…`, OpenAI `sk-admin-…`). გვერდი აჩვენებს ამ თვის, ბოლო 30 დღის და გუშინდელ ხარჯს, თვის ბოლოს მოსალოდნელ ხარჯს, 31 დღის გრაფიკს, ხარჯს მოდელების მიხედვით და არჩევით თვის ბიუჯეტს. გასაღები შენახვამდე მოწმდება, დაშიფრულად ინახება `api-spend.json`-ში და ინტერფეისი მხოლოდ მის ბოლო 4 სიმბოლოს ხედავს. ავტომატური განახლებისას ხარჯი საათში ერთხელ ახლდება.\n- ანგარიშის დამატება Settings-შია.\n\nინსტალერი: `npm.cmd run dist` → `release/ThreadAccount-0.5.4-Setup.exe` (მიმდინარე მომხმარებლისთვის, `%LOCALAPPDATA%\\ThreadAccount`).\n\nშემოწმება: 67 JavaScript და 41 Rust ტესტი, 36 ბრაუზერის და 15 Dashboard სცენარი, 11 desktop smoke სცენარი აწყობილ 0.5.4 exe-ზე.\n",
+      "published_at": "2026-12-03T15:56:05Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadaccount-v0.5.4",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 284,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.3/SHA256SUMS.txt",
-          "digest": "sha256:3c98501347a073030c7a58a1576d65d3ac981047bda4c4ab9d82486095136430"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.4/SHA256SUMS.txt",
+          "digest": "sha256:607fd79df56756e86e7f544a39b6515c35cdfea3b944c7da452b676c1fce9ac3"
         },
         {
-          "name": "ThreadAccount-0.5.3-Setup.exe",
-          "size": 3753720,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.3/ThreadAccount-0.5.3-Setup.exe",
-          "digest": "sha256:3e7013a24f2901ebda20b179d22bcf75d57a674fc7a3b960bde24a78638e636e"
+          "name": "ThreadAccount-0.5.4-Setup.exe",
+          "size": 3855217,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.4/ThreadAccount-0.5.4-Setup.exe",
+          "digest": "sha256:4be45d9592d11b1391d9d57694728f077e12dd63afcdeed5d495e66cd23bfbc6"
         },
         {
-          "name": "ThreadAccount-0.5.3-win32-x64.zip",
-          "size": 4851671,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.3/ThreadAccount-0.5.3-win32-x64.zip",
-          "digest": "sha256:be8d6eeaab875eeb3195f2270c93cc0a5f305574842011b3665f64b8157f1181"
+          "name": "ThreadAccount-0.5.4-win32-x64.zip",
+          "size": 5000642,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.4/ThreadAccount-0.5.4-win32-x64.zip",
+          "digest": "sha256:6b0979e2affba767e702bc76f481289d518e77ab1e9b995dd07bc945bc18550d"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 383,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.3/toolbox-manifest.json",
-          "digest": "sha256:4670130943efad09eff94c33b45fbaa4e15ed306b13803a397e52f2013afbde9"
+          "size": 392,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.4/toolbox-manifest.json",
+          "digest": "sha256:b2df0f7c6b5e007203f9d53f0aef5a474bca7ee8e3f0fa0c53a35fd4673ce298"
         }
       ]
     },
