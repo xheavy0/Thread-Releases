@@ -1157,36 +1157,36 @@
     },
     {
       "repository": "xheavy0/ThreadPlay",
-      "tag_name": "threadplay-v1.1.6",
-      "body": "# ThreadPlay 1.1.6\n\nThreadPlay 1.1.6 gets YouTube Premium downloads working again. Your download list now survives a restart, songs filed under Unknown artist can be fixed in one go, and live versions no longer land on the studio album.\n\n## Downloads\n\n- **YouTube Premium quality works again.** Downloads that use your browser's YouTube sign-in failed with \"Requested format is not available\". ThreadPlay now gives yt-dlp a JavaScript runtime (Node, when installed) to solve YouTube's challenge, so Premium songs come in at 256 kbps. If YouTube still gives no audio with the sign-in, the song downloads without it in normal quality, with a note saying so.\n- **The download list survives a restart.** Downloads that were waiting or running carry on by themselves after ThreadPlay starts again. Songs that are already on disk aren't fetched again.\n- **Failed downloads stay until you remove them.** A failed download, or the songs a finished one skipped, stays on the Import page with Try again, and comes back after a restart. Each row has its own ✕, and \"Clear finished\" only clears the downloads that came in fully.\n- **Live versions get their own album.** A live, acoustic or remixed recording is no longer filed on the studio album of the same song. For example, \"'PARADISE' (Live From Germany)\" used to be filed under \"Paradise\".\n\n## Library\n\n- **Give songs their artist.** Songs whose artist is only in the title (\"Queen - Bohemian Rhapsody\") sit under Unknown artist. Settings → Library → \"Give N songs their artist\" writes the artist into each file and keeps the rest as the title, so they join their artist's page and albums. It only does this when the artist matches the band folder the song is in, or a band you already have.\n\n## Home\n\n- **The turntable in narrow windows.** With a narrow main panel, Home's record now comes half out of the cover, as if out of its sleeve, with its label showing.\n\n## Install\n\nDownload **ThreadPlay-1.1.6-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
-      "published_at": "2026-12-02T21:01:16Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.1.6",
+      "tag_name": "threadplay-v1.1.7",
+      "body": "# ThreadPlay 1.1.7\n\nThreadPlay 1.1.7 makes album sorting trustworthy. It no longer swaps a band for another band's song of the same name, keeps live and studio recordings apart, and brings the ThreadPlay logo back to the taskbar.\n\n## Fixed\n\n- **A band is never swapped for another.** When an album couldn't be found under a song's own artist, ThreadPlay used to search by title and length alone. For a common title like Architects' \"Doomsday\", that could find another band's song, and \"Fix albums\" then wrote that band's name, album and cover into the file, and its lyrics followed. Now that only happens when the artist is unknown or a YouTube channel name, never for a real band, and \"Fix albums\" never renames an artist you have other songs of.\n- **Music videos find their album.** A video often runs longer than the album track. The same artist and title are now matched at any length, so \"Doomsday\" lands in \"Holy Hell\".\n- **Live and studio stay apart, both ways.** A live, acoustic or remixed recording only matches a release of that version, and a studio song never lands on a live album. Previously Green Day's \"American Idiot\" could end up on \"Live 8\", and a live Linkin Park song on another concert's album.\n- **The taskbar logo is back.** The skin-coloured icon from 1.1.5 showed as a blank page on the taskbar. Its small sizes are now in the format Windows reads there, and each new icon gets a fresh taskbar identity, so Windows can't keep showing an old one.\n\n## Install\n\nDownload **ThreadPlay-1.1.7-windows-x64-setup.exe** and run it. It updates an existing installation and keeps your library and settings.\n",
+      "published_at": "2026-12-03T08:37:06Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplay-v1.1.7",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 290,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.6/SHA256SUMS.txt",
-          "digest": "sha256:4ef5373f4afaf02a0fac54966a9b0cb65114024d31eb033ca9f17b601a9ff3a1"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.7/SHA256SUMS.txt",
+          "digest": "sha256:d1dde74989d548af2092b7dc73c912992dfcab86a7a18247689855e3dc802461"
         },
         {
-          "name": "ThreadPlay-1.1.6-win32-x64.zip",
-          "size": 6264940,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.6/ThreadPlay-1.1.6-win32-x64.zip",
-          "digest": "sha256:3919aafcab2ac5217dc95d21deb3b66d078cf6b8fc95eb5eae711bad468e17fe"
+          "name": "ThreadPlay-1.1.7-win32-x64.zip",
+          "size": 6266471,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.7/ThreadPlay-1.1.7-win32-x64.zip",
+          "digest": "sha256:68cd4fe4b6a1f2edeb76581619a11deb37c52ebd9a5271ea7c53585f9bcd32ea"
         },
         {
-          "name": "ThreadPlay-1.1.6-windows-x64-setup.exe",
-          "size": 4934264,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.6/ThreadPlay-1.1.6-windows-x64-setup.exe",
-          "digest": "sha256:c596197578a398e5e6691e829b0f02cc6c8b799431af290297e0966c08996a15"
+          "name": "ThreadPlay-1.1.7-windows-x64-setup.exe",
+          "size": 4937065,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.7/ThreadPlay-1.1.7-windows-x64-setup.exe",
+          "digest": "sha256:d946d9a1f254cd337f67c8fd35562cfd698f75ccccdbb18a2ae2f91510f88ec4"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 314,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.6/toolbox-manifest.json",
-          "digest": "sha256:202105efaa89f2fff3a692c2cd9e9473e31b420122df7e297edf977545d719e6"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplay-v1.1.7/toolbox-manifest.json",
+          "digest": "sha256:e8d0f1484290cc00bc42d3e7d7f94aa473dfa8d0f895defe4e6df69dab9d1dc9"
         }
       ]
     },
