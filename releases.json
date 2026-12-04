@@ -1,11 +1,6 @@
 {
   "schemaVersion": 1,
   "catalog": {
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace"
-    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -380,7 +375,24 @@
         "name": "Thread3D",
         "description": "Local 3D asset browser: your models, PBR materials, HDRIs and textures with previews, imported with one click into Blender, Cinema 4D, Houdini, Maya, 3ds Max, Unreal Engine and Substance Painter, plus Forge, an AI chat next to your 3D apps.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/ThreadStudio",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "studio.thread.gameworkspace",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/96f14e389be97a5d1984781944f6bb06f7bb42a87c1aa3ea3722b455e5365fc9.png",
+          "sha256": "96f14e389be97a5d1984781944f6bb06f7bb42a87c1aa3ea3722b455e5365fc9"
+        },
+        "name": "ThreadStudio",
+        "description": "Game development workspace with project boards, workflows, and agent terminals.",
+        "category": "desktop"
       }
+    ],
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace"
     ]
   },
   "releases": [
