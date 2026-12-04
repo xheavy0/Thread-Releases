@@ -1239,36 +1239,36 @@
     },
     {
       "repository": "xheavy0/Thread3D",
-      "tag_name": "thread3d-v0.1.0",
-      "body": "First release of Thread3D, a local 3D asset browser for Windows.\n\n**Your library**\n- Point it at your folders: it finds models, PBR material sets, HDRIs and textures (Substance .sbsar too) and keeps watching them for changes.\n- Previews for models (GLB, glTF, FBX, OBJ, USD and more), HDRIs, and materials rendered on a sphere or one of nine preview objects (Settings > Material previews).\n- Tags, bookmarks, favorites, search, and a detail panel with every map of a material.\n\n**Into your 3D app**\n- One-click import into Blender, Cinema 4D, Houdini, Maya, 3ds Max, Unreal Engine and Substance Painter through small bridge plugins that Thread3D installs for you, or drag assets straight in.\n\n**Forge**\n- An AI chat window next to your 3D apps: it sees what is selected, places cameras on parts, renders frames and changes the scene (Claude Code through MCP).\n\n**Notes**\n- Windows 10/11 x64. Your library index and previews stay on this PC, in AppData.\n- The USD Shader Ball preview object is by Chris Rydalch, André Mazzone, Thomas Anagnostou and Eric Chadwick (KhronosGroup glTF Sample Assets), CC BY 4.0.\n",
-      "published_at": "2026-12-04T07:58:01Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.0",
+      "tag_name": "thread3d-v0.1.1",
+      "body": "**High and Low poly versions share one card**\n- Packs that ship every model twice (name_high.fbx and name_low.fbx, as in GSG's Happy Toolbox) now show one card per model, marked \"High / Low\".\n- The side panel has a Version switch with both sizes. Import, drag, the file format list and the 3D preview follow the version you pick. The card's own Import button takes High.\n- Pairs that the pack named a little differently (\"Soap Dispenser High\" with \"Soap Low\") are found too. A folder that holds only one version shows that version on its own.\n- Bookmarks, tags and thumbnails stay where they were.\n",
+      "published_at": "2026-12-04T09:44:42Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 286,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.0/SHA256SUMS.txt",
-          "digest": "sha256:577953213ec49d6725f708bd04724ae9ebaa67ca0ecd4f9531c7f9dccb3919ca"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/SHA256SUMS.txt",
+          "digest": "sha256:fc4e2929e4287763da62d98325cf6a9cc1f2beef82d225a6cfe562ae1354162b"
         },
         {
-          "name": "Thread3D-0.1.0-win32-x64.zip",
-          "size": 13482729,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.0/Thread3D-0.1.0-win32-x64.zip",
-          "digest": "sha256:4637e15d5940ab2424ffac65d980f6b6a08a8b1c381d11ebe1d85848ca2d8389"
+          "name": "Thread3D-0.1.1-win32-x64.zip",
+          "size": 13483711,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/Thread3D-0.1.1-win32-x64.zip",
+          "digest": "sha256:c3688eab7218b555c05550e8b04f2ed55f02ab30a490361ac12af65bd198c00d"
         },
         {
-          "name": "Thread3D-0.1.0-windows-x64-setup.exe",
-          "size": 11692484,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.0/Thread3D-0.1.0-windows-x64-setup.exe",
-          "digest": "sha256:c579925998b39e48e2551d3b1bb26d7d8baeb1a5acadfc00bee747058af9aa0a"
+          "name": "Thread3D-0.1.1-windows-x64-setup.exe",
+          "size": 11692788,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/Thread3D-0.1.1-windows-x64-setup.exe",
+          "digest": "sha256:699a35f9db677314e3a650ad672067847388809a4d08b184e8276c57a17db9d7"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 302,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.0/toolbox-manifest.json",
-          "digest": "sha256:4593b1662b7b595094a0083b5e04aa7ccdd62a5f926dab94560b0b54e1c6745b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/toolbox-manifest.json",
+          "digest": "sha256:391330ffd6f4cd034f97e3b479dad98340fa0388c910719a3db846c6e9e56a96"
         }
       ]
     }
