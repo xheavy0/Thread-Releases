@@ -363,6 +363,18 @@
         "name": "ThreadGrab",
         "description": "Video and playlist downloader: YouTube, Vimeo and 1,800+ sites (or any page with a video) in the best quality, kept in a library that plays in VLC with one click.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/Thread3D",
+        "name": "Thread3D",
+        "appUserModelId": "app.thread3d.desktop",
+        "category": "desktop",
+        "description": "Local 3D asset browser: your models, PBR materials, HDRIs and textures with previews, imported with one click into Blender, Cinema 4D, Houdini, Maya, 3ds Max, Unreal Engine and Substance Painter, plus Forge, an AI chat next to your 3D apps.",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97.png",
+          "sha256": "b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97"
+        }
       }
     ],
     "excludedRepositories": [
