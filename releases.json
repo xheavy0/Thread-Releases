@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "catalog": {
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace"
+    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -388,11 +393,6 @@
         "description": "Game development workspace with project boards, workflows, and agent terminals.",
         "category": "desktop"
       }
-    ],
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace"
     ]
   },
   "releases": [
@@ -1281,6 +1281,35 @@
           "size": 302,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/toolbox-manifest.json",
           "digest": "sha256:391330ffd6f4cd034f97e3b479dad98340fa0388c910719a3db846c6e9e56a96"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/ThreadStudio",
+      "tag_name": "threadstudio-v0.3.0",
+      "body": "Windows x64 installer. Includes the game board, 20 game development workflows, agent terminals and workspace tools.",
+      "published_at": "2026-12-04T09:56:43Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadstudio-v0.3.0",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "ThreadStudio-0.3.0-win32-x64.zip",
+          "size": 80633635,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstudio-v0.3.0/ThreadStudio-0.3.0-win32-x64.zip",
+          "digest": "sha256:d4ae5fac4e86bbb107495739f95c65369466d7761ac784f1e1662e962504dc75"
+        },
+        {
+          "name": "ThreadStudio_0.3.0_x64-setup.exe",
+          "size": 77853850,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstudio-v0.3.0/ThreadStudio_0.3.0_x64-setup.exe",
+          "digest": "sha256:487c7bc63cb0cd190251ab51a9ed62e666709ae194610620cd82e39783fe93f7"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 371,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstudio-v0.3.0/toolbox-manifest.json",
+          "digest": "sha256:cb8c580331cdd776c9f3ed0d286c951d23fdf6bf6264bea2234c662162d4be70"
         }
       ]
     }
