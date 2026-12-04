@@ -1251,36 +1251,36 @@
     },
     {
       "repository": "xheavy0/Thread3D",
-      "tag_name": "thread3d-v0.1.1",
-      "body": "**High and Low poly versions share one card**\n- Packs that ship every model twice (name_high.fbx and name_low.fbx, as in GSG's Happy Toolbox) now show one card per model, marked \"High / Low\".\n- The side panel has a Version switch with both sizes. Import, drag, the file format list and the 3D preview follow the version you pick. The card's own Import button takes High.\n- Pairs that the pack named a little differently (\"Soap Dispenser High\" with \"Soap Low\") are found too. A folder that holds only one version shows that version on its own.\n- Bookmarks, tags and thumbnails stay where they were.\n",
-      "published_at": "2026-12-04T09:44:42Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.1",
+      "tag_name": "thread3d-v0.1.2",
+      "body": "**Rescan button**\n- The refresh icon at the bottom of the sidebar now spins while your libraries are being scanned, including scans Thread3D starts on its own when files change.\n- It starts turning the moment you click it and finishes its turn when the scan is done.\n",
+      "published_at": "2026-12-04T10:03:05Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.2",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 286,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/SHA256SUMS.txt",
-          "digest": "sha256:fc4e2929e4287763da62d98325cf6a9cc1f2beef82d225a6cfe562ae1354162b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.2/SHA256SUMS.txt",
+          "digest": "sha256:6e3bef846701458785486b789b91ea283181fcca051ef093f6377260c7e113c0"
         },
         {
-          "name": "Thread3D-0.1.1-win32-x64.zip",
-          "size": 13483711,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/Thread3D-0.1.1-win32-x64.zip",
-          "digest": "sha256:c3688eab7218b555c05550e8b04f2ed55f02ab30a490361ac12af65bd198c00d"
+          "name": "Thread3D-0.1.2-win32-x64.zip",
+          "size": 13485489,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.2/Thread3D-0.1.2-win32-x64.zip",
+          "digest": "sha256:52191827171929327f6f9d3e76b67f781c3a19f3398c16668c7a860ce0b4e758"
         },
         {
-          "name": "Thread3D-0.1.1-windows-x64-setup.exe",
-          "size": 11692788,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/Thread3D-0.1.1-windows-x64-setup.exe",
-          "digest": "sha256:699a35f9db677314e3a650ad672067847388809a4d08b184e8276c57a17db9d7"
+          "name": "Thread3D-0.1.2-windows-x64-setup.exe",
+          "size": 11692309,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.2/Thread3D-0.1.2-windows-x64-setup.exe",
+          "digest": "sha256:08a791c4c46d07c8a6dda28ec3870d82022182791c4d602b209821e8b477b32e"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 302,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:391330ffd6f4cd034f97e3b479dad98340fa0388c910719a3db846c6e9e56a96"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.2/toolbox-manifest.json",
+          "digest": "sha256:8d1342ac91bb97f72678e59e1068de34f95df0ba1a6687b904b6e205a48bc87b"
         }
       ]
     },
