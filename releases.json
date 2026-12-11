@@ -398,36 +398,54 @@
   "releases": [
     {
       "repository": "xheavy0/Threadforge",
-      "tag_name": "threadforge-v2.3.0",
-      "body": "# ThreadCode 2.3.0\n\nThe first public 2.x release (ThreadForge 2, now ThreadCode): a desktop app for coding agents — Claude Code, Codex, Gemini CLI and API connections — laid out like the Claude Code desktop app's Code tab.\n\n## Highlights\n\n- **Sessions like Claude Code's**: steer a running turn, deny with a reason, retry, quick replies, chapters, a message rail for long chats, task list cards, \"Changed N files\" with Undo, right-click file menus.\n- **Composer**: add files, photos or folders (`--add-dir`), slash commands, Plugins › with creative apps' MCP servers (Thread3D Forge, Blender, Cinema 4D, Unreal Engine, Maya, Tripo, Roblox Studio).\n- **Plugins page**: your plugins, a marketplace, a plugin's own page with Overview and Files, and every skill from Claude Code and Codex with switches for which agent uses it.\n- **Artifacts**: a built-in artifacts MCP server with versions, an Artifacts page and pane.\n- **Voice**: dictation in the composer and a voice assistant that talks with you and acts in the app.\n- **Browser pane**: dev servers from `.claude/launch.json`, select and annotate the page, background tasks.\n- **Changes pane**: Claude's file list with inline diffs; branch menu with new branches and worktrees.\n- **Models**: names as Claude shows them, new models found automatically (Gemini CLI too), Ultracode, Claude's permission menu.\n- **Projects**: Claude-style projects with instructions; folders with icons (Phosphor, Lucide, Tabler), colours and more source folders.\n- **Settings** in Codex's style: appearance themes, plan usage history, notifications, data.\n\n## Install\n\nRun `ThreadForge.2_2.3.0_x64-setup.exe` (installs for the current user). Installed 2.x builds update themselves from `threadforge2-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-11T18:49:58Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadforge-v2.3.0",
+      "tag_name": "threadforge-v1.0.25",
+      "body": "Threadforge 1.0.25 is a maintenance release. Its dependencies have no known vulnerabilities, and the last traces of the Ultragravity name are gone.\n\n- **No known vulnerabilities.** VulnWatch and npm audit report no findings for this release. Dependencies are updated within their ranges where possible; the build tools move to Vite 6 and Vitest 4, and the unused uuid and Tailwind CSS packages are removed. The interface itself does not change.\n- **Mobile pairing certificate.** The certificate for phone pairing is now created with Node's built-in crypto instead of node-forge. It has the same contents. Already paired phones keep working with their saved certificate.\n- **Threadforge name everywhere.** Remaining Ultragravity names in storage keys, events and styles are replaced. Saved settings move to the new keys once, automatically. The unused VS Code extension experiment and the old previous-product profile copy are removed.\n\nWindows x64 NSIS installer with matching updater and checksum assets. Installed provider and UI acceptance follows the owner's manual testing.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-10-22T17:30:39Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadforge-v1.0.25",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Threadforge-2.3.0-win32-x64.zip",
-          "size": 19753426,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v2.3.0/Threadforge-2.3.0-win32-x64.zip",
-          "digest": "sha256:216759f29b3e8d7997169dcef639e8eaee921844a385a3bfedcc3c5a58064f02"
+          "name": "latest.yml",
+          "size": 354,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/latest.yml",
+          "digest": "sha256:35622d90f948e505ff107e4b2b048ad7e449ddd3f2cfb04a313cf24816d0f97b"
         },
         {
-          "name": "ThreadForge.2_2.3.0_x64-setup.exe",
-          "size": 14386084,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v2.3.0/ThreadForge.2_2.3.0_x64-setup.exe",
-          "digest": "sha256:a85300ebf0d9eece91176d6ccb8dbc4c180d3b423a314efc52f84a9b688a5bdb"
+          "name": "SHA256SUMS.txt",
+          "size": 366,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/SHA256SUMS.txt",
+          "digest": "sha256:5ef369973f873e1f7a0b82bb7da427c67f9f8ccf7bcb57ce314a8a16fa41db9d"
         },
         {
-          "name": "threadforge2-update.json",
-          "size": 187,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v2.3.0/threadforge2-update.json",
-          "digest": "sha256:de4b769b4fa535a6d246759f7d6afe0fba882702a2fa29f977ed9651b1ed3a76"
+          "name": "Threadforge-1.0.25-win32-x64.zip",
+          "size": 265141822,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/Threadforge-1.0.25-win32-x64.zip",
+          "digest": "sha256:b5fbf5c2de57f185b8c53e3b50c2298afe7ec2a86270423147b19e82144805dd"
+        },
+        {
+          "name": "Threadforge-Setup-1.0.25.exe",
+          "size": 186997323,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/Threadforge-Setup-1.0.25.exe",
+          "digest": "sha256:7c21b21c8fe2c9017de2e584ac29d9549b4f47faf9fadd66f24951d7a1427fa5"
+        },
+        {
+          "name": "Threadforge-Setup-1.0.25.exe.blockmap",
+          "size": 194776,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/Threadforge-Setup-1.0.25.exe.blockmap",
+          "digest": "sha256:4f6062a88f06a508aea60fd37df71d5e8382eee8856228ed6f48acd4c11480d2"
+        },
+        {
+          "name": "threadforge-update.json",
+          "size": 408,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/threadforge-update.json",
+          "digest": "sha256:d699e6d1f3cbcafd957dbf807286bfed0ec31856c750961827a31a591a1ca5bd"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 329,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v2.3.0/toolbox-manifest.json",
-          "digest": "sha256:637a5090b27ef0e40253a1188f566bfb6aa076067059748a3fb3d325a79d3a60"
+          "size": 330,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.25/toolbox-manifest.json",
+          "digest": "sha256:213dddeb3e97c1e129d9b3a75e77f09ebd9b498b7ce2d6b22f7741cfafa8530b"
         }
       ]
     },
