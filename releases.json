@@ -392,6 +392,13 @@
         "name": "ThreadStudio",
         "description": "Rust and Tauri game development workspace with project boards, production workflows and agent terminals",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/ThreadCode",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "name": "ThreadCode",
+        "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
+        "category": "desktop"
       }
     ]
   },
@@ -1310,6 +1317,41 @@
           "size": 371,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstudio-v0.3.1/toolbox-manifest.json",
           "digest": "sha256:d80faae68c7c79edb2c7cf0f36e1c133fb76edcccb904f1be951302f416af073"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/ThreadCode",
+      "tag_name": "threadcode-v2.3.0",
+      "body": "# ThreadCode 2.3.0\n\nThe first public release of ThreadCode, a desktop app for coding agents — Claude Code, Codex, Gemini CLI and API connections — laid out like the Claude Code desktop app's Code tab.\n\n## Highlights\n\n- **Sessions like Claude Code's**: steer a running turn, deny with a reason, retry, quick replies, chapters, a message rail for long chats, task list cards, \"Changed N files\" with Undo, right-click file menus.\n- **Composer**: add files, photos or folders (`--add-dir`), slash commands, Plugins › with creative apps' MCP servers (Thread3D Forge, Blender, Cinema 4D, Unreal Engine, Maya, Tripo, Roblox Studio).\n- **Plugins page**: your plugins, a marketplace, a plugin's own page with Overview and Files, and every skill from Claude Code and Codex with switches for which agent uses it.\n- **Artifacts**: a built-in artifacts MCP server with versions, an Artifacts page and pane.\n- **Voice**: dictation in the composer and a voice assistant that talks with you and acts in the app.\n- **Browser pane**: dev servers from `.claude/launch.json`, select and annotate the page, background tasks.\n- **Changes pane**: Claude's file list with inline diffs; branch menu with new branches and worktrees.\n- **Models**: names as Claude shows them, new models found automatically (Gemini CLI too), Ultracode, Claude's permission menu.\n- **Projects**: Claude-style projects with instructions; folders with icons (Phosphor, Lucide, Tabler), colours and more source folders.\n- **Settings** in Codex's style: appearance themes, plan usage history, notifications, data.\n\n## Install\n\nRun `ThreadCode_2.3.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-11T19:07:03Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.3.0",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "ThreadCode-2.3.0-win32-x64.zip",
+          "size": 19753406,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/ThreadCode-2.3.0-win32-x64.zip",
+          "digest": "sha256:427d3dc63f7aaefa50449e976861185ad7f843a1ed928e110334dacc474daa94"
+        },
+        {
+          "name": "threadcode-update.json",
+          "size": 181,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/threadcode-update.json",
+          "digest": "sha256:8897bc19a7ffbc2db34a733ef630242bf9f69bcf3f5dec62e4b49d120670c8da"
+        },
+        {
+          "name": "ThreadCode_2.3.0_x64-setup.exe",
+          "size": 14383894,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/ThreadCode_2.3.0_x64-setup.exe",
+          "digest": "sha256:695d98a72915a68faa8d1155f056138b8eb6150bb4fa54f94e23cf57c18ad595"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 412,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/toolbox-manifest.json",
+          "digest": "sha256:b9cebe581d588109a99812f0dcf2147d32f34bc859ae326add5a90c5795c5c0d"
         }
       ]
     }
