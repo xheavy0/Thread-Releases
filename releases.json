@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "catalog": {
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace"
+    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -9,8 +14,8 @@
         "appUserModelId": "com.threadforge.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974.png",
-          "sha256": "caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf7951ff538cd9c6e81c6a216dee8f03707256d642b74ccdea1a75ecd4eb89bf.png",
+          "sha256": "cf7951ff538cd9c6e81c6a216dee8f03707256d642b74ccdea1a75ecd4eb89bf"
         },
         "name": "Threadforge",
         "description": "Code editor and workspace for AI agents.",
@@ -21,8 +26,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "dev.threadmap.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891.png",
-          "sha256": "9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0.png",
+          "sha256": "45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0"
         },
         "name": "ThreadMap",
         "description": "Local architecture maps, dependency graphs, and change tracking for your codebases.",
@@ -33,8 +38,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadnote.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/e6b13ab0b9e6208155c554f3621fe8e2dd52f084ae869f1802dd0d0e5fbadcec.png",
-          "sha256": "e6b13ab0b9e6208155c554f3621fe8e2dd52f084ae869f1802dd0d0e5fbadcec"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/242bd75b97cc94d7d73d2f0437913ea16ed2d4b2a3d2134acdded7c2290e50a4.png",
+          "sha256": "242bd75b97cc94d7d73d2f0437913ea16ed2d4b2a3d2134acdded7c2290e50a4"
         },
         "name": "Threadnote",
         "description": "Your notes, ideas, and personal knowledge space.",
@@ -44,8 +49,8 @@
         "repository": "xheavy0/Threadshot",
         "releaseRepository": "xheavy0/Thread-Releases",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16.png",
-          "sha256": "688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775.png",
+          "sha256": "ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775"
         },
         "name": "Threadshot",
         "description": "Capture your screen and annotate images.",
@@ -56,8 +61,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadstorage.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ce0d8471ba8be6a031daa6aaa16ee14bf2406a8030acb2707d4c77f12c33e282.png",
-          "sha256": "ce0d8471ba8be6a031daa6aaa16ee14bf2406a8030acb2707d4c77f12c33e282"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/baa75029abd1b839c91147eaea14a83eea697480971da1f65dea6d7d06aa7789.png",
+          "sha256": "baa75029abd1b839c91147eaea14a83eea697480971da1f65dea6d7d06aa7789"
         },
         "name": "ThreadStorage",
         "description": "Your files and cloud storage in one place.",
@@ -68,8 +73,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadforge.threadvoice",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee.png",
-          "sha256": "847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5700900739daa8ed0f32c75e79d404aa7c859b90882e47617c8116955f1de86a.png",
+          "sha256": "5700900739daa8ed0f32c75e79d404aa7c859b90882e47617c8116955f1de86a"
         },
         "name": "ThreadVoice",
         "description": "Voice-to-text dictation across Windows apps.",
@@ -93,8 +98,8 @@
         "appUserModelId": "com.threadcalendar.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a.png",
-          "sha256": "4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/e16168af44a7af7b4328103c1c0e0cc9a7b3cf780bb5f83aa42275ae5fe7e654.png",
+          "sha256": "e16168af44a7af7b4328103c1c0e0cc9a7b3cf780bb5f83aa42275ae5fe7e654"
         },
         "name": "Threadline",
         "description": "Calendar, precise project timelines, and reminders connected to ThreadNote.",
@@ -105,8 +110,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadaura.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9.png",
-          "sha256": "25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179.png",
+          "sha256": "aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179"
         },
         "name": "ThreadAura",
         "description": "Wallpapers, animations, and a scene editor.",
@@ -130,8 +135,8 @@
         "appUserModelId": "com.threaduninstal.desktop",
         "shortcutIcon": "assets/app.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/bc07608b9ad98459d4183f1b0a3553cc9b509f7637bc3154e02b1d467b5ee234.png",
-          "sha256": "bc07608b9ad98459d4183f1b0a3553cc9b509f7637bc3154e02b1d467b5ee234"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/60f11c41f3bec4064b6296c612942e2c076c7902e91ce211494dcb1a1dfe6545.png",
+          "sha256": "60f11c41f3bec4064b6296c612942e2c076c7902e91ce211494dcb1a1dfe6545"
         },
         "name": "Threaduninstal",
         "description": "Uninstall Windows apps, review leftovers, and restore cleanup backups.",
@@ -141,8 +146,8 @@
         "repository": "xheavy0/ThreadMail",
         "releaseRepository": "xheavy0/Thread-Releases",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3.png",
-          "sha256": "5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/84ba83871ac4426303c8f04a0c7d3f32361a3ca2a07937467e92e92f1848df34.png",
+          "sha256": "84ba83871ac4426303c8f04a0c7d3f32361a3ca2a07937467e92e92f1848df34"
         },
         "name": "ThreadMail",
         "description": "A unified inbox for managing your email.",
@@ -153,8 +158,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadplan.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693.png",
-          "sha256": "a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f2eeeb4b3390719dd9c007f802ed85cb6353530a5acfc85ab4ee27a3e89a703b.png",
+          "sha256": "f2eeeb4b3390719dd9c007f802ed85cb6353530a5acfc85ab4ee27a3e89a703b"
         },
         "name": "Threadplan",
         "description": "Tasks, habits, and plans for Windows and Android.",
@@ -213,8 +218,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadboard.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/6c348885ad8a440d48ed06c9993f39092ec13de729ae97620f027efc19d33c38.png",
-          "sha256": "6c348885ad8a440d48ed06c9993f39092ec13de729ae97620f027efc19d33c38"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62.png",
+          "sha256": "51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62"
         },
         "name": "ThreadBoard",
         "description": "A desktop GitHub client for repositories, pull requests, issues and Actions, with multiple accounts.",
@@ -274,8 +279,8 @@
         "appUserModelId": "com.threadagentflow.desktop",
         "shortcutIcon": "icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ff5ba24584372eee827a5f249a56d39ec33d003fb04488dd780d87a83f5a1987.png",
-          "sha256": "ff5ba24584372eee827a5f249a56d39ec33d003fb04488dd780d87a83f5a1987"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c.png",
+          "sha256": "2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c"
         },
         "name": "ThreadAgentFlow",
         "description": "Build visual workflows and chat with AI agents, tools and persistent memory.",
@@ -333,8 +338,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threaddock.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/1ca0614c5233788b6d98a5259e43633886d207a29832da799faa40b0b10da488.png",
-          "sha256": "1ca0614c5233788b6d98a5259e43633886d207a29832da799faa40b0b10da488"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b1d85e94e9dddbf7f98c8f2c657175caba50a178beafb1d97bca7654651c318d.png",
+          "sha256": "b1d85e94e9dddbf7f98c8f2c657175caba50a178beafb1d97bca7654651c318d"
         },
         "name": "ThreadDock",
         "description": "Widget dock for Windows 11: 125 live widgets (AI limits, system, weather, music, GitHub, home network and more), the open and pinned apps of every monitor, and Clawd typing while Claude Code works.",
@@ -345,8 +350,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadplay.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6.png",
-          "sha256": "561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd.png",
+          "sha256": "8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd"
         },
         "name": "ThreadPlay",
         "description": "Skinnable local music player: tags, covers and synced lyrics, sound-reactive turntable, playlists and imports from YouTube, Spotify and Apple Music links.",
@@ -357,8 +362,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadgrab.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6.png",
-          "sha256": "746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe.png",
+          "sha256": "cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe"
         },
         "name": "ThreadGrab",
         "description": "Video and playlist downloader: YouTube, Vimeo and 1,800+ sites (or any page with a video) in the best quality, kept in a library that plays in VLC with one click.",
@@ -369,8 +374,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "app.thread3d.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97.png",
-          "sha256": "b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/c7b911f2f4fa9b76ce78d320a554e2d5c906679cc48d0d9ab63b84b9455ad560.png",
+          "sha256": "c7b911f2f4fa9b76ce78d320a554e2d5c906679cc48d0d9ab63b84b9455ad560"
         },
         "name": "Thread3D",
         "description": "Local 3D asset browser: your models, PBR materials, HDRIs and textures with previews, imported with one click into Blender, Cinema 4D, Houdini, Maya, 3ds Max, Unreal Engine and Substance Painter, plus Forge, an AI chat next to your 3D apps.",
@@ -391,20 +396,15 @@
       {
         "repository": "xheavy0/ThreadCode",
         "releaseRepository": "xheavy0/Thread-Releases",
-        "name": "ThreadCode",
-        "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
-        "category": "desktop",
         "appUserModelId": "studio.threadforge.desktop.v2",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6.png",
-          "sha256": "a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6"
-        }
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/37a1221851ec385e6c8fbc5fd08c97617ba3148ec6b5695628abf5e167f62249.png",
+          "sha256": "37a1221851ec385e6c8fbc5fd08c97617ba3148ec6b5695628abf5e167f62249"
+        },
+        "name": "ThreadCode",
+        "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
+        "category": "desktop"
       }
-    ],
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace"
     ]
   },
   "releases": [
@@ -1327,36 +1327,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.3.0",
-      "body": "# ThreadCode 2.3.0\n\nThe first public release of ThreadCode, a desktop app for coding agents — Claude Code, Codex, Gemini CLI and API connections — laid out like the Claude Code desktop app's Code tab.\n\n## Highlights\n\n- **Sessions like Claude Code's**: steer a running turn, deny with a reason, retry, quick replies, chapters, a message rail for long chats, task list cards, \"Changed N files\" with Undo, right-click file menus.\n- **Composer**: add files, photos or folders (`--add-dir`), slash commands, Plugins › with creative apps' MCP servers (Thread3D Forge, Blender, Cinema 4D, Unreal Engine, Maya, Tripo, Roblox Studio).\n- **Plugins page**: your plugins, a marketplace, a plugin's own page with Overview and Files, and every skill from Claude Code and Codex with switches for which agent uses it.\n- **Artifacts**: a built-in artifacts MCP server with versions, an Artifacts page and pane.\n- **Voice**: dictation in the composer and a voice assistant that talks with you and acts in the app.\n- **Browser pane**: dev servers from `.claude/launch.json`, select and annotate the page, background tasks.\n- **Changes pane**: Claude's file list with inline diffs; branch menu with new branches and worktrees.\n- **Models**: names as Claude shows them, new models found automatically (Gemini CLI too), Ultracode, Claude's permission menu.\n- **Projects**: Claude-style projects with instructions; folders with icons (Phosphor, Lucide, Tabler), colours and more source folders.\n- **Settings** in Codex's style: appearance themes, plan usage history, notifications, data.\n\n## Install\n\nRun `ThreadCode_2.3.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-11T19:07:03Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.3.0",
+      "tag_name": "threadcode-v2.4.0",
+      "body": "# ThreadCode 2.4.0\n\n## Highlights\n\n- **Profile** in Settings and the account menu: your name, the models you use and the tokens each has spent over your lifetime (input, output, cache reads and writes), counted from Claude Code's and Codex's local logs and ThreadCode's own chats with other providers. Token activity by day, week or in total, with your streaks, peak day and longest task.\n- **Agent animations**: while Claude works, Clawd types on a laptop; it waves when it has a question and sleeps (zzz) when it stops. Codex shows its logo with a stripe running round the ring in your Appearance accent colour, and Gemini's star turns. Switch them off in Appearance › Agent animation.\n- **Sidebar**: the provider logos of running sessions move as well: Claude's pulse, Codex's ring, Gemini's star; a session waiting for your answer pulses.\n- **Voice**: the title bar's voice button is a telephone handset.\n- **Fix**: with the sidebar collapsed, the rail's divider no longer runs through the sidebar button.\n\n## Install\n\nRun `ThreadCode_2.4.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-12T16:04:31Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.4.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.3.0-win32-x64.zip",
-          "size": 19753406,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/ThreadCode-2.3.0-win32-x64.zip",
-          "digest": "sha256:427d3dc63f7aaefa50449e976861185ad7f843a1ed928e110334dacc474daa94"
+          "name": "ThreadCode-2.4.0-win32-x64.zip",
+          "size": 20068584,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.0/ThreadCode-2.4.0-win32-x64.zip",
+          "digest": "sha256:d247f4f0e69f5f5a130d8c85e181fcb8bc8ac82fc4160833c49d511574bcbb8a"
         },
         {
           "name": "threadcode-update.json",
           "size": 181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/threadcode-update.json",
-          "digest": "sha256:8897bc19a7ffbc2db34a733ef630242bf9f69bcf3f5dec62e4b49d120670c8da"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.0/threadcode-update.json",
+          "digest": "sha256:01b2039441c89f15b477949ab5515c6faca31bae7e2c6d91fec8b739dbceed90"
         },
         {
-          "name": "ThreadCode_2.3.0_x64-setup.exe",
-          "size": 14383894,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/ThreadCode_2.3.0_x64-setup.exe",
-          "digest": "sha256:695d98a72915a68faa8d1155f056138b8eb6150bb4fa54f94e23cf57c18ad595"
+          "name": "ThreadCode_2.4.0_x64-setup.exe",
+          "size": 14579654,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.0/ThreadCode_2.4.0_x64-setup.exe",
+          "digest": "sha256:b2c326e267fb95aad1de69b31b9629f00bab0de16fa6c3015235a09139fee387"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 412,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.3.0/toolbox-manifest.json",
-          "digest": "sha256:b9cebe581d588109a99812f0dcf2147d32f34bc859ae326add5a90c5795c5c0d"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.0/toolbox-manifest.json",
+          "digest": "sha256:5894e648490cf8eea02f0f43eb55f4a7c983fddf2735e7e813a63aba0f4ba394"
         }
       ]
     }
