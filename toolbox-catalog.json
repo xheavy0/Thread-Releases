@@ -389,13 +389,24 @@
     {
       "repository": "xheavy0/ThreadCode",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "ThreadCode",
-      "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
-      "category": "desktop",
       "appUserModelId": "studio.threadforge.desktop.v2",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6.png",
         "sha256": "a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6"
+      },
+      "name": "ThreadCode",
+      "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
+      "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadSprint",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "name": "ThreadSprint",
+      "description": "ThreadSprint workspace for project tracking, roadmaps, team documentation and MCP agents",
+      "category": "project",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b45905acbeb1496e2a17bbe7ae34c6d271724ef9b8853bb2f079f52ddc40af4a.png",
+        "sha256": "b45905acbeb1496e2a17bbe7ae34c6d271724ef9b8853bb2f079f52ddc40af4a"
       }
     }
   ],
