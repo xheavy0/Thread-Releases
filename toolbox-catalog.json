@@ -385,6 +385,18 @@
       "name": "ThreadStudio",
       "description": "Rust and Tauri game development workspace with project boards, production workflows and agent terminals",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadCode",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "name": "ThreadCode",
+      "description": "ThreadCode: a desktop app for coding agents (Claude Code, Codex, Gemini CLI, API connections)",
+      "category": "desktop",
+      "appUserModelId": "studio.threadforge.desktop.v2",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6.png",
+        "sha256": "a5250fdd1e45285b7cfa33840273e6aac3bb4409b65fff277e32f3dde51309a6"
+      }
     }
   ],
   "excludedRepositories": [
