@@ -1338,36 +1338,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.4.1",
-      "body": "# ThreadCode 2.4.1\n\n## Highlights\n\n- **Antigravity**: each model is listed once (Gemini 4 Neon, Carbon, Hydrogen, Claude Opus 5.5, Sonnet 5.5, Orchestrators) with its reasoning effort chosen apart, all in the main list. A chat keeps its agy process between messages, so every message after the first starts about 18 seconds sooner. An effort a model does not have is no longer sent.\n- **ThreadSprint** in Plugins: add ThreadSprint's MCP server to Claude Code, Codex or Antigravity with your project key. Plugins' apps can now be added to Antigravity too.\n- **Image generation**: Claude Code and the API agent can create and edit images with OpenAI's gpt-image-2 (`generate_image`), using your OpenAI connection; the PNGs are saved in the project.\n- **Notification bell** beside the session's title: finished turns, approvals and questions, from other sessions too; click one to open it.\n- **Voice assistant**: a floating sphere with its status over a pill with mute, typing, sound and End. Type to it instead of speaking; it can switch provider, model and effort in one go.\n- **Sidebar**: new sessions get short names, the pin turns red when a session is pinned, and running sessions show plain logos again.\n- **Layout**: the activity panel is docked at full height, the message rail's preview stays on screen, and menus, Settings and pages fit narrow windows.\n- **Profile**: token totals first, then token activity, then Showcase.\n\n## Install\n\nRun `ThreadCode_2.4.1_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-13T11:53:45Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.4.1",
+      "tag_name": "threadcode-v2.5.0",
+      "body": "# ThreadCode 2.5.0\r\n\r\n## Highlights\r\n\r\n- **Grid**: a live canvas of every session (sidebar › Grid), after t3-grid's Fleet. Cards hang from this computer's hub, with its CPU, RAM and GPU; subagents and side chats hang from the session that started them. Filter by Live, 24 hours or 7 days, by provider or by search; pan, zoom and fit; drag cards to pin them, group them by project, open a quick view to read and reply, and keep notes, web previews, terminals (in a project, the home folder or the system root), session output and Git changes on the canvas. A shelf holds the open sessions that are not on the canvas, and Usage shows weekly limits and recent activity.\r\n- **Model names**: Claude models show which model they are (Opus 5.5, Sonnet 5.5, Haiku 5.5) in the composer, the voice assistant, the Grid and quick view, in every project and before the model menu is opened. Each reply records the model that answered it. A new model reaches the menu without an app update.\r\n- **Codex**: Enter sends a message into the running turn, Stop asks Codex to stop gracefully, /compact, Codex's own plan mode, a Fast switch in the Effort menu, and the session takes Codex's thread name.\r\n- **Memory for API connections**: the API agent reads CLAUDE.md the way Claude Code does (user, project, local, parent folders, @imports, .claude/rules) and keeps an auto memory; a Memory screen (/memory) lists, opens and edits the files.\r\n- **Cursor and Grok as real sessions** (Agent Client Protocol): tool cards with diffs, permission prompts, resume and Stop. Gemini CLI, Copilot, Qwen and Kimi use the same client.\r\n- **Lighter while idle**: the open chat, split view and side chat are read when they change instead of every second; nothing is read or drawn again when nothing changed, finished replies are not parsed again on every key typed, usage checks and other polls rest while the window is hidden, and a running turn writes its chat only when something changed.\r\n- **Layout**: the voice call sits beside your name, the notification bell beside Share, and panels no longer clip when the sidebar folds and unfolds.\r\n\r\n## Install\r\n\r\nRun `ThreadCode_2.5.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\r\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-13T17:37:36Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.5.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.4.1-win32-x64.zip",
-          "size": 20125014,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.1/ThreadCode-2.4.1-win32-x64.zip",
-          "digest": "sha256:14ba1b9943b5d004718e48d69a9d907a9cb29c048701d9073540f7f3520d96d1"
+          "name": "ThreadCode-2.5.0-win32-x64.zip",
+          "size": 20429607,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.0/ThreadCode-2.5.0-win32-x64.zip",
+          "digest": "sha256:021d4bb449ac3ae82c3e5f506d39bf1d86d431273ad22efeda4cfc3a352de518"
         },
         {
           "name": "threadcode-update.json",
           "size": 181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.1/threadcode-update.json",
-          "digest": "sha256:8ffea1f99508e09ccdca255160d4c3d89ca63bbdfa87879e4fb830ff9d3a1438"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.0/threadcode-update.json",
+          "digest": "sha256:a94047a05080ce54ae68760feb95a3c923b2a87d1e15bfb82ce0d5f0715f977d"
         },
         {
-          "name": "ThreadCode_2.4.1_x64-setup.exe",
-          "size": 14656275,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.1/ThreadCode_2.4.1_x64-setup.exe",
-          "digest": "sha256:4f769eb5662d5886c0dea46962c1a034a27f25fa565bb0c419901e1eb033642f"
+          "name": "ThreadCode_2.5.0_x64-setup.exe",
+          "size": 14895011,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.0/ThreadCode_2.5.0_x64-setup.exe",
+          "digest": "sha256:457ec2f425f8b729b90226cf3ba6eca1b97972e3028112c559b124f1b18788aa"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 412,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.4.1/toolbox-manifest.json",
-          "digest": "sha256:d03196fd3102faa901a671e6ca1abb8d2e7b6ca311f1736037df5f5eca1c0b53"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.0/toolbox-manifest.json",
+          "digest": "sha256:88630c10ffb17ad753b1951c4a4a83729611b36bb60e4da79a47d61e040cae91"
         }
       ]
     }
