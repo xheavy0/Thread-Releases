@@ -401,13 +401,13 @@
     {
       "repository": "xheavy0/ThreadSprint",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "ThreadSprint",
-      "description": "ThreadSprint workspace for project tracking, roadmaps, team documentation and MCP agents",
-      "category": "project",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b45905acbeb1496e2a17bbe7ae34c6d271724ef9b8853bb2f079f52ddc40af4a.png",
         "sha256": "b45905acbeb1496e2a17bbe7ae34c6d271724ef9b8853bb2f079f52ddc40af4a"
-      }
+      },
+      "name": "ThreadSprint",
+      "description": "ThreadSprint workspace for project tracking, roadmaps, team documentation and MCP agents",
+      "category": "project"
     }
   ],
   "excludedRepositories": [
