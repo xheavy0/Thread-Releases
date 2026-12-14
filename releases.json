@@ -556,30 +556,30 @@
     },
     {
       "repository": "xheavy0/Threadshot",
-      "tag_name": "threadshot-v0.2.0",
-      "body": "## What's new\n\n- **Rewritten in Rust (Tauri 2).** When idle, Threadshot is now one small process of a few megabytes. Capture windows open on demand and close two minutes after your last capture.\n- **Pixel-exact captures** on every monitor and scale: area, window and full screen, saved as lossless PNG and copied to the clipboard as PNG and bitmap.\n- **New look** based on the Claude Code design system, with the clay accent and light, dark or system mode.\n- **Appearance page from ThreadCode**: themes, accent, background, foreground, font, contrast and reduced motion. Changes reach every open window right away.\n- **Editor window** has ThreadCode-style minimise / maximise / close buttons and no app label in the corner.\n- **Simpler selection**: the pixel magnifier no longer covers the screen while you select.\n- **Captures shelf**: clicking a thumbnail no longer opens the editor. Use the Edit button instead.\n\n## Install\n\nDownload `Threadshot Setup 0.2.0.exe` and run it, or update from Thread Toolbox. Your settings, shortcuts and capture folder are kept.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-14T16:40:45Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.0",
+      "tag_name": "threadshot-v0.2.1",
+      "body": "## What's new\n\n- **No more freezing** when you open a capture from the shelf with Edit, or turn the shelf on in Settings. These could hang Threadshot (\"stopped interacting with Windows\").\n- **Remember window positions** (Settings → General → Behaviour, on by default). The editor and settings reopen where you left them, at the same size. When it's off, or that screen is no longer connected, they open on the screen your pointer is on instead of always the main one.\n- **Turn a shortcut off** by clicking its Active badge. Click Disabled to turn it back on.\n- **Another Threadshot holding your shortcuts?** If an older copy is still running in the tray, Settings now says so, shows where it is, and closes it for you.\n- **The drawing tool stays selected** after you draw a shape, so you can draw several in a row. The new shape stays selected so you can change its colour or size.\n- **Arrows look like arrows**: a wider, swept-back head with a sharp tip.\n\n## Install\n\nDownload `Threadshot Setup 0.2.1.exe` and run it, or update from Thread Toolbox. Your settings, shortcuts and capture folder are kept. If an older Threadshot is still in the tray, quit it first, or use **Close it** in Settings.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-14T17:57:51Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Threadshot-0.2.0-win32-x64.zip",
-          "size": 3990838,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.0/Threadshot-0.2.0-win32-x64.zip",
-          "digest": "sha256:253d72a0e1be1fb70144f326eb12226e31a23f7462e8855ec8e95dcbc56a6625"
+          "name": "Threadshot-0.2.1-win32-x64.zip",
+          "size": 4089214,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.1/Threadshot-0.2.1-win32-x64.zip",
+          "digest": "sha256:7f8e184d1d60ab60659940b45f532818b1a3973da88b5604d8d21b613f58acc8"
         },
         {
-          "name": "Threadshot.Setup.0.2.0.exe",
-          "size": 2847860,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.0/Threadshot.Setup.0.2.0.exe",
-          "digest": "sha256:2f3d3611725c3f4a2e72d5cd2930f405ff87a315ac41bfb43f838c793ed17603"
+          "name": "Threadshot.Setup.0.2.1.exe",
+          "size": 2911352,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.1/Threadshot.Setup.0.2.1.exe",
+          "digest": "sha256:0f3a16f45d35261f62c62f27541cd73a402614e588b159cf0764e8e8a21caec8"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 326,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.0/toolbox-manifest.json",
-          "digest": "sha256:330aca16bd3c615a893d8aa02b6802797c2e5b995ec195aa555d118a392ef325"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.1/toolbox-manifest.json",
+          "digest": "sha256:edc387f52d9ef355b606de800ab6a8491d3513a9063d4b375157b26503c61e0d"
         }
       ]
     },
