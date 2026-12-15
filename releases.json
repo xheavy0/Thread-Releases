@@ -627,48 +627,48 @@
     },
     {
       "repository": "xheavy0/ThreadVoice",
-      "tag_name": "threadvoice-v0.1.2",
-      "body": "# ThreadVoice v0.1.2\n\nWindows x64 security maintenance release that updates Electron and the installer toolchain.\n\n## Changes\n\n- Updated Electron from 28.3.3 to **44.9.3** and electron-builder from 24.13.3 to **26.15.3**.\n  This resolves the security advisories reported against the old Electron runtime and against the\n  build toolchain (tar, app-builder-lib, builder-util-runtime and extract-zip).\n- Moved clipboard paste and restore to the asynchronous clipboard API that Electron 44 requires.\n  Dictated text is written, pasted and the previous clipboard contents are put back with awaited\n  calls, and the clipboard snapshot now uses `clipboard.read()` / `ClipboardItem`.\n- No other dependencies or features changed.\n\n## Install or update\n\nDownload **ThreadVoice-Setup-0.1.2.exe** and run the installer. It installs for the current user and\ncreates desktop and Start menu shortcuts. Node.js is bundled. Installing over v0.1.1 preserves settings\nand history. Configure your OpenAI API key in **Settings → Connection** if needed.\n\nThe installer is unsigned. Dictation and voice conversations require an internet connection and your\nown paid OpenAI API access. Uninstalling preserves settings and history.\n\n## Validation\n\n- All 155 automated tests passed.\n- TypeScript type checking and generated brand-resource checks passed.\n- A fresh Windows x64 NSIS installer was built successfully with electron-builder 26.15.3; emitted and\n  packaged brand-resource checks passed. The packaged app contains version 0.1.2, Electron 44.9.3,\n  koffi 3.3.0 and the unpacked `uiohook-napi` 1.5.5 native module.\n- Installer/app executable versions, update-metadata file size and SHA-512 checksum were verified.\n  Release assets include the installer, blockmap, update metadata and `SHA256SUMS.txt`.\n\nVerification was static only: the app and installer were not launched. In particular, the clipboard\nrestore after dictation was not exercised in the live app, and neither was the handling of files\ncopied in Explorer. No desktop UI was automated.\n\nBuilt from commit: 0a2e8bf5b82d207df21b3cff2a48eb3c82eff032\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-10-22T19:06:35Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadvoice-v0.1.2",
+      "tag_name": "threadvoice-v0.2.0",
+      "body": "# ThreadVoice v0.2.0\n\nWindows x64 feature release: dictation only, lower API cost, cleaner audio, and transcripts that delete\nthemselves.\n\n## Changes\n\n- **Voice conversation removed.** The Voice page (GPT Live conversation and its five voices), its tray item and the\n  widget's headphones button are gone. ThreadVoice now only transcribes. The live conversation was billed for its\n  whole connection time, even while muted.\n- **Quieter Flow bar.** The widget no longer shows the app logo: it is a small microphone that widens on hover to\n  \"Click or hold Ctrl+Win to dictate\". Recording, hands-free stop/cancel and notices work as before.\n- **New sounds.** Soft two-note tones replace the old beeps: rising when recording starts, falling when it stops.\n- **Only nearby voice** (Settings → General). A high-pass filter removes rumble, and a noise gate mutes everything\n  that is not speech close to the microphone (a TV, colleagues, the room). *Normal* (default) kept all of the owner's\n  own speech in tests; *Strict* is for noisy rooms. Long muted pauses are cut before upload, so recordings are\n  18–29 % shorter. Transcription is billed by audio length, so this lowers the cost.\n- **OpenAI spend on Home.** Shows this month's estimated spend of ThreadVoice's own requests, what is left of the\n  monthly budget (Settings → Connection, default $100), minutes transcribed and request count. Windows notifies you at\n  80 % and 100 %. OpenAI's own balance can't be read with a normal API key; set a limit at platform.openai.com too.\n- **API key check.** The saved key is checked when ThreadVoice starts and right after a new key is saved (a free\n  request). If OpenAI revoked or deleted it, Home shows a banner with a link to create a new key and Windows notifies\n  you once. Dictations that failed meanwhile keep their audio for Retry.\n- **Transcript storage** (Settings → Data & Privacy), like Wispr Flow's Data Storage: *Auto-delete after 24 hours*\n  (default for new installations), *Keep* (up to 5,000; what an update from v0.1.x starts with) or *Never store*\n  (deletes everything now, after a confirmation). Audio of failed\n  dictations is deleted together with its transcript.\n- **Fewer paid retries.** A result in the wrong script is retried with one other model instead of two.\n- **Model list with prices.** Settings → Connection shows each transcription model's price per minute and that the\n  4o models shut down on 26 February 2027 (`gpt-transcribe` stays).\n- **Build fix.** `npm run install-app` finds rcedit in the project's dependencies when electron-builder's cache was\n  cleaned. A pre-commit hook blocks commits that contain an OpenAI API key.\n\nThe Rust rewrite (`rust/`, see `docs/RUST-PLAN.md`) is in the repository but is not part of this installer yet.\n\n## Install or update\n\nDownload **ThreadVoice-Setup-0.2.0.exe** and run it, or install/update ThreadVoice from Thread Toolbox. Installing over\nv0.1.x keeps settings and history: existing installations start with *Keep*, new installations with *Auto-delete after\n24 hours*; change it in Settings → Data & Privacy. Dictation requires an internet connection and your own paid OpenAI API\naccess; the installer is unsigned.\n\n## Validation\n\n- All 179 automated tests passed, plus TypeScript type checking and the emitted/packaged build checks.\n- The new widget, Home spend card, key banner and settings were checked as offscreen renders; the owner dictated with\n  the pre-release build (spend tracking, nearby-voice filter, new sounds, no voice page).\n- Not exercised live before release: the 24-hour auto-delete on a real history older than a day, and the 80 %/100 %\n  budget notifications.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-15T18:53:04Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadvoice-v0.2.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "latest.yml",
           "size": 351,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/latest.yml",
-          "digest": "sha256:41966437820553d7bf64bac0207137faec97ce1cd31c35ccb7e69224ec03503d"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/latest.yml",
+          "digest": "sha256:7282bd06d2c87d0614bf9792170b013a55eff48bbf187196dfcb8bda92e7fbb9"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 274,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/SHA256SUMS.txt",
-          "digest": "sha256:8a2cb8ce55670f4d84097ef0677bcd40219295f48dd94ee3a02ef94607fd345d"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/SHA256SUMS.txt",
+          "digest": "sha256:01e28845414a7490a847d18664a7c2a8beb326132b46f1a53c846a7854eb0f38"
         },
         {
-          "name": "ThreadVoice-0.1.2-win32-x64.zip",
-          "size": 164010617,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/ThreadVoice-0.1.2-win32-x64.zip",
-          "digest": "sha256:4f4df06bba370af9b682f89da1a8eaea8d9a66b42815b30aea092b1c27806318"
+          "name": "ThreadVoice-0.2.0-win32-x64.zip",
+          "size": 164003954,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/ThreadVoice-0.2.0-win32-x64.zip",
+          "digest": "sha256:c6fa894efa3122f1bc1066b135ccf5b58e1d8f35831a24e86054648030f6935e"
         },
         {
-          "name": "ThreadVoice-Setup-0.1.2.exe",
-          "size": 113257093,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/ThreadVoice-Setup-0.1.2.exe",
-          "digest": "sha256:e65b842db6cafa72cee315bbf4afa708d2e2ebfbd19a0574d858f20350f5150b"
+          "name": "ThreadVoice-Setup-0.2.0.exe",
+          "size": 113253549,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/ThreadVoice-Setup-0.2.0.exe",
+          "digest": "sha256:bb9a57d2b32c2cbff0d773cd21c5a71e03bcf616c03e96fe0a7bd13aabdad818"
         },
         {
-          "name": "ThreadVoice-Setup-0.1.2.exe.blockmap",
-          "size": 119693,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/ThreadVoice-Setup-0.1.2.exe.blockmap",
-          "digest": "sha256:d9f0316f09ab15f7b9184d864fed3e9b241825ed71cc5ff55d8dc47bbb2605a8"
+          "name": "ThreadVoice-Setup-0.2.0.exe.blockmap",
+          "size": 119705,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/ThreadVoice-Setup-0.2.0.exe.blockmap",
+          "digest": "sha256:43d7e33116cc5d0759d91e1642b6f3aafb4faf48bebf756c61a8dd3b8cb7075f"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 333,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.1.2/toolbox-manifest.json",
-          "digest": "sha256:c6ac929eb79309fd25e8294e6e7e390459e2e66b2cf0a2e5c4bde65be0c03b89"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.2.0/toolbox-manifest.json",
+          "digest": "sha256:2126bb52d85840d2a746c12724823b97ef143e1277dae289fd9e83d26c5089c3"
         }
       ]
     },
