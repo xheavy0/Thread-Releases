@@ -47,7 +47,8 @@
       },
       "name": "Threadshot",
       "description": "Capture your screen and annotate images.",
-      "category": "desktop"
+      "category": "desktop",
+      "appUserModelId": "com.threadshot.app"
     },
     {
       "repository": "xheavy0/Threadstorage",
