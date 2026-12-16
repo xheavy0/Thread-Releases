@@ -1361,36 +1361,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.5.1",
-      "body": "# ThreadCode 2.5.1\n\n## Highlights\n\n- **No more waiting on a starting turn**: a turn is started without holding the app's locks, so Stop, steering and answering a question respond at once while a provider is still starting. A Stop pressed meanwhile ends the process once it is in place, and a rename made meanwhile stays.\n- **MCP servers end when they should**: the API agent's MCP servers run in a Job object, so an npx or uvx server's whole process tree ends with it, also when the app quits. A chat keeps its servers between turns and they end after 10 minutes unused, or when the chat is archived or deleted.\n- **Fewer idle processes**: at most three provider CLIs (Cursor, Grok, Gemini CLI, Antigravity and the other ACP agents) wait for their next turn; parking a fourth ends the one that has waited longest.\n- **Snapshots stay small**: a chat keeps the snapshots of its last 50 turns, a folder without git has its shadow repository cleaned at most once a day, and the folder is no longer walked before every message.\n- **Background shells and leftover files**: a finished shell is released without holding up the task list, a chat keeps its 20 newest finished shells, and deleting a chat ends its shells and removes its MCP config files and pasted files. Files left by earlier versions are swept at start.\n- **Git that hangs is stopped**: every git command has a time limit, and one that hangs is ended with its process tree.\n- **Lighter terminals**: terminal output reaches the page as text, 3 to 4 times smaller than before.\n\n## Install\n\nRun `ThreadCode_2.5.1_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-15T10:26:24Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.5.1",
+      "tag_name": "threadcode-v2.6.0",
+      "body": "# ThreadCode 2.6.0\n\n## Highlights\n\n- **Pull requests page**: your pull requests across the repositories you pick, in views (Authored by me, Assigned to me, Involves me, Review requests, Done, and views of your own with their own filters), as a list or a table. A pull request opens with its timeline, checks and files; merging asks first. Works through the GitHub CLI (`gh`).\n- **Issues page**: the same views for issues (Assigned to me, Created by me, Mentioning me, Done), and a New issue dialog with a markdown editor, assignee and Create more (`Ctrl+Enter`). A pull request or an issue can start a session.\n- **Automations** replace Scheduled tasks: run an agent manually, hourly, daily, weekly, on a cron expression, after another automation completes or fails, or on GitHub events (issues, pull requests, discussions, sub-issues, workflow runs, code scanning, Dependabot and secret scanning alerts), checked every 5 minutes. Seven templates to start from (issue triage, changelog draft, repo audit and more). Shared automations live in the repository (`.threadcode/automations`) and arrive switched off. Dreaming (off by default) reads recent sessions and proposes lines for your `CLAUDE.md` that you accept or dismiss. Existing scheduled tasks are carried over.\n- **Customize** replaces the Plugins page: Browse has editor's picks and categories, Installed lists the MCP servers, plugins, extensions, canvases and skills of Claude Code, Codex and the other agents, each with its own switch. Add an MCP server, a plugin, a skill (browse, install or create one), a canvas from a URL, or a marketplace.\n- **Skills and servers to install**: Impeccable, Anthropic's skills (Frontend design, Web app testing, Canvas design, Theme factory, Skill creator, MCP builder), a Security review skill, and the Playwright, GitHub and GitHub security (code scanning and secret scanning) MCP servers.\n- **Search palette**: New issue and Add repository actions, and automations among the results.\n\n## Install\n\nRun `ThreadCode_2.6.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-16T12:56:46Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.6.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.5.1-win32-x64.zip",
-          "size": 20548374,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.1/ThreadCode-2.5.1-win32-x64.zip",
-          "digest": "sha256:c7eddd6ebd9c5eabd36524962611858f04341dce3b453fc4424c1069c9a5ff86"
+          "name": "ThreadCode-2.6.0-win32-x64.zip",
+          "size": 21493986,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.6.0/ThreadCode-2.6.0-win32-x64.zip",
+          "digest": "sha256:9e63d2dafddb2fd548a0f23cbd080d1cb84a6b710cb9dfc2ca5e340ce8e0b86e"
         },
         {
           "name": "threadcode-update.json",
           "size": 181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.1/threadcode-update.json",
-          "digest": "sha256:ab4d091082aa95d8ed81d0bc89e744a953e5f2eacebe5d1ead926b84aadd6dcb"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.6.0/threadcode-update.json",
+          "digest": "sha256:416ef2636ac3574fc258fc1903d47983e607971240040c5789e374bfd6e90bb3"
         },
         {
-          "name": "ThreadCode_2.5.1_x64-setup.exe",
-          "size": 14952325,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.1/ThreadCode_2.5.1_x64-setup.exe",
-          "digest": "sha256:8bc17e9c7e1705109437f98bf457047b0d013207f0a9e9e4a6b6f45a24936959"
+          "name": "ThreadCode_2.6.0_x64-setup.exe",
+          "size": 15625856,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.6.0/ThreadCode_2.6.0_x64-setup.exe",
+          "digest": "sha256:40b53b56decc055a658130802a0a6aa180628e7c24a9145ac1e1594ae45c9322"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 412,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.5.1/toolbox-manifest.json",
-          "digest": "sha256:2097b03f5f1999b441546be406fe58fdb079f985a4f3aad65b4f13c82370edd6"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.6.0/toolbox-manifest.json",
+          "digest": "sha256:d60e204615c802db2fee21d3709c3281e2a282cf3d80d0271351172e82d92c90"
         }
       ]
     }
