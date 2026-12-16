@@ -413,24 +413,24 @@
     {
       "repository": "xheavy0/ThreadMeter",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "ThreadMeter",
-      "description": "ThreadMeter: AI plan limits and GitHub activity, tracked on the PC, shown on the phone",
-      "category": "project",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f3ff16b75989a576b54a19a57df1ce31ebe1d9923a9c49f6e5ea9799496f2b44.png",
         "sha256": "f3ff16b75989a576b54a19a57df1ce31ebe1d9923a9c49f6e5ea9799496f2b44"
-      }
+      },
+      "name": "ThreadMeter",
+      "description": "ThreadMeter: AI plan limits and GitHub activity, tracked on the PC, shown on the phone",
+      "category": "project"
     },
     {
       "repository": "xheavy0/threadmeter-data",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "threadmeter-data",
-      "description": "ThreadMeter data: AI usage and GitHub activity, read by the phone app",
-      "category": "project",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/0c224df7d88690951142413944d5bf2dad6355c326db5f27d193378b8e104c72.png",
         "sha256": "0c224df7d88690951142413944d5bf2dad6355c326db5f27d193378b8e104c72"
-      }
+      },
+      "name": "threadmeter-data",
+      "description": "ThreadMeter data: AI usage and GitHub activity, read by the phone app",
+      "category": "project"
     }
   ],
   "excludedRepositories": [
