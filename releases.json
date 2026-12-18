@@ -1361,36 +1361,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.8.0",
-      "body": "# ThreadCode 2.8.0\n\n## Highlights\n\n- **Several Claude Code and Codex accounts**: Settings › Providers › Accounts adds accounts beside each CLI's own sign-in. Sign in, rename or remove each one. Every added account shares the default account's sessions, skills, plugins and settings, so a chat can go on under another account.\n- **An account per chat**: the model menu's Account submenu picks the account. The chat keeps it, also for replies from the Grid and side panels. Turns, model lists, effort and limits run under it, and the usage ring and Usage show each account's limits. An added Claude Code account gets the default account's MCP servers.\n- **OpenCode 2**: chats work with OpenCode 2. The effort goes in the model name, and a model without the chosen effort runs at its default, with a note in the chat. A turn that gets no answer from OpenCode now says why in the chat instead of ending empty.\n- **OpenCode desktop app**: when only the OpenCode app is installed, chats use the CLI bundled inside it instead of opening the app's window.\n- **Plugin icons in Customize**: marketplace plugins show a brand icon where one exists, otherwise their publisher's GitHub avatar. Installed shows the same icons for plugins, their skills and their extensions.\n- **Button color everywhere**: Settings › Appearance › Button color now also recolors Send when there is text in the box, the voice assistant's send button and the diff comment button.\n\n## Install\n\nRun `ThreadCode_2.8.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-17T11:25:30Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.8.0",
+      "tag_name": "threadcode-v2.9.0",
+      "body": "# ThreadCode 2.9.0\n\n## Highlights\n\n- **Limits at a glance**: a black tab above your name shows a ring per provider with its plan usage. Point at a ring for the details. Settings › Usage shows it always, only on hover, or never. Perplexity is a provider now.\n- **Faster replies**: Claude Code and Codex stay ready between messages and start while you type, so the next answer begins sooner.\n- **Steps you can open**: what an answer did is one drop-down. Each row opens to the command or script it ran and the output, for every provider.\n- **Chats under their parent**: a chat started from another chat is listed under it, joined by lines.\n- **Less memory and CPU**: far less work while an answer streams, and a window that is minimised or left behind other programs gives its spare memory back.\n- **Cache on the app's drive**: downloaded CLIs, voice models, updates and the web cache move to the drive ThreadCode is installed on, the first time it starts. Chats, settings and turn snapshots stay in your profile. Settings › Data shows both folders.\n\n## Also new\n\n- Delete all picked sessions together, or all conversations at once.\n- The call button is beside the bell and always there. The account menu follows Claude's order, with Help and Send feedback last.\n- A smaller notification panel: mark all read, clear, or dismiss one.\n- Button labels are drawn in the app's style, and the installer's windows are dark.\n- New artifacts follow Claude's current design rules.\n\n## Fixed\n\n- `/compact` no longer shows as failed, and a command sent while an answer is being written no longer leaves the chat \"Working\".\n- Sessions in a worktree are grouped with their repository. Deleting one removes its worktree unless it has uncommitted changes.\n\n## Install\n\nRun `ThreadCode_2.9.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-18T21:26:06Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.9.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.8.0-win32-x64.zip",
-          "size": 21773071,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.8.0/ThreadCode-2.8.0-win32-x64.zip",
-          "digest": "sha256:4edd01235f0f6245b7944c3992a4a2b20ee1e02ddbe5938013ace10a5f5ce888"
+          "name": "ThreadCode-2.9.0-win32-x64.zip",
+          "size": 20769918,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.0/ThreadCode-2.9.0-win32-x64.zip",
+          "digest": "sha256:2f1745c2685f0793ed6b3e7471f94e234767c19667ed28612e46b5f337ee4a22"
         },
         {
           "name": "threadcode-update.json",
           "size": 181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.8.0/threadcode-update.json",
-          "digest": "sha256:df625cccc5742c45439ac5b6015f7a389e6de2f7bcd13c9f46dd044e7f6b4f28"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.0/threadcode-update.json",
+          "digest": "sha256:433474874092119abead0e34783577149f8f6bc24314a8e3b4e6ce0010f81eaa"
         },
         {
-          "name": "ThreadCode_2.8.0_x64-setup.exe",
-          "size": 15768714,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.8.0/ThreadCode_2.8.0_x64-setup.exe",
-          "digest": "sha256:8d03503861b3350b45bc286ef28353df18a78e6ca0f10764d50396d2e0b117ad"
+          "name": "ThreadCode_2.9.0_x64-setup.exe",
+          "size": 15564670,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.0/ThreadCode_2.9.0_x64-setup.exe",
+          "digest": "sha256:1d4a8a333adf6d18aa4c80277d42f8ae728b6002cb1dea1880505b24fa53c2f5"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 412,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.8.0/toolbox-manifest.json",
-          "digest": "sha256:1478637f1edf4eb1da9a118353a96f00492d0680071875a13b212e0176d52714"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.0/toolbox-manifest.json",
+          "digest": "sha256:5bf3f0e1a45e527c7cb528f0cac657f3890cfc4dbd388f46cce93752f6851da3"
         }
       ]
     }
