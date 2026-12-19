@@ -435,13 +435,13 @@
     {
       "repository": "xheavy0/ThreadDesk",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "ThreadDesk",
-      "description": "Remote desktop for your own computers",
-      "category": "project",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/fbd3ff6ad5a7a94e5e23f42af76a9317ceaa7685cf4738e9ad77d25c8e139019.png",
         "sha256": "fbd3ff6ad5a7a94e5e23f42af76a9317ceaa7685cf4738e9ad77d25c8e139019"
-      }
+      },
+      "name": "ThreadDesk",
+      "description": "Remote desktop for your own computers",
+      "category": "project"
     }
   ],
   "excludedRepositories": [
