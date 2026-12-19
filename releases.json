@@ -1372,36 +1372,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.9.1",
-      "body": "# ThreadCode 2.9.1\n\n## New\n\n- **Your messages beside the chat**: a short line for each of your messages at the chat's left edge. The bright one shows where you are and moves as you scroll. Point at the lines to see the message and the start of its answer, click one to go there.\n- **Plan usage you can read**: Settings › Usage › Last 30 days shows a small chart for each limit, one bar a day, with every provider's logo. That includes added accounts and API connections. The Settings window is wider.\n- **Edit profile** opens a small window for your name, username and photo. The separate Account page is gone.\n\n## Fixed\n\n- The account menu is no longer cut off in a narrow sidebar. It is as wide as the sidebar and follows it while you drag the edge.\n- \"New\" in the model menu is a small mark beside the model's name again.\n- Added accounts show their provider's logo in the Grid's weekly limits.\n\n## Install\n\nRun `ThreadCode_2.9.1_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-19T10:45:45Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.9.1",
+      "tag_name": "threadcode-v2.9.2",
+      "body": "# ThreadCode 2.9.2\n\nA polish release: small things found while checking 2.9.1 in every page, in the dark and light themes.\n\n## Fixed\n\n- The sidebar's edge is easy to grab: it takes the mouse on both sides of its line.\n- The Settings window no longer touches the bottom of the app window.\n- The card beside your message lines no longer pops up by itself when you come back to the app.\n- Kimi Code's logo shows in the light theme, and Muse Code's in the dark one.\n- Cards in the Grid show a reply's words without Markdown marks.\n- Settings › Usage names the Codex plan properly (\"Pro Lite\" instead of \"prolite\").\n- Buttons in Settings › Plugins, Commands and SSH connections look like the other buttons.\n- Captions on Customize's cards are readable in the light theme, and the cards fit a narrow window.\n- In a narrow window, the profile's numbers keep their full labels and the Artifacts buttons stay together.\n- Hints name the right Settings page for updates and voice.\n\n## Install\n\nRun `ThreadCode_2.9.2_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-19T11:29:03Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.9.2",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.9.1-win32-x64.zip",
-          "size": 20770569,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.1/ThreadCode-2.9.1-win32-x64.zip",
-          "digest": "sha256:5e007399b00dbe4625ea6292c885385d9a06465db352720c6e40d80b069f0d31"
+          "name": "ThreadCode-2.9.2-win32-x64.zip",
+          "size": 20772555,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.2/ThreadCode-2.9.2-win32-x64.zip",
+          "digest": "sha256:51decce9dff19bc926d3442de4078a124c8d3fe7ef4536480d8662a83b025ce3"
         },
         {
           "name": "threadcode-update.json",
           "size": 181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.1/threadcode-update.json",
-          "digest": "sha256:abf0af37e4572ffeeebf5feb4770469fd63c95a9267a3291a246b052c40efd9e"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.2/threadcode-update.json",
+          "digest": "sha256:e5aca7b0559a0e32ae6926d79c24ecbb2350e05d84b935b22aeb21f70c5187b9"
         },
         {
-          "name": "ThreadCode_2.9.1_x64-setup.exe",
-          "size": 15561585,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.1/ThreadCode_2.9.1_x64-setup.exe",
-          "digest": "sha256:85b2b76491d3f42079c1557d3fcf6c966abbb497c10585c16cdf3f3e591ca5fa"
+          "name": "ThreadCode_2.9.2_x64-setup.exe",
+          "size": 15568417,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.2/ThreadCode_2.9.2_x64-setup.exe",
+          "digest": "sha256:a1acfe913e587f17f89504bc345051dce93385cb221968946eacc2670c06f241"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 412,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.1/toolbox-manifest.json",
-          "digest": "sha256:689e60c9209823b39d40377fa6aefa650753d9133e49e8d31f65d8e5a69c5152"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.9.2/toolbox-manifest.json",
+          "digest": "sha256:be59551d342c7b546e9c8c465d678fa73bfc81d598fb9fc0b455cced8e08bb99"
         }
       ]
     }
