@@ -979,6 +979,47 @@
       ]
     },
     {
+      "repository": "xheavy0/ThreadFactory",
+      "tag_name": "threadfactory-v0.3.2",
+      "body": "- Updated the MongoDB and SQL Server connections (security fixes).\n- Updated the app framework to Tauri 2.13.\n",
+      "published_at": "2026-12-20T11:29:07Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadfactory-v0.3.2",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 388,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadfactory-v0.3.2/SHA256SUMS.txt",
+          "digest": "sha256:4d82492ee53a74df88dcb3b3cb9d3eeb22c7a7fce9b9db109e02930a92019e74"
+        },
+        {
+          "name": "ThreadFactory-0.3.2-win32-x64.zip",
+          "size": 6167856,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadfactory-v0.3.2/ThreadFactory-0.3.2-win32-x64.zip",
+          "digest": "sha256:d89bab4e981317d98e05423a48ecb232c129efac63c3840ab1464de4ef799063"
+        },
+        {
+          "name": "ThreadFactory_0.3.2_x64-setup.exe",
+          "size": 4456231,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadfactory-v0.3.2/ThreadFactory_0.3.2_x64-setup.exe",
+          "digest": "sha256:121020aa684f80b82c8ce8e55d64097e6b94ed64344e120810b95897c651b024"
+        },
+        {
+          "name": "ThreadFactory_0.3.2_x64_en-US.msi",
+          "size": 6324224,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadfactory-v0.3.2/ThreadFactory_0.3.2_x64_en-US.msi",
+          "digest": "sha256:d0ee12f1a3fa5125af083d87edab51df65748e96fcd01423a90368d5f2bb6823"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 364,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadfactory-v0.3.2/toolbox-manifest.json",
+          "digest": "sha256:141ad55993e0da013fbc2eacb7b30278b6d4c342a7b2621153b37c05f26ce025"
+        }
+      ]
+    },
+    {
       "repository": "xheavy0/Threadflow",
       "tag_name": "threadflow-v0.1.1",
       "body": "# Threadflow 0.1.1\n\nSecurity maintenance release. Threadflow now runs on Electron 44.9.3 (was 44.4.3), which fixes GHSA-x562-297c-g43g: pointer lock permission requests could be attributed to the wrong frame. Features, data format and saved repository scans are unchanged.\n\n## Windows downloads\n\n- **Threadflow-Setup-0.1.1.exe** — Windows x64 installer. Node.js is bundled.\n- **Threadflow-0.1.1-win32-x64.zip** — complete portable application. Extract all files and start Threadflow.exe, or install it through ThreadBox using toolbox-manifest.json.\n- **Threadflow-logo.svg / Threadflow-logo.png** — the teal TF mark from the Thread Space icon family.\n- **SHA256SUMS.txt** — checksums for the downloads.\n\n## Validation\n\nEight application tests and the production build passed. The packaged ASAR backend passed the Node-based smoke checks (clean profile, loopback access controls, scanning, frontend assets, restart persistence and Windows icon), and the packaged executable reports Electron 44.9.3. A VulnWatch scan shows no remaining findings for Threadflow. Desktop UI and installer execution were not performed. The Windows executable is not code-signed.\n",
