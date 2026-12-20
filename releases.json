@@ -660,36 +660,36 @@
     },
     {
       "repository": "xheavy0/ThreadVoice",
-      "tag_name": "threadvoice-v0.3.0",
-      "body": "# ThreadVoice v0.3.0\n\nThreadVoice is rewritten in Rust. Electron and Node are gone from the app, the installer shrinks from 108 MB to 3.5 MB, and\nin the tray the app is one process with about 7 MB of private memory.\n\n## Changes\n\n- **Faster text.** Your recording is sent while you still speak, so the text is there sooner after you release the keys:\n  about 2.1–2.8 s with AI formatting in measurements with recorded phrases, 3.2–5.1 s before. Without a live connection the\n  whole recording is sent as before.\n- **New default model, `gpt-transcribe`.** OpenAI ends the 4o models on 26 February 2027. The new one was as good on\n  Georgian in our comparison, costs a quarter less and is the only one that writes along while you speak. The 4o models can\n  still be chosen in Settings → Connection.\n- **The Flow bar is a native window** that never takes the focus. Same look, docking, hover and menu.\n- **New, as in Wispr Flow:** hands-free with Ctrl + Win + Space, Undo after a cancelled recording, a hint when no text box is\n  selected, a warning at 19 and a stop at 20 minutes, Replacements (X always becomes Y), dictation keys of your own, and a\n  choice of what happens when the monthly budget is used up.\n- **The control panel** keeps its pages and opens in WebView2 only while you look at it.\n- **Removed:** Thread (voice control of Threadforge) and the \"Hello Thread\" wake phrase.\n\n## Install or update\n\nInstall or update ThreadVoice from ThreadBox, or download **ThreadVoice-Setup-0.3.0.exe** and run it.\n\n1. Quit the older ThreadVoice from its tray icon. While it runs, the new one leaves the keys to it and waits.\n2. The first start copies your settings, API key, history and this month's spend from `%APPDATA%\\threadvoice` into\n   `%APPDATA%\\ThreadVoice2`. The old folder is only read, never changed, so you can go back to v0.2.0.\n3. A copy that was installed with the older setup stays installed; remove it in Windows Settings → Apps when you no longer\n   want it.\n\nWindows 11, or Windows 10 with WebView2. Dictation requires an internet connection and your own paid OpenAI API access; the\ninstaller is unsigned.\n\n## Validation\n\n- 189 Rust tests and 18 tests of the pages passed, clippy reports nothing.\n- The app from this installer was driven through its windows and pages with a stand-in for OpenAI: taking over old data, the\n  API key, every setting, history, closing and opening again, Quit.\n- Real OpenAI requests were checked with recorded phrases in Georgian and English. Phrases that mix both languages are still\n  the weakest.\n- No known vulnerability or malicious package among the 469 Rust libraries and 28 build tools (OSV, RustSec, npm audit);\n  Microsoft Defender found no threats in the installer.\n- Not exercised before release: dictation with the real keys and microphone into other apps in this version.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-20T09:27:13Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadvoice-v0.3.0",
+      "tag_name": "threadvoice-v0.3.1",
+      "body": "Fixes a fault of v0.3.0: **holding Ctrl + Win sometimes did nothing**, or a recording ended by itself.\n\n## Changes\n\n- ThreadVoice checks whether it missed the release of a key, for example behind the lock screen. v0.3.0 made that check the\n  moment a key went down, when Windows has not yet noted the key as held, and then took the key for released. It happened now\n  and then, and more easily on a busy PC. A key that was just pressed is now left alone.\n- The keyboard is listened to with priority, so a busy PC no longer delays the shortcut.\n\nWindows does not tell ThreadVoice about keys while the window in front runs as administrator; dictation does not start there.\n\n## Install or update\n\nQuit ThreadVoice from its tray icon and update it in ThreadBox, or run **ThreadVoice-Setup-0.3.1.exe**. Settings and history stay.\n\n## Validation\n\n- 191 Rust tests and 18 tests of the pages passed, clippy reports nothing. A new test repeats the delay of Windows: the old\n  code does not start recording in it, the new one does.\n- The app from this installer was driven through its windows and pages with a stand-in for OpenAI, 10 of 10 steps passed.\n  Microsoft Defender found nothing in the installer and the app.\n- Not exercised before release: the fix with a real keyboard.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-20T09:52:45Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadvoice-v0.3.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 94,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.0/SHA256SUMS.txt",
-          "digest": "sha256:4e997e9a7f9cb79dd520429ca63da7081f495f31d6c91bed6305e43b374c46f1"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.1/SHA256SUMS.txt",
+          "digest": "sha256:60c932c7019a43d77a47cfd30671e7b3b3397c7fcfeceb715faca05955e73f90"
         },
         {
-          "name": "ThreadVoice-0.3.0-win32-x64.zip",
-          "size": 5307880,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.0/ThreadVoice-0.3.0-win32-x64.zip",
-          "digest": "sha256:8aff83c013e5881ad190e8d5c1fc52e059e2d7d622dbb2020ad038e6a28379db"
+          "name": "ThreadVoice-0.3.1-win32-x64.zip",
+          "size": 5308358,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.1/ThreadVoice-0.3.1-win32-x64.zip",
+          "digest": "sha256:1c2980bc81c9b0f667704ae1f9aaa6b83c8807417e0dd9dd672f0b932fab2e70"
         },
         {
-          "name": "ThreadVoice-Setup-0.3.0.exe",
-          "size": 3693788,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.0/ThreadVoice-Setup-0.3.0.exe",
-          "digest": "sha256:8d2a3aea22f798879f0d99e5de1e6fe44f1ddd11b4f6531d9356f83f01770748"
+          "name": "ThreadVoice-Setup-0.3.1.exe",
+          "size": 3695245,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.1/ThreadVoice-Setup-0.3.1.exe",
+          "digest": "sha256:153bee80f3b7ce9c2c2215a1f801fec79d09a80fda20cdda2c1bfdb3c4aec1a7"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 333,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.0/toolbox-manifest.json",
-          "digest": "sha256:4de62cc0d1dae9bd605b3e0d0ca0cf928802b410b1f849568f4315d5260c369e"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadvoice-v0.3.1/toolbox-manifest.json",
+          "digest": "sha256:27678ba634e48bfc89ad2f64b9f61e5bb830a4f83041b52de8c29643c2aee584"
         }
       ]
     },
