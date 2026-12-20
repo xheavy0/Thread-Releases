@@ -11,7 +11,6 @@ Download [Thread Toolbox](https://github.com/xheavy0/Thread-Releases/releases/la
 - [ThreadAccount](https://github.com/xheavy0/Thread-Releases/releases/tag/threadaccount-v0.3.0)
 - [Threadlendar](https://github.com/xheavy0/Thread-Releases/releases/tag/threadlendar-v0.2.0)
 - [ThreadStorage Android preview](https://github.com/xheavy0/Thread-Releases/releases/tag/threadstorageandroid-v0.1.0-preview)
-- [ThreadStorage iOS preview](https://github.com/xheavy0/Thread-Releases/releases/tag/threadstorageios-v0.1.0-iphone-preview)
 
 ## Release layout
 

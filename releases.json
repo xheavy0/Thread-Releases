@@ -190,18 +190,6 @@
         "category": "mobile"
       },
       {
-        "repository": "xheavy0/ThreadstorageIOS",
-        "releaseRepository": "xheavy0/Thread-Releases",
-        "appUserModelId": "com.threadstorage.ios",
-        "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/196beb278e30068f80682bf0834b726c663b7011a97b3d4f9d7b16bac48032b4.png",
-          "sha256": "196beb278e30068f80682bf0834b726c663b7011a97b3d4f9d7b16bac48032b4"
-        },
-        "name": "ThreadStorage iOS",
-        "description": "The ThreadStorage app for iOS.",
-        "category": "mobile"
-      },
-      {
         "repository": "xheavy0/ThreadLibrary",
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadlibrary.app",
@@ -923,35 +911,6 @@
           "size": 76801119,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorageandroid-v0.1.0-preview/ThreadStorage_0.1.0_android_arm64-debug.apk",
           "digest": "sha256:1d63adc08eeebd1026a0d9e2d089f9d7da307f04f06e2c19019e6406a6b0cc6e"
-        }
-      ]
-    },
-    {
-      "repository": "xheavy0/ThreadstorageIOS",
-      "tag_name": "threadstorageios-v0.1.0-iphone-preview",
-      "body": "Physical iPhone / iPad ARM64 development build, iOS 15+. Built with the iPhoneOS SDK and verified to contain a physical-device Mach-O executable. This IPA is UNSIGNED and must be signed locally with your own Apple ID before installation.\n\nOn Windows or macOS, use Sideloadly (https://sideloadly.io/), connect the iPhone by USB, select this IPA and sign in inside Sideloadly. Enable Developer Mode on iOS 16+. Free-account signing lasts seven days. A paid Apple Developer account is not required for personal testing. See the attached Georgian instructions.\n\nNo Apple credentials or provisioning profiles are bundled. Native compilation is verified; real-device OAuth, Files/USB and LAN/Tailscale testing remain.\n\nSource: a89e090998f530aac87a3acfbbcc3af4e1fbb983\nIPA SHA-256: 82a6b02d817b0d75489eb7ca746c8b46d08c94f04ef425428c9b2879303560a3",
-      "published_at": "2026-10-06T17:07:42Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadstorageios-v0.1.0-iphone-preview",
-      "draft": false,
-      "prerelease": true,
-      "assets": [
-        {
-          "name": "IPHONE-TESTING.ka.md",
-          "size": 6309,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorageios-v0.1.0-iphone-preview/IPHONE-TESTING.ka.md",
-          "digest": "sha256:01230e57bd1f00c9d8dd5a267a02a45d309689069d63f9ad17ad7b7dec4050e5"
-        },
-        {
-          "name": "ThreadStorage_0.1.0_iphone-build.zip",
-          "size": 39307901,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorageios-v0.1.0-iphone-preview/ThreadStorage_0.1.0_iphone-build.zip",
-          "digest": "sha256:ff4fbd989296e7235b69616395a12c8de315d03a3ba813378982ffced0a87a81"
-        },
-        {
-          "name": "ThreadStorage_0.1.0_iphone-unsigned.ipa",
-          "size": 39858827,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorageios-v0.1.0-iphone-preview/ThreadStorage_0.1.0_iphone-unsigned.ipa",
-          "digest": "sha256:82a6b02d817b0d75489eb7ca746c8b46d08c94f04ef425428c9b2879303560a3"
         }
       ]
     },

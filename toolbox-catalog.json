@@ -183,18 +183,6 @@
       "category": "mobile"
     },
     {
-      "repository": "xheavy0/ThreadstorageIOS",
-      "releaseRepository": "xheavy0/Thread-Releases",
-      "appUserModelId": "com.threadstorage.ios",
-      "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/196beb278e30068f80682bf0834b726c663b7011a97b3d4f9d7b16bac48032b4.png",
-        "sha256": "196beb278e30068f80682bf0834b726c663b7011a97b3d4f9d7b16bac48032b4"
-      },
-      "name": "ThreadStorage iOS",
-      "description": "The ThreadStorage app for iOS.",
-      "category": "mobile"
-    },
-    {
       "repository": "xheavy0/ThreadLibrary",
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadlibrary.app",
