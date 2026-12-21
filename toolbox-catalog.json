@@ -7,8 +7,8 @@
       "appUserModelId": "com.threadforge.app",
       "shortcutIcon": "resources/icon.ico",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974.png",
-        "sha256": "caf10a3cd4e23024b4b459282b5a6268a3a5eeda8b28e3e5ee460c0afcedc974"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/60e0686243ccb7a51d0dac1ecc92ee1f797a5e31828a2fa23a8eb01b9550a9f9.png",
+        "sha256": "60e0686243ccb7a51d0dac1ecc92ee1f797a5e31828a2fa23a8eb01b9550a9f9"
       },
       "name": "Threadforge",
       "description": "Code editor and workspace for AI agents.",
