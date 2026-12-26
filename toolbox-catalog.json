@@ -239,8 +239,8 @@
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617.png",
         "sha256": "a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617"
       },
-      "name": "ThreadFlow",
-      "description": "Generate interactive architecture diagrams and follow API calls, events and data flows back to their source code.",
+      "name": "Threadflow",
+      "description": "Trace data through local code: calls, requests, events, reads and writes with source evidence.",
       "category": "desktop"
     },
     {
