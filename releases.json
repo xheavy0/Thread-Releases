@@ -238,11 +238,11 @@
         "appUserModelId": "com.threadflow.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/65aa448889ae059dece3621eb4274151a1de5fb9ec7a46b080599531d73d78fb.png",
-          "sha256": "65aa448889ae059dece3621eb4274151a1de5fb9ec7a46b080599531d73d78fb"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617.png",
+          "sha256": "a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617"
         },
-        "name": "Threadflow",
-        "description": "Trace data through local code: calls, requests, events, reads and writes with source evidence.",
+        "name": "ThreadFlow",
+        "description": "Generate interactive architecture diagrams and follow API calls, events and data flows back to their source code.",
         "category": "desktop"
       },
       {
@@ -1015,48 +1015,48 @@
     },
     {
       "repository": "xheavy0/Threadflow",
-      "tag_name": "threadflow-v0.1.1",
-      "body": "# Threadflow 0.1.1\n\nSecurity maintenance release. Threadflow now runs on Electron 44.9.3 (was 44.4.3), which fixes GHSA-x562-297c-g43g: pointer lock permission requests could be attributed to the wrong frame. Features, data format and saved repository scans are unchanged.\n\n## Windows downloads\n\n- **Threadflow-Setup-0.1.1.exe** — Windows x64 installer. Node.js is bundled.\n- **Threadflow-0.1.1-win32-x64.zip** — complete portable application. Extract all files and start Threadflow.exe, or install it through ThreadBox using toolbox-manifest.json.\n- **Threadflow-logo.svg / Threadflow-logo.png** — the teal TF mark from the Thread Space icon family.\n- **SHA256SUMS.txt** — checksums for the downloads.\n\n## Validation\n\nEight application tests and the production build passed. The packaged ASAR backend passed the Node-based smoke checks (clean profile, loopback access controls, scanning, frontend assets, restart persistence and Windows icon), and the packaged executable reports Electron 44.9.3. A VulnWatch scan shows no remaining findings for Threadflow. Desktop UI and installer execution were not performed. The Windows executable is not code-signed.\n",
-      "published_at": "2026-10-23T08:52:35Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadflow-v0.1.1",
+      "tag_name": "threadflow-v0.2.0",
+      "body": "# ThreadFlow 0.2.0\n\nExplore a repository's architecture, follow a request to its data store and inspect the source behind a connection.\n\n- Generate an HLD with layer, container, network, API, sequence, data and schema views directly in ThreadFlow.\n- Zoom and pan across maps, follow moving dots in the direction of each connection, and pause or adjust the animation. The dots illustrate direction. Import traces to inspect recorded activity.\n- Organize projects into collapsible categories and drag repositories or categories into a new order.\n- Inspect change impact, paths, architecture rules, earlier scans and links between repositories.\n- Customize the interface in **Settings → Appearance** and look for the new woven knot icon.\n\n## Windows x64\n\nOpen **ThreadBox → Public**, find **ThreadFlow** and choose Install or Update. To install directly, download **Threadflow-Setup-0.2.0.exe**. The app includes Node.js.\n\nFor a portable copy, extract **Threadflow-0.2.0-win32-x64.zip** completely and start **Threadflow.exe**. Rescan older projects to include newly supported configuration files.\n\nThe Windows binaries are unsigned. **SHA256SUMS.txt** lists the checksums of the installer, ZIP, manifest and logos.\n",
+      "published_at": "2026-12-26T23:22:18Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadflow-v0.2.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 450,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/SHA256SUMS.txt",
-          "digest": "sha256:555483a3320dd15feff32f49ac6bd07172781b36c6064b7794b71dc9d90e6387"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/SHA256SUMS.txt",
+          "digest": "sha256:8bfc42d36bd1ab3e713fe3061d9cf6653e845cf19d6cb8b9420b8e0e82c36229"
         },
         {
-          "name": "Threadflow-0.1.1-win32-x64.zip",
-          "size": 164601002,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/Threadflow-0.1.1-win32-x64.zip",
-          "digest": "sha256:a4177cf6fd1a0cbaf788ac592e85ab6e8b07f6ff6800a80dda2a8a1e30ff3b85"
+          "name": "Threadflow-0.2.0-win32-x64.zip",
+          "size": 164821091,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/Threadflow-0.2.0-win32-x64.zip",
+          "digest": "sha256:758d08ad145b09ea02c9d05ebe3d89e13161afcff0e3c0357153bdd2bd73b511"
         },
         {
           "name": "Threadflow-logo.png",
-          "size": 45057,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/Threadflow-logo.png",
-          "digest": "sha256:30702f0236c84f391b2ac2f64e65989337af71edd2e7165a04f62a7c26c7b470"
+          "size": 31266,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/Threadflow-logo.png",
+          "digest": "sha256:95b21f7c3a0a00c53ff8317d3a6f2ec86db17ccd02bb693e029efbbf35403a2b"
         },
         {
           "name": "Threadflow-logo.svg",
-          "size": 1426,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/Threadflow-logo.svg",
-          "digest": "sha256:38bf82a97b2a29cc374bf198126d137b8fdcf2db6be5b3b71cefdea80682afb0"
+          "size": 970,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/Threadflow-logo.svg",
+          "digest": "sha256:576272914d2e9aa918468b22decb6c18037e2d6c198fb146c2015b4cc03a7714"
         },
         {
-          "name": "Threadflow-Setup-0.1.1.exe",
-          "size": 113908714,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/Threadflow-Setup-0.1.1.exe",
-          "digest": "sha256:aede530a439a38f36ed783c198ba679da998ec0da4ab201deb9c20d5e0e6e8e5"
+          "name": "Threadflow-Setup-0.2.0.exe",
+          "size": 123000328,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/Threadflow-Setup-0.2.0.exe",
+          "digest": "sha256:6462d33607776508a6858aca0124fdd92a4f338e4eb3b71c7d2db60f9321e2c8"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 343,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:094db36b20bb51dcdf2cf132efcef5459151f97a41924237f51611485544ede8"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadflow-v0.2.0/toolbox-manifest.json",
+          "digest": "sha256:e028f1d7c3bbffb1f64bd6d2dde51a3400588a7d3ee9cbdbdf73789034c14120"
         }
       ]
     },
