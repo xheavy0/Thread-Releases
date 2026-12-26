@@ -436,8 +436,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "app.threaddraw.board",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a4f9ef01e780a1bbfbae3253e3e4b531cac57d9da98aef11d16737e906846d29.png",
-        "sha256": "a4f9ef01e780a1bbfbae3253e3e4b531cac57d9da98aef11d16737e906846d29"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/48ee19e0af63f1ca530c62c20d8ba9323983d1662278c67084ac93a8a43b01e1.png",
+        "sha256": "48ee19e0af63f1ca530c62c20d8ba9323983d1662278c67084ac93a8a43b01e1"
       },
       "name": "ThreadDraw",
       "description": "Desktop whiteboard for drawing, mind maps, project planning and presentations.",

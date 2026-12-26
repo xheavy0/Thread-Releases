@@ -438,8 +438,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "app.threaddraw.board",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a4f9ef01e780a1bbfbae3253e3e4b531cac57d9da98aef11d16737e906846d29.png",
-          "sha256": "a4f9ef01e780a1bbfbae3253e3e4b531cac57d9da98aef11d16737e906846d29"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/48ee19e0af63f1ca530c62c20d8ba9323983d1662278c67084ac93a8a43b01e1.png",
+          "sha256": "48ee19e0af63f1ca530c62c20d8ba9323983d1662278c67084ac93a8a43b01e1"
         },
         "name": "ThreadDraw",
         "description": "Desktop whiteboard for drawing, mind maps, project planning and presentations.",
@@ -1377,42 +1377,42 @@
     },
     {
       "repository": "xheavy0/ThreadDraw",
-      "tag_name": "threaddraw-v0.2.0",
-      "body": "## ThreadDraw for Windows\n\nThreadDraw now opens in its own desktop window. Launch it from the Start menu or run the portable app. The whiteboard, mind maps, planning views, presentations and local text recognition work in the same window. No browser tab or separate server console is needed.\n\n- Drag the top row to move the window. Double-click an empty area to maximize or restore it.\n- Use **Ctrl+B** for the sidebar, **Alt+Left / Right** for board history, **Ctrl+K** for search and **Ctrl+,** for settings.\n- Starting ThreadDraw again brings the existing window forward. Closing the window saves the current board and stops the embedded local server.\n\n## Choose one download\n\n- **ThreadDraw-0.2.0-setup.exe** installs the app for your Windows account and can download WebView2 Runtime if needed.\n- **ThreadDraw.exe** is the portable x64 app. It requires Microsoft Edge WebView2 Runtime.\n- **ThreadDraw-0.2.0-win32-x64.zip** contains the portable app for Thread Toolbox.\n\nThe Windows files are unsigned. SHA-256 checksums are included in `SHA256SUMS.txt`.\n\n## Bring your boards from 0.1.0\n\nKeep your [previous version](https://github.com/xheavy0/Thread-Releases/releases/tag/threaddraw-v0.1.0) until you have exported your boards. Open each board in the original browser profile and choose **Export → ThreadDraw board**. Then choose **Import** in the new desktop window and select the saved `.threaddraw` file.\n\nThe desktop app has its own storage. Local settings, version history and library items stay in the browser profile. Links created in the desktop app work on the same computer while ThreadDraw is running.\n",
-      "published_at": "2026-12-26T10:16:29Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threaddraw-v0.2.0",
+      "tag_name": "threaddraw-v0.2.1",
+      "body": "## ThreadDraw 0.2.1 for Windows\n\n- Organize boards in folders and subfolders. Create a folder next to **Boards**, then drag a board into it or use **Move to folder**.\n- Rename or move a folder from its menu. Removing a folder moves its contents up one level and keeps your boards.\n- Move a board to **Trash** directly from the sidebar. Choose **Undo** immediately or restore it from Trash later.\n- The editor menu no longer shows the Excalidraw social links.\n- Look for the new pen and blue-violet stroke icon in Windows and ThreadBox.\n\n## Download\n\n- **ThreadDraw-0.2.1-setup.exe** installs ThreadDraw for the current Windows user.\n- **ThreadDraw.exe** runs as a portable Windows x64 app with Microsoft Edge WebView2 Runtime.\n- **ThreadDraw-0.2.1-win32-x64.zip** is the portable package used by ThreadBox.\n\nThe Windows binaries are unsigned. SHA-256 checksums are included in `SHA256SUMS.txt`.\n\nIf you still use the browser version (0.1.0), export your boards from the original browser profile with **Export → ThreadDraw board** and import the saved `.threaddraw` files in the desktop app.\r\n",
+      "published_at": "2026-12-26T19:44:04Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threaddraw-v0.2.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 359,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.0/SHA256SUMS.txt",
-          "digest": "sha256:ab571acf8f4eccbf35e9dffdd16f9d4f52fd32aa9599b5b5720b907e1f650674"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/SHA256SUMS.txt",
+          "digest": "sha256:fed702cfc9aa08b66a462ef424a2139e89a11a21da996dd9cf453f25d70c70e0"
         },
         {
-          "name": "ThreadDraw-0.2.0-setup.exe",
-          "size": 26555619,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.0/ThreadDraw-0.2.0-setup.exe",
-          "digest": "sha256:b637bafe85434bc59d4878d56cc970596ac8fa3bdf7ac42dea12db9262345b31"
+          "name": "ThreadDraw-0.2.1-setup.exe",
+          "size": 26964229,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/ThreadDraw-0.2.1-setup.exe",
+          "digest": "sha256:fe86cc68604160d37fb9ea23e4ce7061db2e0feffae16c3b4cdd6d258e002a7e"
         },
         {
-          "name": "ThreadDraw-0.2.0-win32-x64.zip",
-          "size": 29664653,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.0/ThreadDraw-0.2.0-win32-x64.zip",
-          "digest": "sha256:48505935be0b5d95bc1e009f45a8af25f6def4c0f407e1712ceb772ce6e5d87e"
+          "name": "ThreadDraw-0.2.1-win32-x64.zip",
+          "size": 30013979,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/ThreadDraw-0.2.1-win32-x64.zip",
+          "digest": "sha256:91a93ed2cdaadddfa76c222b99ef33cd36564a25c7931e17e9641db6b0d6cd9b"
         },
         {
           "name": "ThreadDraw.exe",
-          "size": 51171328,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.0/ThreadDraw.exe",
-          "digest": "sha256:0ae541d78e0af3c58c8f09023128c18f70bfcd81e284a5ec8bec41caafd45385"
+          "size": 51527680,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/ThreadDraw.exe",
+          "digest": "sha256:9f1c03d55954cfc4408205a9b48856cee77d91d56f13d0e3cc403b3e405f8961"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 364,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.0/toolbox-manifest.json",
-          "digest": "sha256:778d702ea2fcb8170f18f126b606388b165e571c250b9b49c8c0421d40eef918"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/toolbox-manifest.json",
+          "digest": "sha256:1fb5b987c95991368f2f42d3098727efd7936c71cca8effed2af6761edb22bba"
         }
       ]
     }
