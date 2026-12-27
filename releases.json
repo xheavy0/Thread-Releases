@@ -963,36 +963,36 @@
     },
     {
       "repository": "xheavy0/ThreadBoard",
-      "tag_name": "threadboard-v0.5.0",
-      "body": "Threadboard 0.5.0 adds 84 themes and a GitHub activity calendar that follows your accent color.\n\n## Appearance\n\nOpen **Account → Settings → Appearance** or press **Ctrl+,**. Changes take effect immediately and are saved on this device.\n\n- Pick a light, dark or system color mode. You can save a different theme, font and palette for light and dark modes.\n- Choose an accent from the swatches, enter a hex value or use the color picker. The GitHub contribution calendar and its legend use the same shades. Empty days stay neutral.\n- Customize button, background and text colors. Copy a theme as JSON or import a theme file.\n- Under **Advanced**, adjust fonts, scale, contrast and motion. Customize diff markers, typing preferences, sidebar transparency and workspace backgrounds.\n- At larger interface scales, the sidebar collapses on narrow windows to keep the dashboard usable.\n\nDesktop notifications and tray behavior are now under **Settings → General**. Resetting appearance preserves accounts, imported themes and tray preferences.\n\n## Windows x64\n\n- `Threadboard_0.5.0_x64-setup.exe` for standard installation\n- `Threadboard_0.5.0_x64_en-US.msi` for MSI installation\n- `Threadboard-0.5.0-win-x64.zip` for the portable app\n\nThe Windows binaries are unsigned.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-26T20:03:42Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadboard-v0.5.0",
+      "tag_name": "threadboard-v0.5.1",
+      "body": "Threadboard 0.5.1 fixes moving the window.\n\n- **Fixed:** after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n\n## Windows x64\n\n- `Threadboard_0.5.1_x64-setup.exe` for standard installation\n- `Threadboard_0.5.1_x64_en-US.msi` for MSI installation\n- `Threadboard-0.5.1-win-x64.zip` for the portable app\n\nThe Windows binaries are unsigned.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-27T21:46:06Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadboard-v0.5.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Threadboard-0.5.0-win-x64.zip",
-          "size": 6137167,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.0/Threadboard-0.5.0-win-x64.zip",
-          "digest": "sha256:3799bcc305b84c46ec865dea25b3d8302cb48842bd2ca7d3433cd56492cc3b0f"
+          "name": "Threadboard-0.5.1-win-x64.zip",
+          "size": 5861550,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.1/Threadboard-0.5.1-win-x64.zip",
+          "digest": "sha256:d91ef4321f6473acf7d1d2efd22fd9e7e61c2eadcce79790c308c526e153725d"
         },
         {
-          "name": "Threadboard_0.5.0_x64-setup.exe",
-          "size": 4446459,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.0/Threadboard_0.5.0_x64-setup.exe",
-          "digest": "sha256:4b11bcad916490600dd2e458282e29727045daaeb1d5a5857d7d9b0ac1c81e55"
+          "name": "Threadboard_0.5.1_x64-setup.exe",
+          "size": 4442563,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.1/Threadboard_0.5.1_x64-setup.exe",
+          "digest": "sha256:205957c5ff647b6c7a8dfa814786503b6581323a4e820baff69b0e74f4842410"
         },
         {
-          "name": "Threadboard_0.5.0_x64_en-US.msi",
-          "size": 6197248,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.0/Threadboard_0.5.0_x64_en-US.msi",
-          "digest": "sha256:805e8175040ade5c1f0777f90f7922b0dacb2856446bba01e041ae2330e24208"
+          "name": "Threadboard_0.5.1_x64_en-US.msi",
+          "size": 6201344,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.1/Threadboard_0.5.1_x64_en-US.msi",
+          "digest": "sha256:82577a1710151dda0607fecaa63d0162532ed8d6578a88169e112837240bff8e"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 409,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.0/toolbox-manifest.json",
-          "digest": "sha256:2e8a18d4691187c88c4a152f46f72ce066b72ba9507b58fefc6f5e39adb3ecf6"
+          "size": 387,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadboard-v0.5.1/toolbox-manifest.json",
+          "digest": "sha256:db26957f5ad2f8d481bdb5c2a31f0a21e3aac6966a9edfb00db843de0fb423dd"
         }
       ]
     },
