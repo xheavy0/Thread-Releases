@@ -479,42 +479,42 @@
   "releases": [
     {
       "repository": "xheavy0/Threadforge",
-      "tag_name": "threadforge-v1.0.27",
-      "body": "Threadforge 1.0.27 fixes the floating agent window.\n\n- **Answers end the wait.** When you answer an agent's question in the floating window, with a choice, Enter or Esc, the agent now shows as working again and then as ready when it is done. Before, it stayed \"waiting\" until something was typed in its terminal.\n\nThe installer is for the current user and is not signed, so Windows may warn. Threadforge 1.0.26 offers this version as an update, and Thread Toolbox installs it as before.\n\nWindows x64 NSIS installer with the matching update manifest and checksums. Real accounts, the microphone, the phone and the installed application are checked by the owner.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-21T09:31:49Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadforge-v1.0.27",
+      "tag_name": "threadforge-v1.0.28",
+      "body": "Threadforge 1.0.28 has a new logo.\n\n- **New logo.** An F made of three prompt chevrons on a dark tile replaces the folded TF frame. You see it in the program icon, the taskbar, the tray, the installer, the opening animation and the connection windows. The small sizes are drawn separately, so the icon stays sharp in the taskbar.\n\nNothing else in the program changes.\n\nThe installer is for the current user and is not signed, so Windows may warn. Threadforge 1.0.27 offers this version as an update, and Thread Toolbox installs it as before. Windows can show the old icon on an existing shortcut until it refreshes its icon cache.\n\nWindows x64 NSIS installer with the matching update manifest and checksums. Real accounts, the microphone, the phone and the installed application are checked by the owner.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-27T22:40:19Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadforge-v1.0.28",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 185,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.27/SHA256SUMS.txt",
-          "digest": "sha256:a81a3ce5f2ef94854f62b5bec70c109eb8f9566145f5e17dfdfe7cff8a5a9279"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.28/SHA256SUMS.txt",
+          "digest": "sha256:ec424822acfd9dcbaaa8d5ec996a2997fd8f9aba1c88ed96918d7194aa961518"
         },
         {
-          "name": "Threadforge-1.0.27-win32-x64.zip",
-          "size": 26986785,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.27/Threadforge-1.0.27-win32-x64.zip",
-          "digest": "sha256:5950a889626ecfa5bb0a1f973910e4692eae8acf32daa45e77fdcdb6409b37cb"
+          "name": "Threadforge-1.0.28-win32-x64.zip",
+          "size": 27011990,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.28/Threadforge-1.0.28-win32-x64.zip",
+          "digest": "sha256:92bb265bccdbf55f0ee21bdd496c01196e059b2fc46fc533c4348749e3fcb35b"
         },
         {
-          "name": "Threadforge-Setup-1.0.27.exe",
-          "size": 18948777,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.27/Threadforge-Setup-1.0.27.exe",
-          "digest": "sha256:0a597ca9e7309ec8009a3b37d987b4ae439d84d320b65c376231f6c2241da1ad"
+          "name": "Threadforge-Setup-1.0.28.exe",
+          "size": 18950710,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.28/Threadforge-Setup-1.0.28.exe",
+          "digest": "sha256:5f1695cff6342212acdfbceebbcc63ab4d3bdf84aecb2b3e6cdb25430d779b57"
         },
         {
           "name": "threadforge-update.json",
           "size": 407,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.27/threadforge-update.json",
-          "digest": "sha256:561667e42e1c3c8a9dffa2f0b21be2e31f57c7b416e00e03299732eefc1b5661"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.28/threadforge-update.json",
+          "digest": "sha256:d6357d7f438241aab6293eedc1e62f7822d5b703181ebff0067580e33b3eaf53"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 330,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.27/toolbox-manifest.json",
-          "digest": "sha256:e4f48e49be18d1a6200816dc6629166c71a0671a86c5ade3db65a12740f1fd20"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadforge-v1.0.28/toolbox-manifest.json",
+          "digest": "sha256:bda77270fff15a5a8c4389a9aa11c7ca8f5f010267a7de343da937192243501a"
         }
       ]
     },
