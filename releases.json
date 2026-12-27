@@ -549,36 +549,36 @@
     },
     {
       "repository": "xheavy0/Threadnote",
-      "tag_name": "threadnote-v0.1.4",
-      "body": "- ThreadNote now runs on Rust. The installer is about 5 MB instead of 112 MB.\n- Your notes and settings stay as they are.\n- Pasted Markdown becomes headings, lists, quotes, code and tables.\n- Links to a block open the page at that block.\n- Web bookmarks show a title, description and image.\n- Tables have a calculation row, and large databases load in parts.\n- Settings → Data lists your backups and can restore one.\n",
-      "published_at": "2026-12-20T11:04:00Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadnote-v0.1.4",
+      "tag_name": "threadnote-v0.1.5",
+      "body": "# ThreadNote 0.1.5\n\n- Fixed: after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n",
+      "published_at": "2026-12-27T21:49:06Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadnote-v0.1.5",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 278,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.4/SHA256SUMS.txt",
-          "digest": "sha256:0f14608d23b1636c49d50cd371cb0bd14759a38385378edb27a49a38cf8c205b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/SHA256SUMS.txt",
+          "digest": "sha256:cda1a238b3c082169d1ea8459c34e61073b85a06473bea275b892b6fca9dc453"
         },
         {
-          "name": "Threadnote-0.1.4-setup.exe",
-          "size": 5610128,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.4/Threadnote-0.1.4-setup.exe",
-          "digest": "sha256:25868d2feb7cd2b2288ac0e98fc147cd3b365092aac28d50ca4145bf04f9f1f7"
+          "name": "Threadnote-0.1.5-setup.exe",
+          "size": 5602660,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/Threadnote-0.1.5-setup.exe",
+          "digest": "sha256:c6cc24eccda3815b1d843680e0ba802886c8fec294e052bff10699ccc123457d"
         },
         {
-          "name": "Threadnote-0.1.4-win32-x64.zip",
-          "size": 7593429,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.4/Threadnote-0.1.4-win32-x64.zip",
-          "digest": "sha256:0d88cb01b256907caad4fd7b69906a495240e6e318b6b8a9797224762f17b6ba"
+          "name": "Threadnote-0.1.5-win32-x64.zip",
+          "size": 7586624,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/Threadnote-0.1.5-win32-x64.zip",
+          "digest": "sha256:6b9be7a739c81e732b5b777364abdb97e546c0a4fa0f65ce2ac19bed4bbb438b"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 334,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.4/toolbox-manifest.json",
-          "digest": "sha256:0ead4c1a0964daf3f7d6e2be8a93e124f5ed43d205eae3b026aaef9a3a4d06e0"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/toolbox-manifest.json",
+          "digest": "sha256:f1b839796982cc095ae598e48ec25ae0d43e43e97eed964482360e3544ea6a04"
         }
       ]
     },
