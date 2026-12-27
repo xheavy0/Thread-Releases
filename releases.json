@@ -112,8 +112,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadaura.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179.png",
-          "sha256": "aa682e27d330223f8712daa8f2444e40f82b558d0a963a47acbcccad3ff32179"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/426f908883df497a64f3e6da1f31e810da534b2cd3fe5e310bc52c7a217fb937.png",
+          "sha256": "426f908883df497a64f3e6da1f31e810da534b2cd3fe5e310bc52c7a217fb937"
         },
         "name": "ThreadAura",
         "description": "Wallpapers, animations, and a scene editor.",
@@ -196,8 +196,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadboard.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62.png",
-          "sha256": "51460dfefc2d714e7bc5ce5df4016c9ac7f2bb131955a3d627ff968a084b0a62"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/741aba93f2ba8f933cbc57fea024f10d0f164ba9316da8849d50be794f1e18df.png",
+          "sha256": "741aba93f2ba8f933cbc57fea024f10d0f164ba9316da8849d50be794f1e18df"
         },
         "name": "ThreadBoard",
         "description": "A desktop GitHub client for repositories, pull requests, issues and Actions, with multiple accounts.",
@@ -232,8 +232,8 @@
         "appUserModelId": "com.threadflow.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/65aa448889ae059dece3621eb4274151a1de5fb9ec7a46b080599531d73d78fb.png",
-          "sha256": "65aa448889ae059dece3621eb4274151a1de5fb9ec7a46b080599531d73d78fb"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617.png",
+          "sha256": "a04cc5d297854ae61ea6b7cac04754479c6dc823be6d46e8cb010cbf315dc617"
         },
         "name": "Threadflow",
         "description": "Trace data through local code: calls, requests, events, reads and writes with source evidence.",
@@ -455,8 +455,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "app.slopcord.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5.png",
-          "sha256": "b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f205a513ca46165e45692bbc2b691abde79ba649a1178a0f25b8477b00eb31f9.png",
+          "sha256": "f205a513ca46165e45692bbc2b691abde79ba649a1178a0f25b8477b00eb31f9"
         },
         "name": "Slopcord",
         "description": "Chat, voice calls and screen sharing with friends on a private server.",
