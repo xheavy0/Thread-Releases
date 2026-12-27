@@ -922,42 +922,42 @@
     },
     {
       "repository": "xheavy0/ThreadLibrary",
-      "tag_name": "threadlibrary-v0.2.0",
-      "body": "# ThreadLibrary 0.2.0\n\nDownload **ThreadLibrary-Setup-0.2.0.exe** for Windows x64. The installer runs per user and requires the Microsoft Edge WebView2 runtime. The portable ZIP contains the same executable. The Windows files are unsigned. Compare the download with `SHA256SUMS.txt` before running it.\n\n## What's new\n\n- The desktop app runs on Rust and Tauri 2. The executable includes the library, UI and stdio MCP server. No separate Node.js installation is required.\n- Browse 94 design systems, 46,743 component entries, 8,977 motion entries and 21,848 icons. The motion collection includes 5,992 local animations.\n- Open **Motion → Interactions → New** for 821 new examples across hover, click, sending, receiving and sign-in. Each has a live demo and a vector timeline. These are independent examples inspired by public listings. Payment, authentication and message delivery are simulated.\n- Copy the original instructions or design tokens directly from a card. The direct chat sender and conversation picker have been removed.\n\n## Upgrading from 0.1.x\n\nThe desktop app reuses existing project registrations and pending handoffs in the ThreadLibrary profile. Favorites, starter kits and appearance settings start fresh in WebView2. Review **Connections** and replace previous Node-based MCP commands with the native executable and `--mcp`. Automatic setup preserves conflicting entries.\n\n## Verification\n\nThe 40 application tests and three Rust tests passed. The build checked 2,718 referenced blobs. The executable extracted from the installer passed an isolated MCP test with seven tools. The standalone executable and the copies in the installer and ZIP matched byte for byte. Verification did not run the installer or launch the desktop window.\n",
-      "published_at": "2026-12-26T21:19:38Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadlibrary-v0.2.0",
+      "tag_name": "threadlibrary-v0.2.1",
+      "body": "# ThreadLibrary 0.2.1\n\n- Fixed: after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n\nDownload **ThreadLibrary-Setup-0.2.1.exe** for Windows x64, or update through ThreadBox. The Windows files are unsigned. Compare the download with `SHA256SUMS.txt` before running it.\n",
+      "published_at": "2026-12-27T21:48:05Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadlibrary-v0.2.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 368,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.0/SHA256SUMS.txt",
-          "digest": "sha256:3a0ae6df6531e88bd88c75d21a0162edd102624ebaf65e3d9e0bfe644acb3af4"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.1/SHA256SUMS.txt",
+          "digest": "sha256:158af08756ceda5e8ead3e6ce4fe013b6a0856026a072942f819e4ddc70f6d2d"
         },
         {
-          "name": "ThreadLibrary-0.2.0-win32-x64.zip",
-          "size": 42207465,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.0/ThreadLibrary-0.2.0-win32-x64.zip",
-          "digest": "sha256:442a5a3d1069c8c860395a2c5c87f1c648ac92c0d8b23bbebd7db81363c8af12"
+          "name": "ThreadLibrary-0.2.1-win32-x64.zip",
+          "size": 42206753,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.1/ThreadLibrary-0.2.1-win32-x64.zip",
+          "digest": "sha256:75aff933e3345ee0359b1ed570ab7bff7d212d0861c317217d3556a61cb44a11"
         },
         {
-          "name": "ThreadLibrary-Setup-0.2.0.exe",
-          "size": 40805334,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.0/ThreadLibrary-Setup-0.2.0.exe",
-          "digest": "sha256:8c38f837ec96149bc02716e2979818348ce3c53bf2d7a83d7db2a7d03fecd1d6"
+          "name": "ThreadLibrary-Setup-0.2.1.exe",
+          "size": 40809883,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.1/ThreadLibrary-Setup-0.2.1.exe",
+          "digest": "sha256:9c2394459678c052fc7242aedafff17786da37892987e94573c13417120e2126"
         },
         {
           "name": "ThreadLibrary.exe",
-          "size": 51412992,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.0/ThreadLibrary.exe",
-          "digest": "sha256:e21f8562b3133f815ff1e8a2f25f2a875d62092c3f209fa57ef74718a6275571"
+          "size": 51412480,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.1/ThreadLibrary.exe",
+          "digest": "sha256:3f1c9deb0fa2e2ce284535c254c3c23f48049546e4ada54776592e6e2b7bf4e9"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 348,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.0/toolbox-manifest.json",
-          "digest": "sha256:208fbefcbccf794f4333d1ac09ecbe8113e7355aad8e36657547dcd09b747d48"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadlibrary-v0.2.1/toolbox-manifest.json",
+          "digest": "sha256:0ce78c536c3a54da5d386ec00e4171076ddf2e1158b2b2d06bad822e6e642e67"
         }
       ]
     },
