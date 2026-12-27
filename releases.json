@@ -584,30 +584,30 @@
     },
     {
       "repository": "xheavy0/Threadshot",
-      "tag_name": "threadshot-v0.2.4",
-      "body": "## What's new\n\n- **The capture shortcut answers at once.** The frozen screen now appears about a tenth of a second after Shift+PrintScreen, even right after start-up or on a busy computer. Before, nothing showed until WebView2 had loaded, which could take several seconds and looked like a freeze. You can already drag an area and press Enter while the buttons are still loading.\n- **Esc always closes a capture**, also after you have switched to another program. A second press of the shortcut is no longer lost.\n- **Recovers by itself.** If WebView2 crashes or hangs, Threadshot replaces it, and open editors and pins come back.\n- **A slow or missing folder no longer holds up the next capture.** Every picture reaches the clipboard first, and no file is ever written over another.\n- **A shortcut held by another program** is taken as soon as it is free, and Threadshot tells you when it stays taken.\n\n## Install\n\nDownload `Threadshot Setup 0.2.4.exe` and run it, or update from Thread Toolbox. Your settings, shortcuts and capture folder are kept.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-23T21:55:18Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.4",
+      "tag_name": "threadshot-v0.2.5",
+      "body": "## What's new\n\n- **Fixed:** after a click on the top row, a Threadshot window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n\n## Install\n\nDownload `Threadshot Setup 0.2.5.exe` and run it, or update from ThreadBox. Your settings, shortcuts and capture folder are kept.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-27T21:44:13Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.5",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Threadshot-0.2.4-win32-x64.zip",
-          "size": 4274360,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.4/Threadshot-0.2.4-win32-x64.zip",
-          "digest": "sha256:03762c94eaecaaff20c170500573b08a37e78d64b01797e5e180973540736e7b"
+          "name": "Threadshot-0.2.5-win32-x64.zip",
+          "size": 4274334,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/Threadshot-0.2.5-win32-x64.zip",
+          "digest": "sha256:b6cee5ec7efb798db82b6129c7211f7a17b7c4ffcb20b111719e37468a047f47"
         },
         {
-          "name": "Threadshot.Setup.0.2.4.exe",
-          "size": 3042184,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.4/Threadshot.Setup.0.2.4.exe",
-          "digest": "sha256:81609afa11b82ff141550c6e2d2e1f0aed06e31384767a22852e85fd317c73b5"
+          "name": "Threadshot.Setup.0.2.5.exe",
+          "size": 3038920,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/Threadshot.Setup.0.2.5.exe",
+          "digest": "sha256:7a95fe790d178a023c028d168abe59ef2fe3f93fb7f9673f28976a5966a8f341"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 326,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.4/toolbox-manifest.json",
-          "digest": "sha256:f060aa3c35be5eed2efe01573338fa7e28dc50f35a4a5a9d49d3f70e1f278a4b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/toolbox-manifest.json",
+          "digest": "sha256:a9ea7e51bc9f39f2733c7834ff625b714ab5a64ac9c21ff8cd08234aa88a1980"
         }
       ]
     },
