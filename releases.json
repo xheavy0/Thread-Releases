@@ -4,7 +4,8 @@
     "excludedRepositories": [
       "xheavy0/ThreadOS",
       "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace"
+      "xheavy0/ThreadSpace",
+      "xheavy0/Threadlendar"
     ],
     "schemaVersion": 1,
     "apps": [
@@ -116,18 +117,6 @@
         },
         "name": "ThreadAura",
         "description": "Wallpapers, animations, and a scene editor.",
-        "category": "desktop"
-      },
-      {
-        "repository": "xheavy0/Threadlendar",
-        "releaseRepository": "xheavy0/Thread-Releases",
-        "publishReleases": false,
-        "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/97c23135e4ca3b83107fabfcb75f2647bc085af301bd9fc4210d4f3a2d6fb64c.png",
-          "sha256": "97c23135e4ca3b83107fabfcb75f2647bc085af301bd9fc4210d4f3a2d6fb64c"
-        },
-        "name": "Threadlendar",
-        "description": "A Windows dock for your apps and files.",
         "category": "desktop"
       },
       {
@@ -471,6 +460,18 @@
         },
         "name": "Slopcord",
         "description": "Chat, voice calls and screen sharing with friends on a private server.",
+        "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/Threadbots",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "com.threadbots.app",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/742afced28cb679bff843bd5ab9161ce4d9572f2261a503025d5f2e353f67fd0.png",
+          "sha256": "742afced28cb679bff843bd5ab9161ce4d9572f2261a503025d5f2e353f67fd0"
+        },
+        "name": "Threadbot",
+        "description": "Desktop workspace for AI teammates: chats, teams, tasks and files, with a floating panel that follows your Claude Code sessions.",
         "category": "desktop"
       }
     ]
@@ -1459,6 +1460,41 @@
           "size": 350,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.2/toolbox-manifest.json",
           "digest": "sha256:211dd6d54b842af2109596dc1b8e5469fec88f62eacb0734929936bcc423f4bf"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/Threadbots",
+      "tag_name": "threadbots-v0.3.5",
+      "body": "First public release of Threadbot, a Windows 10/11 desktop workspace for AI teammates.\n\n- Give each Bot its own chat, face, model and effort. Use your Claude, ChatGPT or Gemini account, an API key, or a local Ollama model.\n- Put Bots in teams, hand out work, and follow it on the task board and in Inbox.\n- Watch Claude Code sessions in the floating panel and answer their permission requests there. The hooks are installed only when you choose it in Settings.\n- Create and edit documents, spreadsheets, slides, PDFs, whiteboards and charts in Artifacts.\n- Share folders with Bots for reading, connect other apps, schedule routines and pair an Android phone.\n\n## Good to know\n\n- Chats, settings and files stay on your PC. API keys are kept in Windows Credential Manager. What you send to a Bot goes to the model provider you chose, and API use is billed by that provider.\n- The app is not signed, so Windows SmartScreen may ask you to confirm the first start.\n- This version passed its automated tests. The tray, the floating panel and use with several monitors have not been checked by hand yet.\n\n## Install\n\nInstall it from ThreadBox, or download `Threadbots-Windows-0.3.5-setup.exe`. In the ZIP, keep `Threadbots.exe` and `threadbots-hook.exe` together.\n\nThreadbot is based on the MIT-licensed Windows version of [Coucou](https://github.com/Louis-CFM/coucou) by Louis Raillé. The licence and third-party notices are in the ZIP.\n",
+      "published_at": "2026-12-27T21:41:20Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.3.5",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 285,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.3.5/SHA256SUMS.txt",
+          "digest": "sha256:356e3c79b62a44b7dd8cb03919506e69f299764b12ffe9251a11ba26aefa461b"
+        },
+        {
+          "name": "Threadbot-0.3.5-win32-x64.zip",
+          "size": 5965260,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.3.5/Threadbot-0.3.5-win32-x64.zip",
+          "digest": "sha256:195f84b3091d64233584a3f835da043522a0949e59b4ba6c479cf50bd6e2a582"
+        },
+        {
+          "name": "Threadbots-Windows-0.3.5-setup.exe",
+          "size": 5116498,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.3.5/Threadbots-Windows-0.3.5-setup.exe",
+          "digest": "sha256:b37373d846822c5d5c9e41a89fbe5bc39e8867f376db1a88843e028463b0f841"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 381,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.3.5/toolbox-manifest.json",
+          "digest": "sha256:800e19034f88b5e7a5e9c03506eeaaa07961879566e1c9c3b0070f55bc56f2cc"
         }
       ]
     }
