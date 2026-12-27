@@ -104,23 +104,11 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadaura.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9.png",
-        "sha256": "25125168c418339e61efb5f570e55d8df6931dd2e8075a57d7b9581d611003b9"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/283f6593438b3194bd77617aa88619a7a8b19ccef129da296cecd4edd2753cb3.png",
+        "sha256": "283f6593438b3194bd77617aa88619a7a8b19ccef129da296cecd4edd2753cb3"
       },
       "name": "ThreadAura",
       "description": "Wallpapers, animations, and a scene editor.",
-      "category": "desktop"
-    },
-    {
-      "repository": "xheavy0/Threadlendar",
-      "releaseRepository": "xheavy0/Thread-Releases",
-      "publishReleases": false,
-      "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/97c23135e4ca3b83107fabfcb75f2647bc085af301bd9fc4210d4f3a2d6fb64c.png",
-        "sha256": "97c23135e4ca3b83107fabfcb75f2647bc085af301bd9fc4210d4f3a2d6fb64c"
-      },
-      "name": "Threadlendar",
-      "description": "A Windows dock for your apps and files.",
       "category": "desktop"
     },
     {
@@ -446,30 +434,43 @@
     {
       "repository": "xheavy0/Threadbot-Android",
       "releaseRepository": "xheavy0/Thread-Releases",
-      "name": "Threadbot-Android",
-      "description": "Threadbot for Android · Pair a phone with the desktop workspace using a one-time QR code.",
-      "category": "mobile",
       "logo": {
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf.png",
         "sha256": "6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf"
-      }
+      },
+      "name": "Threadbot-Android",
+      "description": "Threadbot for Android · Pair a phone with the desktop workspace using a one-time QR code.",
+      "category": "mobile"
     },
     {
       "repository": "xheavy0/Slopcord",
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "app.slopcord.desktop",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/11fe96a56c03cf9dc5f1a27856513a08cf5b4b15ea1774066925d20762bb71c4.png",
+        "sha256": "11fe96a56c03cf9dc5f1a27856513a08cf5b4b15ea1774066925d20762bb71c4"
+      },
       "name": "Slopcord",
       "description": "Chat, voice calls and screen sharing with friends on a private server.",
-      "category": "desktop",
+      "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/Threadbots",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "com.threadbots.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/8a8dbd49cda63578dcbd781113e6f5dfbeae4a2b9f52e2690189a55ff707d81e.png",
-        "sha256": "8a8dbd49cda63578dcbd781113e6f5dfbeae4a2b9f52e2690189a55ff707d81e"
-      }
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/57e4f4092343f0b5ccc14cb0cedcd3cdc8593c916bbb0d9735a37ac03152db1f.png",
+        "sha256": "57e4f4092343f0b5ccc14cb0cedcd3cdc8593c916bbb0d9735a37ac03152db1f"
+      },
+      "name": "Threadbot",
+      "description": "Desktop workspace for AI teammates: chats, teams, tasks and files, with a floating panel that follows your Claude Code sessions.",
+      "category": "desktop"
     }
   ],
   "excludedRepositories": [
     "xheavy0/ThreadOS",
     "xheavy0/Threadforge-Rust",
-    "xheavy0/ThreadSpace"
+    "xheavy0/ThreadSpace",
+    "xheavy0/Threadlendar"
   ]
 }
