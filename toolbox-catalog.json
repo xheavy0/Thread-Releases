@@ -453,6 +453,18 @@
         "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf.png",
         "sha256": "6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf"
       }
+    },
+    {
+      "repository": "xheavy0/Slopcord",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "app.slopcord.desktop",
+      "name": "Slopcord",
+      "description": "Chat, voice calls and screen sharing with friends on a private server.",
+      "category": "desktop",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5.png",
+        "sha256": "b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5"
+      }
     }
   ],
   "excludedRepositories": [

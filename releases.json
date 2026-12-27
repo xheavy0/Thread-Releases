@@ -455,6 +455,18 @@
           "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf.png",
           "sha256": "6020b22b034fb08450fb317789ab18cce3383c41896aa46e5ad6b35095f1b3cf"
         }
+      },
+      {
+        "repository": "xheavy0/Slopcord",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "app.slopcord.desktop",
+        "name": "Slopcord",
+        "description": "Chat, voice calls and screen sharing with friends on a private server.",
+        "category": "desktop",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5.png",
+          "sha256": "b27d0d654020ebcf001d7d91f1927a3f716911689da7eb53256ddb71e9f455e5"
+        }
       }
     ],
     "excludedRepositories": [
@@ -1418,6 +1430,35 @@
           "size": 364,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaddraw-v0.2.1/toolbox-manifest.json",
           "digest": "sha256:1fb5b987c95991368f2f42d3098727efd7936c71cca8effed2af6761edb22bba"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/Slopcord",
+      "tag_name": "slopcord-v1.0.0",
+      "body": "# Slopcord 1.0.0\n\nChat, voice calls and screen sharing with friends on a private server.\n\n- Text and voice channels, direct messages, calls and screen sharing\n- A shared screen opens only when you click the person who shares it\n- Side panel that can be dragged wider, own top bar, profile covers, frames and nameplates\n- Georgian and English\n\n## Install\n\nInstall it through ThreadBox, or run `Slopcord_1.0.0_x64-setup.exe`. The installer is not signed: when Windows warns, choose **More info**, then **Run anyway**. Creating an account needs an invite link from a friend.\n\n## ქართულად\n\nჩატი, ზარები და ეკრანის გაზიარება მეგობრებთან, კერძო სერვერზე. დააყენე ThreadBox-იდან ან გაუშვი `Slopcord_1.0.0_x64-setup.exe`. Windows-ის გაფრთხილებაზე აირჩიე **More info**, მერე **Run anyway**. ანგარიშის შესაქმნელად მეგობრის მოწვევის ბმული გჭირდება.\n",
+      "published_at": "2026-12-27T14:11:45Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/slopcord-v1.0.0",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Slopcord-1.0.0-win32-x64.zip",
+          "size": 67566779,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.0/Slopcord-1.0.0-win32-x64.zip",
+          "digest": "sha256:7e52686d45fbeca01f0aca2e385a7c801b264b3779452e8d673afaad360e6248"
+        },
+        {
+          "name": "Slopcord_1.0.0_x64-setup.exe",
+          "size": 57921642,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.0/Slopcord_1.0.0_x64-setup.exe",
+          "digest": "sha256:fc84a7714de85995fc225c9c3748bd74fa4dcfe3f6f912e9af5bad3d6aafe05a"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 350,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.0/toolbox-manifest.json",
+          "digest": "sha256:fbaa45b5f3d2389fc11e29b04b1c6dc0122da18b8b76ceccf9ce801ef2769d38"
         }
       ]
     }
