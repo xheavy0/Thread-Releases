@@ -1296,36 +1296,36 @@
     },
     {
       "repository": "xheavy0/Thread3D",
-      "tag_name": "thread3d-v0.1.4",
-      "body": "**Forge follows the project you use**\n- Every open Blender and Cinema 4D now connects, not just the first. A second Blender used to wait for the first one's port and stayed invisible to Forge; now it takes a free port and tells Thread3D where it is.\n- Forge follows the project whose window you used last. Switch to another Blender, or open a new project, and Forge goes with it.\n- A new button next to the project in the Forge header turns this on or off. Off, Forge stays on the project shown. The list beside it shows each open project by file name.\n- What the AI does lands in the file the message was written from, even when you switch to another Blender while it works.\n- Imports from the library go to the project you used last.\n- Update the Blender and Cinema 4D plugins on the Plugins page, then restart them.\n\n**Forge works when the AI runs in Claude desktop**\n- No more \"Bad token\". Claude desktop gives the programs it starts their own copy of `%APPDATA%`, and an old forge.json there held a token Thread3D no longer used. Thread3D now writes its port and token to `~/.thread3d/forge.json` as well, which no app copies, and the Forge MCP server reads that first. Thread3D also updates the copies Claude desktop keeps.\n- A Thread3D started from inside Claude desktop now restarts itself outside it. Before, it kept a second library and token there.\n- Renders and viewport screenshots go to `~/.thread3d/renders`, so they reach the chat even from a Blender that an AI session opened.\n- If the token still doesn't match, the error names the files it read and says to restart Thread3D, not the AI session.\n\n**Messages written while the AI is busy**\n- The AI gets every waiting message at once, oldest first.\n- The result of every Forge tool tells the AI when new messages are waiting.\n- The Forge window shows \"Queued: Claude Code is busy · last checked N min ago\" instead of \"Sending…\".\n\n**Cameras and frames**\n- `size` on a spot is now the exact width of the frame. Before, the camera stood two to four times further away.\n- Which way a model faces can be set (`front: +Y` and so on). It is remembered in the scene, and front, left, right and the angle views follow it. When it isn't set, the AI is told it isn't known.\n- Renders of a scene with no lights and a dark world are lit by Blender's studio light instead of coming out black. The scene itself isn't changed.\n- New `material` mode: Material Preview from the camera.\n",
-      "published_at": "2026-12-04T13:25:18Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.4",
+      "tag_name": "thread3d-v0.1.5",
+      "body": "- **Fixed:** after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n- Updated to Tauri 2.13.1.\n",
+      "published_at": "2026-12-27T21:42:35Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/thread3d-v0.1.5",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 286,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.4/SHA256SUMS.txt",
-          "digest": "sha256:ff95600e3bc9497fc4f31d96fce3861a6ae6746c41c20d42589e193cbc4051ef"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.5/SHA256SUMS.txt",
+          "digest": "sha256:ed8f9a84a094918f4cda64f393faa7bdbf5b492918aa986feddedaae5a86fbd7"
         },
         {
-          "name": "Thread3D-0.1.4-win32-x64.zip",
-          "size": 13530434,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.4/Thread3D-0.1.4-win32-x64.zip",
-          "digest": "sha256:cf372fa16e7fe4aae9094de7fc437fca6c39e9a79af32c6b94f43b2a4f62df6b"
+          "name": "Thread3D-0.1.5-win32-x64.zip",
+          "size": 13635663,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.5/Thread3D-0.1.5-win32-x64.zip",
+          "digest": "sha256:51fecd6f5493ac24684ad12723e981e63b9cff2d8425349d583d732769567732"
         },
         {
-          "name": "Thread3D-0.1.4-windows-x64-setup.exe",
-          "size": 11762440,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.4/Thread3D-0.1.4-windows-x64-setup.exe",
-          "digest": "sha256:7a9e420d2b484f16212fe793feffce815e5d001f3be112a4409920bf65f4e294"
+          "name": "Thread3D-0.1.5-windows-x64-setup.exe",
+          "size": 11810336,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.5/Thread3D-0.1.5-windows-x64-setup.exe",
+          "digest": "sha256:db92f3e93d2f5756dcb135f1f470b03a62e7053a2675ef0ba03d0a7747b384fd"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 302,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.4/toolbox-manifest.json",
-          "digest": "sha256:e2c645ec293e3b1fbec08d81bbb53007fbb07f2a56e26d0c0277750ef8166ea8"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/thread3d-v0.1.5/toolbox-manifest.json",
+          "digest": "sha256:0aa9f45f3b6c0a767b0d000e2fd491d1ceba59293fd88835f96fbe83e2a0e52a"
         }
       ]
     },
