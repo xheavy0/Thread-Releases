@@ -1465,36 +1465,36 @@
     },
     {
       "repository": "xheavy0/Threadbots",
-      "tag_name": "threadbots-v0.4.4",
-      "body": "## Threadbot 0.4.4 for Windows x64\n\nThe small “Threadbot · Ready” desktop tile has been removed. Moving the pointer to a screen edge, starting a session or receiving a progress update leaves the desktop clear.\n\n- Open **Session panel** from the Threadbot system tray menu when you need it. Dismissing it hides the entire window and stops cursor polling.\n- Permission requests can still open the full panel. When the panel is hidden, it opens on the session that needs a decision. Completion and error alerts for the selected session remain available.\n\n### Update\n\nOpen **Updates** in ThreadBox and select **Threadbot**. For a standalone installation, close Threadbot and run `Threadbots-Windows-0.4.4-setup.exe`. Windows may display a SmartScreen prompt because the installer is unsigned.\n\nThe ZIP is the managed ThreadBox update package. Its SHA-256 is in `toolbox-manifest.json`. The release checksums are in `SHA256SUMS.txt`.\n",
-      "published_at": "2026-12-28T18:33:43Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.4",
+      "tag_name": "threadbots-v0.4.5",
+      "body": "## Threadbot 0.4.5 for Windows x64\n\nThis maintenance release updates the image-size dependency used by PptxGenJS from 1.2.1 to 2.4.0. GitHub marked both associated Dependabot alerts as fixed.\n\nPowerPoint export checks now cover all five slide layouts, slide order, Georgian text, two-column comparisons and private speaker notes. The release passed 586 automated tests, with five live integration tests skipped.\n\n### Get Threadbot\n\n- **Update an existing ThreadBox installation** by opening **Updates → Check for updates** and selecting Threadbot.\n- **Install for the first time** from **All Apps → Threadbot** in ThreadBox.\n- **For standalone installations**, close Threadbot and run `Threadbots-Windows-0.4.5-setup.exe`. Windows may display a SmartScreen prompt because the installer is unsigned.\n\nThe ZIP is the managed ThreadBox update package. ThreadBox verifies its SHA-256 against `toolbox-manifest.json`. Additional checksums are in `SHA256SUMS.txt`.\n",
+      "published_at": "2026-12-28T18:46:22Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.5",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 285,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.4/SHA256SUMS.txt",
-          "digest": "sha256:c2c15869b5642a18b7cfce7b0a95b181c888f557108dc5b74723541d038c78fe"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/SHA256SUMS.txt",
+          "digest": "sha256:03e0628e8c4b6c91e99b1484981bbb72ccf4b51ce4cd453ba0fd6d2f0984078f"
         },
         {
-          "name": "Threadbot-0.4.4-win32-x64.zip",
-          "size": 11971114,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.4/Threadbot-0.4.4-win32-x64.zip",
-          "digest": "sha256:8c5348d9bf86bedd8569251872116e2c2c3b28101116cfa7cc4d3f7e74c1169d"
+          "name": "Threadbot-0.4.5-win32-x64.zip",
+          "size": 11970802,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/Threadbot-0.4.5-win32-x64.zip",
+          "digest": "sha256:a03322277502868d0be1a076f9e854644ce15383b5fadd15f2968cc30fe38c0e"
         },
         {
-          "name": "Threadbots-Windows-0.4.4-setup.exe",
-          "size": 11099269,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.4/Threadbots-Windows-0.4.4-setup.exe",
-          "digest": "sha256:3d452efde5ad293b3508b9e3ce8aa2f8f5d4cba6f3940c6fe754b56aec961868"
+          "name": "Threadbots-Windows-0.4.5-setup.exe",
+          "size": 11097580,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/Threadbots-Windows-0.4.5-setup.exe",
+          "digest": "sha256:fdf4e33b0abdc7d9b325473a470613c9b035c47ed9efcb0f2569fd0a3030baa0"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 408,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.4/toolbox-manifest.json",
-          "digest": "sha256:1511fd35de4e67bf3a05631a0c247af14e90366efa2e83c54c70b63aa5102c00"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/toolbox-manifest.json",
+          "digest": "sha256:d5d0acd3a2731b713710db4e28a0046650da4b703b3b8b29ce662804996f22bc"
         }
       ]
     }
