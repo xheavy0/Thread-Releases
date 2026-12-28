@@ -549,36 +549,36 @@
     },
     {
       "repository": "xheavy0/Threadnote",
-      "tag_name": "threadnote-v0.1.5",
-      "body": "# ThreadNote 0.1.5\n\n- Fixed: after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n",
-      "published_at": "2026-12-27T21:49:06Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadnote-v0.1.5",
+      "tag_name": "threadnote-v0.1.6",
+      "body": "# ThreadNote 0.1.6\n\n- Databases: relations, rollups, formulas, status and ID properties, filter groups and conditional colors.\n- Pages: synced blocks, buttons, equations, Mermaid diagrams, a table of contents and toggle headings.\n- Page history: look at an earlier version of a page and restore it.\n- Page options: font, small text, full width and lock.\n- A new 3D logo, startup animation and hover motion.\n- The sidebar starts with your pages and ends with the recent ones. \"Create new\" is an icon beside search.\n- Search opens with the pages you visited last.\n- Cards on boards and in galleries are easier to read. Empty properties no longer take up space.\n- Georgian month names in dates, and more consistent Georgian wording.\n- Fixed: deleting a page could delete a file that another page still showed.\n- Fixed: the button for a new database view was out of reach when there were many views.\n- Your notes are upgraded on the first start, after an automatic backup. Settings → Data lists the backups.\n",
+      "published_at": "2026-12-28T09:33:37Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadnote-v0.1.6",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 278,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/SHA256SUMS.txt",
-          "digest": "sha256:cda1a238b3c082169d1ea8459c34e61073b85a06473bea275b892b6fca9dc453"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.6/SHA256SUMS.txt",
+          "digest": "sha256:18da232db3b8ed8d6673d89f41fb5a85ec77556fbe72ab039d21c73fc9dfb581"
         },
         {
-          "name": "Threadnote-0.1.5-setup.exe",
-          "size": 5602660,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/Threadnote-0.1.5-setup.exe",
-          "digest": "sha256:c6cc24eccda3815b1d843680e0ba802886c8fec294e052bff10699ccc123457d"
+          "name": "Threadnote-0.1.6-setup.exe",
+          "size": 7733906,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.6/Threadnote-0.1.6-setup.exe",
+          "digest": "sha256:3868b371d23597f2a50f19b1918310b6a331fedd920a9e74457d284c5c190d1e"
         },
         {
-          "name": "Threadnote-0.1.5-win32-x64.zip",
-          "size": 7586624,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/Threadnote-0.1.5-win32-x64.zip",
-          "digest": "sha256:6b9be7a739c81e732b5b777364abdb97e546c0a4fa0f65ce2ac19bed4bbb438b"
+          "name": "Threadnote-0.1.6-win32-x64.zip",
+          "size": 9474197,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.6/Threadnote-0.1.6-win32-x64.zip",
+          "digest": "sha256:acb6295f3ce0b4801920f663a16058e83d8b2b2f1beb700dbd889c034d560672"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 334,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.5/toolbox-manifest.json",
-          "digest": "sha256:f1b839796982cc095ae598e48ec25ae0d43e43e97eed964482360e3544ea6a04"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadnote-v0.1.6/toolbox-manifest.json",
+          "digest": "sha256:d34689ab744e455d15e1b93abe2fff8693e583f9070df9dbc10a79d39c427f24"
         }
       ]
     },
