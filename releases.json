@@ -184,8 +184,8 @@
         "appUserModelId": "com.threadlibrary.app",
         "shortcutIcon": "resources/icon.ico",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/698147181060eaab3c12749cebd6f49a5ce9ad60a169b24abaad9b86f441389a.png",
-          "sha256": "698147181060eaab3c12749cebd6f49a5ce9ad60a169b24abaad9b86f441389a"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/e92cd76015e2d5d52c7a6a0cc45f47760a25cb4dd17d2a4c1405a2b175794f90.png",
+          "sha256": "e92cd76015e2d5d52c7a6a0cc45f47760a25cb4dd17d2a4c1405a2b175794f90"
         },
         "name": "ThreadLibrary",
         "description": "Design systems, prompts and skills for your coding agents.",
