@@ -1465,36 +1465,36 @@
     },
     {
       "repository": "xheavy0/Threadbots",
-      "tag_name": "threadbots-v0.4.5",
-      "body": "## Threadbot 0.4.5 for Windows x64\n\nThis maintenance release updates the image-size dependency used by PptxGenJS from 1.2.1 to 2.4.0. GitHub marked both associated Dependabot alerts as fixed.\n\nPowerPoint export checks now cover all five slide layouts, slide order, Georgian text, two-column comparisons and private speaker notes. The release passed 586 automated tests, with five live integration tests skipped.\n\n### Get Threadbot\n\n- **Update an existing ThreadBox installation** by opening **Updates → Check for updates** and selecting Threadbot.\n- **Install for the first time** from **All Apps → Threadbot** in ThreadBox.\n- **For standalone installations**, close Threadbot and run `Threadbots-Windows-0.4.5-setup.exe`. Windows may display a SmartScreen prompt because the installer is unsigned.\n\nThe ZIP is the managed ThreadBox update package. ThreadBox verifies its SHA-256 against `toolbox-manifest.json`. Additional checksums are in `SHA256SUMS.txt`.\n",
-      "published_at": "2026-12-28T18:46:22Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.5",
+      "tag_name": "threadbots-v0.4.6",
+      "body": "## Threadbot 0.4.6 for Windows x64\n\nContinue a conversation between Windows and Android with a paired VM. In Settings → Threadbot Server, enable **Sync Bots and chats**. Bot names, portraits, colors, pins and teams appear in the mobile sidebar. The VM can use recent context for the same Bot and account when you continue a chat. Reconnecting retries delivery without running your old prompts again.\n\nSync copies eligible completed text exchanges. Vault entries, attachments, tool logs, profile photos and private Bot instructions are excluded from this sync. Pausing sync keeps existing copies. Separate background tasks and document collections have their own controls.\n\nThe VM update adds PostgreSQL document search and a mobile workspace with chat, tasks, schedules and artifact editing. Use **Ubuntu server files** in Settings to update your own VM. The Android client connects directly to the VM when the computer is off.\n\n### Install\n\nOpen **Updates → Threadbot** in ThreadBox, or choose **All Apps → Threadbot** for a first installation. The ZIP is the managed ThreadBox update. ThreadBox checks its SHA-256 against `toolbox-manifest.json`.\n\nFor a standalone Windows installation, close Threadbot and run `Threadbots-Windows-0.4.6-setup.exe`. This installer is unsigned and Windows may show a SmartScreen warning.\n",
+      "published_at": "2026-12-28T21:25:46Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.6",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "size": 285,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/SHA256SUMS.txt",
-          "digest": "sha256:03e0628e8c4b6c91e99b1484981bbb72ccf4b51ce4cd453ba0fd6d2f0984078f"
+          "size": 288,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/SHA256SUMS.txt",
+          "digest": "sha256:7e70aa54d8a03dc2b48177593003821cd386d11659042720f8fd3aedd80bb478"
         },
         {
-          "name": "Threadbot-0.4.5-win32-x64.zip",
-          "size": 11970802,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/Threadbot-0.4.5-win32-x64.zip",
-          "digest": "sha256:a03322277502868d0be1a076f9e854644ce15383b5fadd15f2968cc30fe38c0e"
+          "name": "Threadbot-0.4.6-win32-x64.zip",
+          "size": 13707855,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/Threadbot-0.4.6-win32-x64.zip",
+          "digest": "sha256:4f7638b3f59b81c2a92b9e4572f8fc39980a58f559caf256681116ae0320e61d"
         },
         {
-          "name": "Threadbots-Windows-0.4.5-setup.exe",
-          "size": 11097580,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/Threadbots-Windows-0.4.5-setup.exe",
-          "digest": "sha256:fdf4e33b0abdc7d9b325473a470613c9b035c47ed9efcb0f2569fd0a3030baa0"
+          "name": "Threadbots-Windows-0.4.6-setup.exe",
+          "size": 12876614,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/Threadbots-Windows-0.4.6-setup.exe",
+          "digest": "sha256:b17b89e24df80ff493166475e13ce34c6b09212e9ba5c1177403472b1b9e6f58"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 408,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.5/toolbox-manifest.json",
-          "digest": "sha256:d5d0acd3a2731b713710db4e28a0046650da4b703b3b8b29ce662804996f22bc"
+          "size": 410,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/toolbox-manifest.json",
+          "digest": "sha256:22e581bc502d849958ca312bb20337fce2b206a0aadc732aa623f31f23644faf"
         }
       ]
     }
