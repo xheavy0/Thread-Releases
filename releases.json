@@ -1436,30 +1436,30 @@
     },
     {
       "repository": "xheavy0/Slopcord",
-      "tag_name": "slopcord-v1.0.3",
-      "body": "# Slopcord 1.0.3\n\nChat, voice calls and screen sharing with friends on a private server.\n\n- The camera and the microphone work again after an earlier \"no\": the program asks once more, and Allow ends the old refusal\n- When the camera does not start, Slopcord says why\n- The way to the server in milliseconds on the green sign of a call, also while it still rings\n- The switch of the voice overlay is under Voice & Video too, and in the menu beside the microphone\n- Your panel and the box for messages stand in one line\n\n## Install\n\nInstall it through ThreadBox, or run `Slopcord_1.0.3_x64-setup.exe`; it replaces the older version and your account stays. The installer is not signed: when Windows warns, choose **More info**, then **Run anyway**. Creating an account needs an invite link from a friend.\n\n## ქართულად\n\n- კამერა და მიკროფონი ადრინდელი აკრძალვის შემდეგაც ირთვება: პროგრამა თავიდან გკითხავს და „დაშვება“ ძველ აკრძალვას ხსნის\n- როცა კამერა არ ირთვება, Slopcord მიზეზს წერს\n- ზარის მწვანე ნიშანზე სერვერამდე დაყოვნება ჩანს მილიწამებში, რეკვის დროსაც\n- ხმის ოვერლეის გამორთვა „ხმა და ვიდეოშიც“ არის და მიკროფონის გვერდით მენიუშიც\n- იუზერის პანელი და ჩატის ველი ერთ ხაზზეა\n\nდააყენე ThreadBox-იდან ან გაუშვი `Slopcord_1.0.3_x64-setup.exe`: ძველ ვერსიას ჩაანაცვლებს და ანგარიში დარჩება. Windows-ის გაფრთხილებაზე აირჩიე **More info**, მერე **Run anyway**. ანგარიშის შესაქმნელად მეგობრის მოწვევის ბმული გჭირდება.\n",
-      "published_at": "2026-12-27T22:50:28Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/slopcord-v1.0.3",
+      "tag_name": "slopcord-v1.0.4",
+      "body": "# Slopcord 1.0.4\n\nChat, voice calls and screen sharing with friends on a private server.\n\n- When the server cannot be reached, Slopcord says so itself: the reason, its code and a button to try again, instead of the page of Microsoft Edge\n- As soon as the server works again, Slopcord opens by itself, also when it started together with the computer before the internet was there\n- After a page that broke down it goes back to the chat that was open\n\n## Install\n\nInstall it through ThreadBox, or run `Slopcord_1.0.4_x64-setup.exe`; it replaces the older version and your account stays. The installer is not signed: when Windows warns, choose **More info**, then **Run anyway**. Creating an account needs an invite link from a friend.\n\n## ქართულად\n\n- როცა სერვერი მიუწვდომელია, Slopcord ამას თვითონ წერს: მიზეზს, შეცდომის კოდს და ღილაკს „თავიდან ცდა“, Microsoft Edge-ის გვერდის ნაცვლად\n- როცა სერვერი ისევ ამუშავდება, Slopcord თავისით გაიხსნება, მაშინაც, თუ კომპიუტერთან ერთად ჩაირთო და ინტერნეტი ჯერ არ იყო\n- თუ გვერდი გაითიშა, პროგრამა იმ ჩატში ბრუნდება, რომელიც გახსნილი იყო\n\nდააყენე ThreadBox-იდან ან გაუშვი `Slopcord_1.0.4_x64-setup.exe`: ძველ ვერსიას ჩაანაცვლებს და ანგარიში დარჩება. Windows-ის გაფრთხილებაზე აირჩიე **More info**, მერე **Run anyway**. ანგარიშის შესაქმნელად მეგობრის მოწვევის ბმული გჭირდება.\n",
+      "published_at": "2026-12-28T09:21:43Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/slopcord-v1.0.4",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Slopcord-1.0.3-win32-x64.zip",
-          "size": 90305663,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.3/Slopcord-1.0.3-win32-x64.zip",
-          "digest": "sha256:e18ff2b7c83389db794063a51646ebec6ec48b9572d461527a79a1806ff26e00"
+          "name": "Slopcord-1.0.4-win32-x64.zip",
+          "size": 90360165,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.4/Slopcord-1.0.4-win32-x64.zip",
+          "digest": "sha256:9a28a999ad458c8e2094ea86c521ff800fc310a29923b4c7444907a0aba7f764"
         },
         {
-          "name": "Slopcord_1.0.3_x64-setup.exe",
-          "size": 78773888,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.3/Slopcord_1.0.3_x64-setup.exe",
-          "digest": "sha256:382d178119b18938d2cdc541914a0a54430a7952f100425578c28ee0fb4a4d9b"
+          "name": "Slopcord_1.0.4_x64-setup.exe",
+          "size": 78808291,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.4/Slopcord_1.0.4_x64-setup.exe",
+          "digest": "sha256:536ecd817106ff334784bf8320e68dcecb425eb00d7ab5e1e9be942ff9dd2d53"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 350,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.3/toolbox-manifest.json",
-          "digest": "sha256:6e1fe9da942263408d87f503abf1010d8b9c00c0ab5d07bbf26c4a02a5978575"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/slopcord-v1.0.4/toolbox-manifest.json",
+          "digest": "sha256:7d3df8f7d43e865f73b8ff1d6ef411bd640fe0ae7022721740c7fd4a96551923"
         }
       ]
     },
