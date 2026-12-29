@@ -689,36 +689,36 @@
     },
     {
       "repository": "xheavy0/ThreadAccount",
-      "tag_name": "threadaccount-v0.5.6",
-      "body": "ThreadAccount 0.5.6 ტექნიკური განახლებაა, ახალი ფუნქციები არ აქვს.\n\n- აპი Tauri 2.13.1-ზეა გადაყვანილი და განახლებულია ბიბლიოთეკები, რომლებშიც ცნობილი სისუსტეები იყო.\n- ახალ Tauri-ზეც ფანჯარა ზედა ზოლზე დაკლიკების შემდეგ ყოველთვის გადაადგილდება, მათ შორის სხვა ეკრანზე.\n\nინსტალერი: `npm.cmd run dist` → `release/ThreadAccount-0.5.6-Setup.exe` (მიმდინარე მომხმარებლისთვის, `%LOCALAPPDATA%\\ThreadAccount`).\n",
-      "published_at": "2026-12-27T21:49:43Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadaccount-v0.5.6",
+      "tag_name": "threadaccount-v0.6.0",
+      "body": "ThreadAccount 0.6.0-ში თითოეულ ანგარიშს საკუთარი დეშბორდი აქვს. გვერდით მენიუში ანგარიშის არჩევისას მისი ლიმიტები, განახლების დრო და ბოლო შვიდი დღის მოხმარება იმავე ფანჯარაში გამოჩნდება.\n\n- ანგარიშის ისტორიას, პროგნოზს, მოხმარების ტემპსა და კვირების შედარებას ჩანართებიდან გახსნით. მოწყობილობის მონაცემები ცალკე, **Device** ჩანართშია.\n- **Settings → Appearance** გთავაზობთ ThreadAccount-ის საწყის სტილს და ThreadCode-ის 84 თემას. შეგიძლიათ შეცვალოთ ფერები, შრიფტები და მასშტაბი, სისტემის რეჟიმს მიჰყვეთ ან ღია და მუქ რეჟიმებს განსხვავებული თემები შეურჩიოთ.\n- გვერდით მენიუში პროვაიდერების ხატულები და სახელები გაიზარდა. ანგარიშზე მაუსის მიტანისას ტექსტი ნათდება და ხატულა მსუბუქად იწევა. მოძრაობის გამორთვა შეგიძლიათ **Appearance → Advanced → Reduce motion**-დან.\n- განახლდა აპის ლოგო, Grok-ის ხატულა და ფანჯრის მართვის ზედა ზოლი.\n\nWindows x64-ზე დასაყენებლად ჩამოტვირთეთ **ThreadAccount-0.6.0-Setup.exe**. ინსტალერი აპს მიმდინარე მომხმარებლისთვის აყენებს.\r\n",
+      "published_at": "2026-12-29T18:36:29Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadaccount-v0.6.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 284,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.6/SHA256SUMS.txt",
-          "digest": "sha256:95d39a59d53109cdd7208f690d9a61c2050e5f379816e46ba1d9c2fd12f77cfd"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.6.0/SHA256SUMS.txt",
+          "digest": "sha256:0a8a88763889cef6a5861566ce63422de591afd9df7115e1c7b45ec615c2b9b5"
         },
         {
-          "name": "ThreadAccount-0.5.6-Setup.exe",
-          "size": 4034276,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.6/ThreadAccount-0.5.6-Setup.exe",
-          "digest": "sha256:10d5606f8aa3494a523a4791584e568f1680ef48513351a6c13ff57a7adc304c"
+          "name": "ThreadAccount-0.6.0-Setup.exe",
+          "size": 4150356,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.6.0/ThreadAccount-0.6.0-Setup.exe",
+          "digest": "sha256:6f16a3860af6dce8f7893522eaa32d60beaea81641dd7f91febb83d696300fe0"
         },
         {
-          "name": "ThreadAccount-0.5.6-win32-x64.zip",
-          "size": 5274935,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.6/ThreadAccount-0.5.6-win32-x64.zip",
-          "digest": "sha256:6c833051303463488fca5afda79c5e8f605b5f449135c00ffe73ee457fddba99"
+          "name": "ThreadAccount-0.6.0-win32-x64.zip",
+          "size": 5390110,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.6.0/ThreadAccount-0.6.0-win32-x64.zip",
+          "digest": "sha256:78960ee8c03395eb63521e8964cb1a0c3c4a6f82b23feff0d49055ab40958219"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 392,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.5.6/toolbox-manifest.json",
-          "digest": "sha256:39b95e02f1091608ef833057769f69a2f4f575c3912f0b78597483539602b70c"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadaccount-v0.6.0/toolbox-manifest.json",
+          "digest": "sha256:340644305868a7784d223dbd73c3938a776eee3522258d93a8779f8dc59c2139"
         }
       ]
     },
