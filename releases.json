@@ -613,42 +613,42 @@
     },
     {
       "repository": "xheavy0/Threadstorage",
-      "tag_name": "threadstorage-v0.1.6",
-      "body": "ThreadStorage v0.1.6 fixes moving the window.\n\n## Changes\n\n- **Fixed:** after a click on the top row, the window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n\n## Changes in v0.1.5\n\n- A single title bar brings together the app menu, sidebar toggle, navigation, search and window controls. Use Quit in the menu to exit when closing the window keeps the app in the tray.\n- The dashboard shows space usage for each drive. Filter drives with low space or stale data and preview saved offline files directly.\n- Back and Forward restore the folder, search text and filters. The app remembers the list or grid view and sort order between sessions.\n- Sort files in either direction, clear filters from an empty result and filter transfers by active, completed or unfinished status.\n- Light and dark themes now cover the startup screen, menus and workspace. The new controls support English and Georgian.\n- Updated the Windows runtime to Tauri 2.13.1 and incorporated the dependency updates on main.\n\n## Download\n\nDownload **ThreadStorage_0.1.6_x64-setup.exe** for Windows x64, or update through ThreadBox. The installer includes rclone 1.75.1 and is unsigned. **SHA256SUMS.txt** lists the installer and build metadata checksums. **BUILD-INFO.json** identifies the source commit and toolchain.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-27T21:45:18Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadstorage-v0.1.6",
+      "tag_name": "threadstorage-v0.1.7",
+      "body": "ThreadStorage v0.1.7 introduces **Cloud Link**, the new icon for connected storage accounts.\n\n## Changes\n\n- Two linked clouds now identify ThreadStorage on the Windows taskbar, in the system tray, during startup and in the installer.\n- The Windows icon includes six sizes from 16 to 256 pixels. The web preview and favicon use the same artwork.\n\nThis is a visual update. Your connected accounts, files and sync rules are unchanged.\n\n## Windows x64\n\nDownload **ThreadStorage_0.1.7_x64-setup.exe** or update through ThreadBox. The installer includes rclone 1.75.1 and is unsigned. **SHA256SUMS.txt** lists checksums for the installer and **BUILD-INFO.json**, which records the source commit, toolchain and checks.\r\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-29T17:57:58Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadstorage-v0.1.7",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "BUILD-INFO.json",
-          "size": 1097,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.6/BUILD-INFO.json",
-          "digest": "sha256:9a7a69f3dbf612cfc16664ecc8e11826cc073a4c1ecdc9f6ed73a7be258ee871"
+          "size": 1392,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.7/BUILD-INFO.json",
+          "digest": "sha256:0c48a9d7cbaf7f9144fcb8c4539e0fc3a710dc024fb3910e9c2a2056da93192a"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 182,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.6/SHA256SUMS.txt",
-          "digest": "sha256:b37c1d05aea6fa1c5e5056220d41c868c8468faf01fb8c082f99c58e8959e001"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.7/SHA256SUMS.txt",
+          "digest": "sha256:75d20435c580cc4898b6a827aa5ae4e63a5959ca98e0cddce5e3ed2fecaa6d0a"
         },
         {
-          "name": "ThreadStorage-0.1.6-win32-x64.zip",
-          "size": 39505567,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.6/ThreadStorage-0.1.6-win32-x64.zip",
-          "digest": "sha256:6846824ed4f1161b8e1f0b508cdaa7e8aa32ce7ecf105bd68d622a0dcdd8034b"
+          "name": "ThreadStorage-0.1.7-win32-x64.zip",
+          "size": 39532623,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.7/ThreadStorage-0.1.7-win32-x64.zip",
+          "digest": "sha256:f89534ae31af35c3feb6d7a5f800397671b85273b027d831c50de23e42526e6a"
         },
         {
-          "name": "ThreadStorage_0.1.6_x64-setup.exe",
-          "size": 28505956,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.6/ThreadStorage_0.1.6_x64-setup.exe",
-          "digest": "sha256:bf72fc9327e0530d131b360c0fda096bcc60435a66a59666268fcd0d6898038a"
+          "name": "ThreadStorage_0.1.7_x64-setup.exe",
+          "size": 28549875,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.7/ThreadStorage_0.1.7_x64-setup.exe",
+          "digest": "sha256:c01fa1377259b9b6413782aa5638b1bf2ff46771e9a9ea62a826cff21689b123"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 337,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.6/toolbox-manifest.json",
-          "digest": "sha256:c02a279fd30d4a734b7f8bc02679697fa104e2f38816d148306a2b4092c9cfbb"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadstorage-v0.1.7/toolbox-manifest.json",
+          "digest": "sha256:3b4b8aa630258e55290f6def27dec008b988395e2db88c1d137420af4522d6cf"
         }
       ]
     },
