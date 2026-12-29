@@ -87,8 +87,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadaccount.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f2ae1f1741de5d61d09470847b4fd1e2d09a916273f55b0dab8476d0d6443a1d.png",
-          "sha256": "f2ae1f1741de5d61d09470847b4fd1e2d09a916273f55b0dab8476d0d6443a1d"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/22630d4f2b877c499b71cc4623c596f22805ed4311a6b8fe372d10d6f74a46b6.png",
+          "sha256": "22630d4f2b877c499b71cc4623c596f22805ed4311a6b8fe372d10d6f74a46b6"
         },
         "name": "ThreadAccount",
         "description": "Track Codex and Claude accounts, usage limits, and token analytics.",
