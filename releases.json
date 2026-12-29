@@ -520,30 +520,30 @@
     },
     {
       "repository": "xheavy0/Threadmap",
-      "tag_name": "threadmap-v1.0.3",
-      "body": "A security maintenance release: two dependency updates for known advisories, with no changes to how Threadmap works.\n\n## Install\n\nDownload **Threadmap-Setup-1.0.3.exe** below and run it. To update, install it over the earlier version into the same folder; your maps live in your repositories and are not touched.\n\nThe installer is not code-signed yet, so Windows SmartScreen warns the first time: click **More info → Run anyway**.\n\n## What's new in 1.0.3\n\n- The desktop app now ships **Electron 44.9.3** (was 44.4.3). This picks up the fix for [GHSA-x562-297c-g43g](https://github.com/advisories/GHSA-x562-297c-g43g), where a pointer-lock permission request was attributed to the wrong frame (fixed upstream in Electron 44.5.0).\n- The build tooling moved to **tsup 9**, which brings **esbuild 0.28.2** and the fix for [GHSA-g7r4-m6w7-qqqr](https://github.com/advisories/GHSA-g7r4-m6w7-qqqr), an esbuild dev-server file read on Windows. This affects the development build only; esbuild is not part of the installed app.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-10-22T19:04:42Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadmap-v1.0.3",
+      "tag_name": "threadmap-v1.1.0",
+      "body": "## Windows x64\n\nIn **ThreadBox**, select **Check for updates**, then **Update** on ThreadMap. For a standalone installation, download **Threadmap-Setup-1.1.0.exe**. The installer is unsigned. The desktop app uses Microsoft Edge WebView2.\n\n## What changed\n\n- Threadmap now opens the most recent usable map at startup. Missing folders and invalid or empty maps are skipped. If no saved map is available, All maps opens.\n- Tauri 2 and Rust handle the desktop window, repository scans, map files, history and change tracking. The React viewer runs without a local HTTP server.\n- Appearance includes 84 presets, light and dark modes, custom colors and typography. The desktop app also has a new folded-map logo, navigation controls and updated hover states.\n\nExisting repository maps, history and the recent project list keep their formats. The standalone installer includes **Open with Threadmap** in the Explorer folder menu. The ZIP and manifest are for ThreadBox.\n",
+      "published_at": "2026-12-29T18:41:58Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadmap-v1.1.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadMap-1.0.3-win32-x64.zip",
-          "size": 162811362,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.0.3/ThreadMap-1.0.3-win32-x64.zip",
-          "digest": "sha256:f3e0816a56fbcd7a8b206032cde3e4231db25dcbb4c3de5ed1a333ba0cf582b1"
+          "name": "ThreadMap-1.1.0-win32-x64.zip",
+          "size": 4759194,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.1.0/ThreadMap-1.1.0-win32-x64.zip",
+          "digest": "sha256:7eb756152014a57886a42f26083e20f5fa1a492209a1a8cef4eb0ca1dfefe239"
         },
         {
-          "name": "Threadmap-Setup-1.0.3.exe",
-          "size": 112625781,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.0.3/Threadmap-Setup-1.0.3.exe",
-          "digest": "sha256:f4c7ebdac58447bf25a461535fd6ff2486e1efd9fac209661106cb72d213a94b"
+          "name": "Threadmap-Setup-1.1.0.exe",
+          "size": 3662534,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.1.0/Threadmap-Setup-1.1.0.exe",
+          "digest": "sha256:11d87be112f4cd9faf0f0c753619019b3e0dc2a3040812c9fe4d41a93ba0170c"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 366,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.0.3/toolbox-manifest.json",
-          "digest": "sha256:b83d13e2213faa6bed922f225cc695f0b7d7f29649d98bb752777c739e1f1bb0"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmap-v1.1.0/toolbox-manifest.json",
+          "digest": "sha256:f69fc732efdf47125a231194fc25e323033db682f82ed9005345524702a39d63"
         }
       ]
     },
