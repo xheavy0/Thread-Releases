@@ -473,6 +473,18 @@
         "name": "Threadbot",
         "description": "Desktop workspace for AI teammates: chats, teams, tasks and files, with a floating panel that follows your Claude Code sessions.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/FreeTV",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "app.freetv.desktop",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
+          "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
+        },
+        "name": "Free TV",
+        "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
+        "category": "desktop"
       }
     ]
   },
@@ -1483,6 +1495,41 @@
           "size": 410,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/toolbox-manifest.json",
           "digest": "sha256:22e581bc502d849958ca312bb20337fce2b206a0aadc732aa623f31f23644faf"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/FreeTV",
+      "tag_name": "freetv-v0.1.0",
+      "body": "Free TV 0.1.0 for Windows x64: the world's free television channels in one app.\n\n- 12,000+ channels from 180+ countries, merged from five open lists and refreshed every day\n- Pause and rewind live TV, up to two hours, and jump back to live with one click\n- Country and category filters that work together, search, favourites and your own M3U playlists\n- English and Georgian\n\nDownload FreeTV-0.1.0-setup.exe, or the portable ZIP, which requires Microsoft Edge WebView2. The installer is not signed, so SmartScreen may show a warning. SHA-256 checksums are in SHA256SUMS.txt.\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
+      "published_at": "2026-12-29T21:52:26Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.0",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "FreeTV-0.1.0-setup.exe",
+          "size": 21041437,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.0/FreeTV-0.1.0-setup.exe",
+          "digest": "sha256:d270f7f758b7a4f0bc0ef0e5099d2e0c873f3a0719cba2fe1509f12b22e4e055"
+        },
+        {
+          "name": "FreeTV-0.1.0-win32-x64.zip",
+          "size": 31154095,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.0/FreeTV-0.1.0-win32-x64.zip",
+          "digest": "sha256:ba9e45ce0a58f2de77ad06b2dafa7e9c90f805ffb9afbd24c468bd66a118ad62"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 270,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.0/SHA256SUMS.txt",
+          "digest": "sha256:2381aa601cfafc8ec0f4a922dcf57dc017ad7f72ac035bee9b99a2f8483b6761"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 358,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.0/toolbox-manifest.json",
+          "digest": "sha256:1c6f023fa1e46f9971d30b0bcacccefb0eb18e7ba3d92b8ebe203abc189ba50d"
         }
       ]
     }
