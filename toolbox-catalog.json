@@ -67,8 +67,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadforge.threadvoice",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee.png",
-        "sha256": "847ae7865851130c2646ec26bbcd99c035203e595abd572c08df670ea9c694ee"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ad18961e422a274247af1207c685dafce0fbf651ca98329715b1eeff0380c79e.png",
+        "sha256": "ad18961e422a274247af1207c685dafce0fbf651ca98329715b1eeff0380c79e"
       },
       "name": "ThreadVoice",
       "description": "Voice-to-text dictation across Windows apps.",
@@ -92,8 +92,8 @@
       "appUserModelId": "com.threadcalendar.app",
       "shortcutIcon": "resources/icon.ico",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a.png",
-        "sha256": "4689b4845f6c9efbebea69adbd9ee8ebf537d5d4d0a1725b504191739feb583a"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2da56f23028714e68d4defa2927208450a02de2f8712354bffe364b0bf80be47.png",
+        "sha256": "2da56f23028714e68d4defa2927208450a02de2f8712354bffe364b0bf80be47"
       },
       "name": "Threadline",
       "description": "Calendar, precise project timelines, and reminders connected to ThreadNote.",
@@ -128,8 +128,8 @@
       "repository": "xheavy0/ThreadMail",
       "releaseRepository": "xheavy0/Thread-Releases",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3.png",
-        "sha256": "5778946215069f0f955e3c8d694e71799b1a52d97d12226468dce17f161d36b3"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5ece4bf1088d3c7330738e79817f348cdcd72712fd6a77160cedcd2bada944fd.png",
+        "sha256": "5ece4bf1088d3c7330738e79817f348cdcd72712fd6a77160cedcd2bada944fd"
       },
       "name": "ThreadMail",
       "description": "A unified inbox for managing your email.",
@@ -140,8 +140,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadplan.desktop",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693.png",
-        "sha256": "a314fcfe47c7696023a09b3d36de762baaa12fc611e6e6ef6ecb6a1c760ce693"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/4a858492584c0edb80997cc2cd59836dfc5826a7af4e7d18399db8aba48a5fb3.png",
+        "sha256": "4a858492584c0edb80997cc2cd59836dfc5826a7af4e7d18399db8aba48a5fb3"
       },
       "name": "Threadplan",
       "description": "Tasks, habits, and plans for Windows and Android.",
