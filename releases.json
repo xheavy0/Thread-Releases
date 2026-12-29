@@ -724,36 +724,36 @@
     },
     {
       "repository": "xheavy0/ThreadCalendar",
-      "tag_name": "threadcalendar-v2.1.4",
-      "body": "# Threadline 2.1.4\n\n- Maintenance release: no feature changes.\n- Update to Tauri 2.13.1, the cookie crate to 0.18.3 and the frontend packages with known vulnerabilities.\n- Keep the window movable after a click on its top row with the new Tauri version.\n\nDownloads: use the Windows setup installer, or update through ThreadBox using the portable package. Existing database locations and desktop preferences are retained.\n",
-      "published_at": "2026-12-27T21:43:27Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcalendar-v2.1.4",
+      "tag_name": "threadcalendar-v2.1.5",
+      "body": "Threadline 2.1.5 for Windows x64 uses a folded blue timeline. The new icon appears on the launch screen, in the calendar and theme preview, in settings and in the system tray.\n\nUpdate through ThreadBox or download Threadline-2.1.5-setup.exe. Calendar data and settings keep their existing locations.\n",
+      "published_at": "2026-12-29T20:00:16Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcalendar-v2.1.5",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 278,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.4/SHA256SUMS.txt",
-          "digest": "sha256:e03b4e1e04bf1459cc8df4360456c43bd49059ba95d5857e724ad0fd0455afc5"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.5/SHA256SUMS.txt",
+          "digest": "sha256:a6c2e224c9203d307ec10563e10ffad0d9d3021dab0449aa10be4dbfc0b57c60"
         },
         {
-          "name": "Threadline-2.1.4-setup.exe",
-          "size": 5135090,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.4/Threadline-2.1.4-setup.exe",
-          "digest": "sha256:031dc3fe33e3d082efb47d0c60420621e39d00f9369ec61908dcb589db540037"
+          "name": "Threadline-2.1.5-setup.exe",
+          "size": 5153175,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.5/Threadline-2.1.5-setup.exe",
+          "digest": "sha256:ecdca67a07a92d3d9118ea831ff4a744209ca1138a419ac2ab10209434e7f1a5"
         },
         {
-          "name": "Threadline-2.1.4-win32-x64.zip",
-          "size": 7063181,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.4/Threadline-2.1.4-win32-x64.zip",
-          "digest": "sha256:58edf6f23163b06e1aa425e68fe7f2ecad8d3280cc625c08b1f539c0907ce035"
+          "name": "Threadline-2.1.5-win32-x64.zip",
+          "size": 7092208,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.5/Threadline-2.1.5-win32-x64.zip",
+          "digest": "sha256:8ba64adcb8e119cd7efa4320c44a08a15abef934e35c14a1e0d76dc57793ff2f"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 361,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.4/toolbox-manifest.json",
-          "digest": "sha256:2db5f56dc26025d8e77fbb07d897d7c6676c71b68d30d4b59209967fe397f3d2"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcalendar-v2.1.5/toolbox-manifest.json",
+          "digest": "sha256:93a754ac69eb4aa56458a154d347d47ac364899110f9beecdd1377b303967606"
         }
       ]
     },
