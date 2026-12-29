@@ -459,8 +459,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadbots.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/57e4f4092343f0b5ccc14cb0cedcd3cdc8593c916bbb0d9735a37ac03152db1f.png",
-        "sha256": "57e4f4092343f0b5ccc14cb0cedcd3cdc8593c916bbb0d9735a37ac03152db1f"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/a72f063e439947c87a74f3fb8982ae5043db2dbb3eedd3c6dfa5eb9088334464.png",
+        "sha256": "a72f063e439947c87a74f3fb8982ae5043db2dbb3eedd3c6dfa5eb9088334464"
       },
       "name": "Threadbot",
       "description": "Desktop workspace for AI teammates: chats, teams, tasks and files, with a floating panel that follows your Claude Code sessions.",
