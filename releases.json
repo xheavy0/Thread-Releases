@@ -51,8 +51,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadshot.app",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775.png",
-          "sha256": "ed9dfec6f24d167c3a3dcb534c1b2c1e5dafbce0d22d3de375992077129ef775"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/98ad900023ecaca378a6c5ade61df4fb612711bb86c3a1ba1f4450701e655121.png",
+          "sha256": "98ad900023ecaca378a6c5ade61df4fb612711bb86c3a1ba1f4450701e655121"
         },
         "name": "Threadshot",
         "description": "Capture your screen and annotate images.",
