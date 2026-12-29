@@ -794,36 +794,36 @@
     },
     {
       "repository": "xheavy0/Threaduninstal",
-      "tag_name": "threaduninstal-v0.4.0",
-      "body": "Threaduninstal v0.4.0 adds Windows Updates, a full update history and Office Click-to-Run rollback.\n\n- **Windows Updates.** Lists the local Windows servicing packages, including older superseded updates Windows still records. Search by KB number or package name, filter installed/older updates and sort by date. One eligible update can be uninstalled through elevated DISM after confirmation, with an optional System Restore point and no automatic restart. Permanent and servicing stack packages are protected.\n- **Update History.** Shows retained Windows Update attempts (Windows, drivers, Office and Store), Store/MSIX deployments and Office MSI patch events, with category/result filters, search and pagination. Collected records are archived locally, so rolling system logs do not erase history the app has already seen. A successful Windows record with one exact KB-to-package match can open the uninstall confirmation directly.\n- **Driver and Office update removal** from History. Current OEM driver packages and registered Office MSI patches can be removed when they match exactly. Drivers use PnPUtil without force or automatic restart and list every affected device; critical and unknown device classes are blocked. Removing a driver can stop a device working and does not guarantee an older driver.\n- **Office Click-to-Run rollback.** Choose an exact earlier Office build, check it on the active Microsoft channel, optionally create a restore point, then start Office's own signed updater with administrator approval. Automatic Office updates can be paused for 7 or 30 days; Windows Task Scheduler turns them back on afterwards, even with the app closed. Managed update sources, pending channel changes and open Office apps block the rollback.\n- New headless reports: `--updates-report <json>` and `--update-history-report <json>`.\n- Unchanged: application uninstalling, leftover scans, backups and restore work as in 0.3.0.\n\n## Downloads\n\n- **Threaduninstal-v0.4.0.zip**: portable app (`Threaduninstal.exe`, `assets/app.ico`, README, licences). This is the ThreadBox package.\n- **Threaduninstal-v0.4.0.exe**: the same executable on its own.\n- **SHA256SUMS.txt**: SHA-256 checksums of both.\n\nRequires 64-bit Windows 10/11 with WebView2. Portable; no installer or account. Office rollback needs Internet access; everything else works offline. Close 0.3 before opening 0.4.\n\n## Validation\n\n69 Rust tests (update identity and eligibility, KB matching, history classification and archiving, driver and Office checks, Office pause scheduling, plus the existing uninstall, scan, backup and restore tests), TypeScript typecheck, and the release build. The packaged exe ran the read-only inventory and Windows Updates reports on a real machine. No real Windows update, driver or Office build was removed or rolled back; those paths were exercised with test fixtures and the browser preview.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-10-28T13:07:42Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threaduninstal-v0.4.0",
+      "tag_name": "threaduninstal-v0.5.0",
+      "body": "Threaduninstal v0.5.0 adds a faster way to remove MSI applications, a searchable uninstall history and more control over cleanup and recovery.\n\n## What's new\n\n- **Quick MSI** checks each selected product against Windows Installer, supports one optional restore point for the batch and stops on errors or a required restart. Review leftovers separately.\n- **Uninstall History** shows recent successes, failures and cleanup activity. Export activity to CSV or save a scan report as HTML.\n- **Install Monitor** can exchange local `.tulog` files. Exports contain paths and registry key names. Registry values stay on the original computer.\n- **Browser Extensions** lists extensions by profile. Use the browser's own controls to disable or remove extensions and clear browsing data.\n- **Windows Apps** can reset app data for the current account on supported Windows builds. Administrators can request removal of a package version for all users.\n- **Recovery** adds selective restore and exports for readable user and machine Software registry keys. Updated checks protect shared installation folders and changed registrations.\n- **Startup Manager** can add an application at sign-in. Windows Tools includes ten more shortcuts. The desktop app also has a new icon and title bar.\n\n## Before cleanup\n\nHistory Cleaner removes selected recent references from Windows and Office. Permanent Delete overwrites selected personal files or runs Windows Cipher on free space on a secondary fixed NTFS volume. These actions and Junk Files cleanup have no recovery backup. Overwriting cannot guarantee erasure on SSDs or remove copies in backups or cloud storage.\n\n## Downloads\n\nRequires Windows 10 or 11, x64, with WebView2. Close older versions before running the new one.\n\n- **Threaduninstal-v0.5.0.exe** runs directly without installation.\n- **Threaduninstal-v0.5.0.zip** includes the same executable, icon and logo, documentation, Georgian guide and licenses. Extract it and open `Threaduninstal.exe`.\n- **SHA256SUMS.txt** contains the SHA-256 checksums for both downloads.\n\n## Validation\n\nThe release checks cover Rust tests, TypeScript, simulated interface workflows and package integrity. Live app removal, account resets and drive-wide cleanup were not exercised on a user's machine.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-29T18:55:24Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threaduninstal-v0.5.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 186,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.4.0/SHA256SUMS.txt",
-          "digest": "sha256:d74012f6d53da739ad8c80404e36df3272fe02c8963bdd5cb4e492b2dcb4f2b7"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.5.0/SHA256SUMS.txt",
+          "digest": "sha256:359df0cf9cab27b525ca290d290bfc45bd407754394d3bf152f780a112ee1ce9"
         },
         {
-          "name": "Threaduninstal-v0.4.0.exe",
-          "size": 12179456,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.4.0/Threaduninstal-v0.4.0.exe",
-          "digest": "sha256:24199033adcded92e1d1a15f20eb6308e56a99f89125bdc6a069b53de452d523"
+          "name": "Threaduninstal-v0.5.0.exe",
+          "size": 13042688,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.5.0/Threaduninstal-v0.5.0.exe",
+          "digest": "sha256:81c45b26b8efb7151d454d5e921be297f88073b307a799f3351dce51da259a5d"
         },
         {
-          "name": "Threaduninstal-v0.4.0.zip",
-          "size": 4998990,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.4.0/Threaduninstal-v0.4.0.zip",
-          "digest": "sha256:3c5ac31e1a82d4d5cb5802775446b47032d74ee579004b65a78ae5100c272bf9"
+          "name": "Threaduninstal-v0.5.0.zip",
+          "size": 6190677,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.5.0/Threaduninstal-v0.5.0.zip",
+          "digest": "sha256:08c66f4b3b5e58d499868835b30e28e283749b3301eb6cdcdc920572c12abfd5"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 359,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.4.0/toolbox-manifest.json",
-          "digest": "sha256:202062370853c079d3d80edf14dc62fcb122c5cab4194d60b791dd2d7fb1c057"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threaduninstal-v0.5.0/toolbox-manifest.json",
+          "digest": "sha256:1168f7e09a4fbced0447e61b08af8219b6f3f7ba991656b713dcea3c25669035"
         }
       ]
     },
