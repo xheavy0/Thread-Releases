@@ -829,30 +829,30 @@
     },
     {
       "repository": "xheavy0/ThreadMail",
-      "tag_name": "threadmail-v0.1.5",
-      "body": "ThreadMail for Windows is distributed as an installer only. The build targets only NSIS, and packaging verification, build reports and checksums cover the installer. Install it to create desktop and Start menu shortcuts; the application includes its local API and runtime.\n\nThis release is a dependency security patch with no application changes. The bundled `ip-address` library is updated to 10.7.4 (GHSA-rxp7-6hxx-x8q5). Development tooling is also patched: `concurrently` 9.2.5 brings `shell-quote` 1.12.0 (GHSA-pqg4-j6r4-53mv, critical) and `vite` moves to 8.3.5. Only `ip-address` is part of the installer; the other updates affect build tooling.\n\nDownload **ThreadMail-Setup-0.1.5-x64.exe**. `SHA256SUMS.txt` and `build-report.json` contain the installer checksum and packaging results.\n\nValidation: the production build and all 45 automated tests passed, and the packaged frontend, desktop entry, dependencies and Windows icon resources were verified. The packaged app contains `ip-address` 10.7.4, and `npm audit` reports no vulnerabilities in the packaged runtime dependencies. Native Windows UI was not launched during validation.\n\nThis is an unsigned Windows x64 preview. Google/Microsoft secure sign-in remains disabled until developer registrations are activated; provider app-password connections remain available.\n",
-      "published_at": "2026-10-22T19:15:55Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadmail-v0.1.5",
+      "tag_name": "threadmail-v0.1.6",
+      "body": "ThreadMail 0.1.6 for Windows x64 uses a new white paper plane on blue. The same mark appears in the sidebar, dialogs, launch screen, window, system tray and shortcuts.\n\nDownload ThreadMail-Setup-0.1.6-x64.exe. This unsigned preview includes its own runtime. As in 0.1.5, Google and Microsoft OAuth sign-in is unavailable pending developer registrations. Provider app-password connections remain available.\n\nSHA256SUMS.txt and build-report.json include the installer checksum and packaging checks.\n",
+      "published_at": "2026-12-29T19:54:18Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadmail-v0.1.6",
       "draft": false,
       "prerelease": true,
       "assets": [
         {
           "name": "build-report.json",
-          "size": 752,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.5/build-report.json",
-          "digest": "sha256:4fcf2f8497fe453e44097fcaf6aa224f1c8e77f63a752224993a789a31eef0ab"
+          "size": 757,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.6/build-report.json",
+          "digest": "sha256:70d6a8b6aee7223ae3108cd78b1f41b435effeaadb5847f656cb1420eeed34d4"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 97,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.5/SHA256SUMS.txt",
-          "digest": "sha256:42f274a7b4b559c2201d85e7679c58c24665f2dfda3283df3bba2ed4b732696b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.6/SHA256SUMS.txt",
+          "digest": "sha256:6691cd9dbfb850bfeb380289eac2a8b1b61364ff58c5545d9d929987c1ada603"
         },
         {
-          "name": "ThreadMail-Setup-0.1.5-x64.exe",
-          "size": 114943728,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.5/ThreadMail-Setup-0.1.5-x64.exe",
-          "digest": "sha256:207d687e7840d47a5e556c03b25ec03e85b7e7ebd5aa977030f40a1d2a5d048e"
+          "name": "ThreadMail-Setup-0.1.6-x64.exe",
+          "size": 115552914,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmail-v0.1.6/ThreadMail-Setup-0.1.6-x64.exe",
+          "digest": "sha256:4cf21cd56eaec13891d61e7ec0075b9b7859138f260047794394486c5da8aef8"
         }
       ]
     },
