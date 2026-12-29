@@ -27,8 +27,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "dev.threadmap.desktop",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0.png",
-          "sha256": "45ded06554d041231b6d4b5e0be00dd72cb05f2c9043ab4d32c65eabd2d42ab0"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/41e44a7316ee0b2040cfa98f4288a13a49e9154eee6486b53562db69e1f9e320.png",
+          "sha256": "41e44a7316ee0b2040cfa98f4288a13a49e9154eee6486b53562db69e1f9e320"
         },
         "name": "ThreadMap",
         "description": "Local architecture maps, dependency graphs, and change tracking for your codebases.",
