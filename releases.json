@@ -584,30 +584,30 @@
     },
     {
       "repository": "xheavy0/Threadshot",
-      "tag_name": "threadshot-v0.2.5",
-      "body": "## What's new\n\n- **Fixed:** after a click on the top row, a Threadshot window could no longer be moved, for example to another screen, until it was resized or the app restarted. It can always be moved now.\n\n## Install\n\nDownload `Threadshot Setup 0.2.5.exe` and run it, or update from ThreadBox. Your settings, shortcuts and capture folder are kept.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-27T21:44:13Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.5",
+      "tag_name": "threadshot-v0.2.6",
+      "body": "## What's new\n\n- Threadshot has a new icon. Look for a pink selection frame and a white pointer in the Windows tray, on shortcuts, in Settings and on the captures shelf.\n- The 16, 20 and 24 px icons have thicker strokes so the frame and pointer stay distinct at small sizes.\n\n## Install\n\nUpdate Threadshot in ThreadBox or download the Windows x64 installer `Threadshot.Setup.0.2.6.exe` and run it. This update keeps your settings, shortcuts and capture folder.\r\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-29T18:10:03Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadshot-v0.2.6",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "Threadshot-0.2.5-win32-x64.zip",
-          "size": 4274334,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/Threadshot-0.2.5-win32-x64.zip",
-          "digest": "sha256:b6cee5ec7efb798db82b6129c7211f7a17b7c4ffcb20b111719e37468a047f47"
+          "name": "Threadshot-0.2.6-win32-x64.zip",
+          "size": 4287298,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.6/Threadshot-0.2.6-win32-x64.zip",
+          "digest": "sha256:cfce61bd76d2b1b0ab49fbc251692055a27bef9a72a1500f42f2e0a3c325d892"
         },
         {
-          "name": "Threadshot.Setup.0.2.5.exe",
-          "size": 3038920,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/Threadshot.Setup.0.2.5.exe",
-          "digest": "sha256:7a95fe790d178a023c028d168abe59ef2fe3f93fb7f9673f28976a5966a8f341"
+          "name": "Threadshot.Setup.0.2.6.exe",
+          "size": 3060825,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.6/Threadshot.Setup.0.2.6.exe",
+          "digest": "sha256:c055b54317e3b4e2484470eac299652d15737490c2b31071aa2e2bc440b2d4fa"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 326,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.5/toolbox-manifest.json",
-          "digest": "sha256:a9ea7e51bc9f39f2733c7834ff625b714ab5a64ac9c21ff8cd08234aa88a1980"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadshot-v0.2.6/toolbox-manifest.json",
+          "digest": "sha256:99da6fa07ddfb88ebc3b2e52b32c293d5813067f5195960327cc70318ee5ae79"
         }
       ]
     },
