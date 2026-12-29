@@ -376,8 +376,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "studio.threadforge.desktop.v2",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/37a1221851ec385e6c8fbc5fd08c97617ba3148ec6b5695628abf5e167f62249.png",
-          "sha256": "37a1221851ec385e6c8fbc5fd08c97617ba3148ec6b5695628abf5e167f62249"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/7de61d1a38485635349379c689a23e28b176b14c3246178bb5aa4dfed13534ab.png",
+          "sha256": "7de61d1a38485635349379c689a23e28b176b14c3246178bb5aa4dfed13534ab"
         },
         "name": "ThreadCode",
         "description": "A desktop app for coding agents: Claude Code, Codex, Gemini CLI and API connections, laid out like Claude Code's desktop app.",
