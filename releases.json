@@ -171,8 +171,8 @@
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadstorage.android",
         "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/28db234725b90dcf31a8caff35e4ba44b3e731f82e13afe25e74cba2756524e7.png",
-          "sha256": "28db234725b90dcf31a8caff35e4ba44b3e731f82e13afe25e74cba2756524e7"
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/5856476f14500c6afa6045274bea38a412f7c59ba67d6a3517256c648b3a148b.png",
+          "sha256": "5856476f14500c6afa6045274bea38a412f7c59ba67d6a3517256c648b3a148b"
         },
         "name": "ThreadStorage Android",
         "description": "The ThreadStorage app for Android.",
