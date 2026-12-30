@@ -465,6 +465,18 @@
       "name": "Threadbot",
       "description": "Desktop workspace for AI teammates: chats, teams, tasks and files, with a floating panel that follows your Claude Code sessions.",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadPlayer",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "com.threadplayer.desktop",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2142343b24a94f8a1d96258b24fc7ce00c44e9f00dc7f79db9cdd5bcd01061e6.png",
+        "sha256": "2142343b24a94f8a1d96258b24fc7ce00c44e9f00dc7f79db9cdd5bcd01061e6"
+      },
+      "name": "ThreadPlayer",
+      "description": "Play local videos with libVLC, organize playlists and watch in a floating mini player.",
+      "category": "desktop"
     }
   ],
   "excludedRepositories": [
