@@ -489,6 +489,18 @@
       "name": "ThreadMix",
       "description": "Mix microphones and app audio, monitor effects and route separate mixes to calls and streams.",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadCreator",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "app.threadcreator.studio",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/8ed8355e3f03d8ca0d573b570002fe179bba9160b70588156fd3791ab046dc81.png",
+        "sha256": "8ed8355e3f03d8ca0d573b570002fe179bba9160b70588156fd3791ab046dc81"
+      },
+      "name": "ThreadCreator",
+      "description": "Open-source 2D/3D level, race track and vehicular combat arena blueprint creator with WebGL2 and live MCP for AI agents.",
+      "category": "desktop"
     }
   ],
   "excludedRepositories": [
