@@ -1512,24 +1512,24 @@
     },
     {
       "repository": "xheavy0/ThreadPlayer",
-      "tag_name": "threadplayer-v0.2.0",
-      "body": "## ThreadPlayer 0.2.0\n\n- Play local video and audio with bundled libVLC. Resume from your library, create playlists and save moments.\n- Drag the floating mini player to a second monitor. Move the pointer over the video to reveal the controls.\n- Choose ThreadPlayer in Windows Default apps for the video formats you want. Your existing defaults stay in place until you change them.\n- Disable Online cast photos in Settings to turn off portrait lookups by actor name on TVmaze.\n\nFor Windows x64 with WebView2. Install from ThreadBox or extract the entire ZIP to a permanent folder and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it. ThreadBox 0.2.11 adds an optional desktop shortcut setting.\n",
-      "published_at": "2026-12-30T15:28:55Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.0",
+      "tag_name": "threadplayer-v0.2.1",
+      "body": "## ThreadPlayer 0.2.1\n\n- Home, the library and the playback bar now show a still from your video, including videos imported from older libraries.\n- ThreadPlayer recreates missing previews from available local videos. Multiple views share one request for the same frame.\n- Pages, playlists and library filters slide into view. Back and Forward follow your navigation history. The transitions respect the system setting for reduced motion.\n\nFor Windows x64 with WebView2. Update in ThreadBox or extract the entire ZIP and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it.\n",
+      "published_at": "2026-12-30T16:23:54Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadPlayer-0.2.0-win32-x64.zip",
-          "size": 113581421,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.0/ThreadPlayer-0.2.0-win32-x64.zip",
-          "digest": "sha256:92b364e8a578aea974b78efdab3686243c1a570749f03364e6ea0d104dbafe17"
+          "name": "ThreadPlayer-0.2.1-win32-x64.zip",
+          "size": 113582316,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.1/ThreadPlayer-0.2.1-win32-x64.zip",
+          "digest": "sha256:071f947fbeec9700f9ceff22d84ebf0f97df8684a7ea60085545dfd13c3406fd"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 378,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.0/toolbox-manifest.json",
-          "digest": "sha256:750350587029f2bc2f016865930dfe96bbaaf7a799216e57b9ef7bdd274734fb"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.1/toolbox-manifest.json",
+          "digest": "sha256:dbddc61f45d51218f26e8b50431c29cbd07dc5ab5275ce57ccd4b890277c60aa"
         }
       ]
     },
