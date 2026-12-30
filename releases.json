@@ -1360,36 +1360,36 @@
     },
     {
       "repository": "xheavy0/ThreadCode",
-      "tag_name": "threadcode-v2.11.0",
-      "body": "# ThreadCode 2.11.0\n\nSeveral agents on one task, your other computers in the same window, photos that every agent can see, and the whole app in Georgian or English.\n\n## Highlights\n\n- **Several agents, started where you write**: a council, a team or a swarm stands right above the message box (**+**, or `/council`, `/team`, `/swarm`). Pick each agent's model and effort there; it goes along with your next message. A swarm's work is checked and comes together on one branch.\n- **Computers**: a new page behind the nine dots. Add a Linux server by SSH and open its folders and terminals here. Another PC with ThreadCode connects with a code, and its sessions show beside yours. A Linux server can also keep working while your computer is off.\n- **Photos in the chat**: paste one, drop it anywhere in the window or pick it from **+**. You see it before and after sending, and a photo can go without words. Large photos are made smaller and upright, and where they were taken is removed before an agent gets them.\n- **In Georgian**: Settings › Desktop app › Language. Menus, windows, errors and dates change with it.\n- **More compact**: smaller windows, rows and fields in one design, with room for everything in a small window too.\n- **Your keys stay here**: values of keys are kept from the models, commands that can't be undone ask first in every mode, and new folders ask for your trust before what they bring may act.\n\n## Also new\n\n- `/spec` takes an idea to requirements, a design, tasks and a result. `/goal` and `/loop` keep an agent at it.\n- `/tests`, `/bisect`, `/perf`, `/ui-check` and `/security-review` measure and check instead of only saying so. A card under an answer shows what really ran.\n- `/release` drafts your project's next release. Merge conflicts are solved in the app. One task can span several repositories.\n- New pages: Board (from issue to merged pull request), Errors, Morning report, Packages, Sites, Costs, Activity log and API usage.\n- GitLab and Bitbucket beside GitHub.\n- Models on this computer through Ollama and LM Studio, and projects that may use only those.\n- When a limit is used up, another account or agent can go on with the task.\n- Databases, a debugger, a browser and code navigation for agents.\n- Backups, moving to another computer, and sharing a session as a page or a file.\n- Very long sessions open and scroll like short ones.\n- A first start in three steps.\n\n## Good to know\n\n- To reach another PC, both need 2.11.0, and **Reach this computer from my others** has to be turned on there. It is off until you do.\n- iPhone photos in HEIC don't open here. Save them as JPEG or PNG first.\n- A message takes up to 4 photos. Teammates and swarm agents don't get them; council members do.\n- Connections between two computers and to servers are new. If one fails, Settings › Data › Describe… writes down what happened.\n\n## Install\n\nRun `ThreadCode_2.11.0_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-29T21:54:31Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.11.0",
+      "tag_name": "threadcode-v2.11.1",
+      "body": "# ThreadCode 2.11.1\n\nA small update: limits and accounts are easier to read.\n\n## Changes\n\n- **The card of a limit fits**: its text and the **Refresh usage** button no longer run out of it, in English and in Georgian. It is as wide as its longest line needs.\n- **No whole email on that card**: with several Claude Code or Codex accounts it says which one by your own name for it, or by its plan, such as **Max 5x**. Only where two have the same plan does it show the email up to the @. Settings › Usage and the history of limits do the same.\n- **Shorter accounts in menus**: under **Account** in the model menu, an account shows its email only up to the @, with its plan below. Point at it for the whole email. To give an account a name of your own, use the pencil in Settings › Providers › Accounts.\n\nEverything else is as in [2.11.0](https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.11.0).\n\n## Install\n\nRun `ThreadCode_2.11.1_x64-setup.exe` (installs for the current user). Installed builds update themselves from `threadcode-update.json`.\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-30T10:44:21Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcode-v2.11.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadCode-2.11.0-win32-x64.zip",
-          "size": 108811813,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.0/ThreadCode-2.11.0-win32-x64.zip",
-          "digest": "sha256:073d8dc6be57c861f4ef290199782bb281c97bb47066a83a64912f9d311c1f3e"
+          "name": "ThreadCode-2.11.1-win32-x64.zip",
+          "size": 108815542,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.1/ThreadCode-2.11.1-win32-x64.zip",
+          "digest": "sha256:1ad708e9179372d36fc44fe6acad28200a1f763d6d2fb355411d43194e467006"
         },
         {
           "name": "threadcode-update.json",
           "size": 183,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.0/threadcode-update.json",
-          "digest": "sha256:0f62ca6047fce9695538c0b7b6a8d15920bdef2d96845fcf824335d542c5435c"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.1/threadcode-update.json",
+          "digest": "sha256:5be2dcbc80048cf395496030b5943d49fef59ab73ec6fb4903f3daa0f6f47ca8"
         },
         {
-          "name": "ThreadCode_2.11.0_x64-setup.exe",
-          "size": 97487982,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.0/ThreadCode_2.11.0_x64-setup.exe",
-          "digest": "sha256:0c80ab63f2ac0b1a9930f49ffb73d33f2a9a4f0679b93280f66f8b9fe01da4e1"
+          "name": "ThreadCode_2.11.1_x64-setup.exe",
+          "size": 97511158,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.1/ThreadCode_2.11.1_x64-setup.exe",
+          "digest": "sha256:b5671c6fdee93ca950c8a409a1aa73a7bf73b9b07e92dae7a882ede373959873"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 413,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.0/toolbox-manifest.json",
-          "digest": "sha256:db233e20c01122a4c0f2ce4f05a78954b95172ee9fef4a062287228b8e35b58b"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcode-v2.11.1/toolbox-manifest.json",
+          "digest": "sha256:4e83392c00a9c048adf6e72431d1df876d889fbb17a74af51d2a9fb61767e1c0"
         }
       ]
     },
