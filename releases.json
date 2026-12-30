@@ -487,18 +487,6 @@
         "category": "desktop"
       },
       {
-        "repository": "xheavy0/FreeTV",
-        "releaseRepository": "xheavy0/Thread-Releases",
-        "appUserModelId": "app.freetv.desktop",
-        "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
-          "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
-        },
-        "name": "Free TV",
-        "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
-        "category": "desktop"
-      },
-      {
         "repository": "xheavy0/ThreadMix",
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "com.threadmix.desktop",
@@ -508,6 +496,18 @@
         },
         "name": "ThreadMix",
         "description": "Mix microphones and app audio, monitor effects and route separate mixes to calls and streams.",
+        "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/FreeTV",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "app.freetv.desktop",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
+          "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
+        },
+        "name": "Free TV",
+        "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
         "category": "desktop"
       }
     ]
@@ -1489,36 +1489,36 @@
     },
     {
       "repository": "xheavy0/Threadbots",
-      "tag_name": "threadbots-v0.4.6",
-      "body": "## Threadbot 0.4.6 for Windows x64\n\nContinue a conversation between Windows and Android with a paired VM. In Settings → Threadbot Server, enable **Sync Bots and chats**. Bot names, portraits, colors, pins and teams appear in the mobile sidebar. The VM can use recent context for the same Bot and account when you continue a chat. Reconnecting retries delivery without running your old prompts again.\n\nSync copies eligible completed text exchanges. Vault entries, attachments, tool logs, profile photos and private Bot instructions are excluded from this sync. Pausing sync keeps existing copies. Separate background tasks and document collections have their own controls.\n\nThe VM update adds PostgreSQL document search and a mobile workspace with chat, tasks, schedules and artifact editing. Use **Ubuntu server files** in Settings to update your own VM. The Android client connects directly to the VM when the computer is off.\n\n### Install\n\nOpen **Updates → Threadbot** in ThreadBox, or choose **All Apps → Threadbot** for a first installation. The ZIP is the managed ThreadBox update. ThreadBox checks its SHA-256 against `toolbox-manifest.json`.\n\nFor a standalone Windows installation, close Threadbot and run `Threadbots-Windows-0.4.6-setup.exe`. This installer is unsigned and Windows may show a SmartScreen warning.\n",
-      "published_at": "2026-12-28T21:25:46Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.6",
+      "tag_name": "threadbots-v0.4.7",
+      "body": "## Threadbot 0.4.7 for Windows x64\n\nChoose from **139 animated faces** in **New Bot**, **Change picture** or **Settings → Appearance**. The gallery adds 20 plush characters, 28 flat and felt designs and eight gradient portraits. Each Bot flips once when it starts thinking. Reduced motion keeps the portrait still during the flip.\n\nOpen **Workspace tools** in the sidebar to pause and edit queued messages, branch a conversation, review condensed history or plan your day. You can now schedule multi-Bot workflows with approval steps, share a channel between Bots and update instructions for several Bots together.\n\nConnect an OpenAI-compatible endpoint, choose backup models for routine tasks or try the optional MCP and ACP integrations. The optional Google Meet extension can collect visible captions for a private summary. Ask participants for consent before sharing captions.\n\n### Install\n\nOpen **Updates → Threadbot** in ThreadBox, or choose **All Apps → Threadbot** for a first installation. ThreadBox checks the ZIP against the SHA-256 in `toolbox-manifest.json`.\n\nFor a standalone installation, close Threadbot and run `Threadbots-Windows-0.4.7-setup.exe`. The installer is unsigned and Windows may show a SmartScreen warning.\n\n### Artwork license\n\nThe 47 original Bloub plush image files and associated character poses are for noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Both packages include the terms and third-party notices.\n\nRequired Notice: Copyright 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością.\n\nRequired Notice: For a commercial license, contact licenses@openbot.run.\r\n",
+      "published_at": "2026-12-30T21:13:54Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.7",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "size": 288,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/SHA256SUMS.txt",
-          "digest": "sha256:7e70aa54d8a03dc2b48177593003821cd386d11659042720f8fd3aedd80bb478"
+          "size": 285,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/SHA256SUMS.txt",
+          "digest": "sha256:4018459e7e6005cc9fd6e3cf3691b939f303e53cf8d2587492ae86b008453bf7"
         },
         {
-          "name": "Threadbot-0.4.6-win32-x64.zip",
-          "size": 13707855,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/Threadbot-0.4.6-win32-x64.zip",
-          "digest": "sha256:4f7638b3f59b81c2a92b9e4572f8fc39980a58f559caf256681116ae0320e61d"
+          "name": "Threadbot-0.4.7-win32-x64.zip",
+          "size": 22956173,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/Threadbot-0.4.7-win32-x64.zip",
+          "digest": "sha256:e801ce0f365399ef54f17b03ec5cd28dffecb348e296c23cd92cc6aab7b9c338"
         },
         {
-          "name": "Threadbots-Windows-0.4.6-setup.exe",
-          "size": 12876614,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/Threadbots-Windows-0.4.6-setup.exe",
-          "digest": "sha256:b17b89e24df80ff493166475e13ce34c6b09212e9ba5c1177403472b1b9e6f58"
+          "name": "Threadbots-Windows-0.4.7-setup.exe",
+          "size": 19980280,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/Threadbots-Windows-0.4.7-setup.exe",
+          "digest": "sha256:5da5c727b70a9543e7d3d4a0f534ede9a3996bcae53d1cc305b9905760d52b82"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 410,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.6/toolbox-manifest.json",
-          "digest": "sha256:22e581bc502d849958ca312bb20337fce2b206a0aadc732aa623f31f23644faf"
+          "size": 418,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/toolbox-manifest.json",
+          "digest": "sha256:432c5585dd918ca8bdb0e69440663ed39d23ff4d62721df7d5ddbe4be6f31e63"
         }
       ]
     },
@@ -1542,41 +1542,6 @@
           "size": 378,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.1/toolbox-manifest.json",
           "digest": "sha256:dbddc61f45d51218f26e8b50431c29cbd07dc5ab5275ce57ccd4b890277c60aa"
-        }
-      ]
-    },
-    {
-      "repository": "xheavy0/FreeTV",
-      "tag_name": "freetv-v0.1.1",
-      "body": "- The home page shows what is on now: your channels with their current programmes\n- 1,500+ more channels, from Pluto TV, Samsung TV Plus and the Roku Channel\n- Rewinding is kept on the disk of the app; Settings can pick another disk or turn it off\n- Buttons to move through the categories\n- Fixed: channels of a busy server were hidden for a day\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
-      "published_at": "2026-12-29T23:30:28Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.1",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "FreeTV-0.1.1-setup.exe",
-          "size": 21132311,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-setup.exe",
-          "digest": "sha256:5f96fdabe6115b4ac9e845263ea14987614c6f3dae472b788828cccfc68e4c34"
-        },
-        {
-          "name": "FreeTV-0.1.1-win32-x64.zip",
-          "size": 32126420,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-win32-x64.zip",
-          "digest": "sha256:c4eecfc6cb835372f2f947dd93363038c681bcbf770525d35c4b849efb78d849"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 270,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/SHA256SUMS.txt",
-          "digest": "sha256:9e93c994d0891e9ee805ebfc99f3ac0fc0e4ab0dac3e645be8260d8e6080d61c"
-        },
-        {
-          "name": "toolbox-manifest.json",
-          "size": 359,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
         }
       ]
     },
@@ -1618,6 +1583,41 @@
           "size": 376,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/toolbox-manifest.json",
           "digest": "sha256:60c3fee8ff1dd5ef94d9fde4bc63152ecd38a3c58581286e38b3752abcfe76fd"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/FreeTV",
+      "tag_name": "freetv-v0.1.1",
+      "body": "- The home page shows what is on now: your channels with their current programmes\n- 1,500+ more channels, from Pluto TV, Samsung TV Plus and the Roku Channel\n- Rewinding is kept on the disk of the app; Settings can pick another disk or turn it off\n- Buttons to move through the categories\n- Fixed: channels of a busy server were hidden for a day\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
+      "published_at": "2026-12-29T23:30:28Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.1",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "FreeTV-0.1.1-setup.exe",
+          "size": 21132311,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-setup.exe",
+          "digest": "sha256:5f96fdabe6115b4ac9e845263ea14987614c6f3dae472b788828cccfc68e4c34"
+        },
+        {
+          "name": "FreeTV-0.1.1-win32-x64.zip",
+          "size": 32126420,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-win32-x64.zip",
+          "digest": "sha256:c4eecfc6cb835372f2f947dd93363038c681bcbf770525d35c4b849efb78d849"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 270,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/SHA256SUMS.txt",
+          "digest": "sha256:9e93c994d0891e9ee805ebfc99f3ac0fc0e4ab0dac3e645be8260d8e6080d61c"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 359,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
+          "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
         }
       ]
     }
