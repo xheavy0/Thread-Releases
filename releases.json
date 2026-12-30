@@ -497,6 +497,18 @@
         "name": "Free TV",
         "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/ThreadMix",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "com.threadmix.desktop",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/3c764e6b6d0ffc3ce53643c3e0984ef87ed74741d80dd69d1954bfbf86ba25e9.png",
+          "sha256": "3c764e6b6d0ffc3ce53643c3e0984ef87ed74741d80dd69d1954bfbf86ba25e9"
+        },
+        "name": "ThreadMix",
+        "description": "Mix microphones and app audio, monitor effects and route separate mixes to calls and streams.",
+        "category": "desktop"
       }
     ]
   },
@@ -1565,6 +1577,47 @@
           "size": 359,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
           "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/ThreadMix",
+      "tag_name": "threadmix-v0.1.0",
+      "body": "## ThreadMix 0.1.0 · Windows x64\n\nჩამოტვირთე **ThreadMix-0.1.0-windows-x64.exe** და გაუშვი პირდაპირ. საჭიროა Microsoft Edge WebView2 Runtime. ინსტალერი საჭირო არ არის.\n\n### პირველი გაშვება\n\n1. Studio Mic-ისთვის აირჩიე მიკროფონი და A1-ზე მიუთითე ყურსასმენები.\n2. დააჭირე **Start engine**. საკუთარი ხმის მოსასმენად გახსენი **Gate** ან **Comp**, გადაამოწმე ყურსასმენების გამოსასვლელი და ჩართე **Listen**.\n3. **Routing**-ში აირჩიე, რა გაიგზავნოს თითოეულ მიქსში. Discord-ისთვის B1-ის დაცვა მხოლოდ პირველ არხს ატარებს.\n\n### შესაძლებლობები\n\n- 8 შესასვლელი და 8 დამოუკიდებელი მიქსი, აპების აუდიოს ცალ-ცალკე მართვა და 48, 96 ან 192 kHz სიხშირის არჩევა.\n- Mixer და Studio ხედები, ზომის შეცვლა, მოძრავი პანელები და გრაფიკზე გადასაადგილებელი წერტილები. გადასვლების გათიშვა შეგიძლია **Appearance → Motion**-იდან.\n- მიკროფონის დამუშავება, პარამეტრული EQ, აუდიოპლეერი, WAV ჩაწერა და არხების ცალკეულ ფაილებად შენახვა.\n- სისტემურ უჯრაში ჩაკეცვა და პულტის ჩაკეტვა.\n\n### Stream Deck\n\nდამატებითი **com.threadmix.streamdeck.streamDeckPlugin** განკუთვნილია Windows-ზე Stream Deck 7.1 ან უფრო ახალი ვერსიისთვის. პლაგინის დაყენების შემდეგ ThreadMix-ში ჩართე **Menu → Stream Deck → Local Stream Deck control**. ტესტირება ჩატარდა სიმულირებულ ჰოსტზე. ფიზიკურ მოწყობილობაზე შემოწმება ჯერ დარჩენილია.\n\n### ვირტუალური კაბელი\n\nხელმოწერილი ThreadMix Cable დრაივერი ამ გამოშვებაში არ შედის. Discord-ში მიქსის მიკროფონად გამოსაყენებლად საჭიროა თავსებადი ვირტუალური აუდიომოწყობილობა.\n\nორივე ფაილის SHA-256 საკონტროლო ჯამები ნახე **SHA256SUMS.txt**-ში.\r\n\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2026-12-30T17:58:53Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadmix-v0.1.0",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "com.threadmix.streamdeck.streamDeckPlugin",
+          "size": 248471,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/com.threadmix.streamdeck.streamDeckPlugin",
+          "digest": "sha256:fb3cf9fa4cca4de69cc3c1af6659b2c7320006915debd703f5f1c5c95c9707ec"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 208,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/SHA256SUMS.txt",
+          "digest": "sha256:29c7581d6f7fa421171c3f1a3dab356e059d345d2e6d549aa4f7a80952d997f2"
+        },
+        {
+          "name": "ThreadMix-0.1.0-win32-x64.zip",
+          "size": 4422673,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/ThreadMix-0.1.0-win32-x64.zip",
+          "digest": "sha256:5af4e8a4492aa7969f0480673cff579ff01e938bcaf928c6917cccef1d628d3e"
+        },
+        {
+          "name": "ThreadMix-0.1.0-windows-x64.exe",
+          "size": 13541376,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/ThreadMix-0.1.0-windows-x64.exe",
+          "digest": "sha256:dfa14249c338b5d1907bddbb3bf21c668d24de673c3c71bb8d2fc86cb1b954f7"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 376,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadmix-v0.1.0/toolbox-manifest.json",
+          "digest": "sha256:60c3fee8ff1dd5ef94d9fde4bc63152ecd38a3c58581286e38b3752abcfe76fd"
         }
       ]
     }
