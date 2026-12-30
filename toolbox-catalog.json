@@ -477,6 +477,18 @@
       "name": "ThreadPlayer",
       "description": "Play local videos with libVLC, organize playlists and watch in a floating mini player.",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadMix",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "com.threadmix.desktop",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/3c764e6b6d0ffc3ce53643c3e0984ef87ed74741d80dd69d1954bfbf86ba25e9.png",
+        "sha256": "3c764e6b6d0ffc3ce53643c3e0984ef87ed74741d80dd69d1954bfbf86ba25e9"
+      },
+      "name": "ThreadMix",
+      "description": "Mix microphones and app audio, monitor effects and route separate mixes to calls and streams.",
+      "category": "desktop"
     }
   ],
   "excludedRepositories": [
