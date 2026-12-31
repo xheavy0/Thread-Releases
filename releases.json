@@ -1688,24 +1688,24 @@
     },
     {
       "repository": "xheavy0/ThreadPlayer-Blood",
-      "tag_name": "threadplayer-blood-v0.1.1",
-      "body": "> **Experimental.** This is a test of ThreadPlayer in [Blood](https://github.com/anomalyco/blood), a pre-alpha programming language. For everyday watching, use the normal ThreadPlayer.\n\nThreadPlayer Blood is a small, separate video player. It does not touch your ThreadPlayer library.\n\n- Plays videos with VLC in a native window, without WebView2\n- Play and pause, seeking, volume, mute and fullscreen, with buttons and keys (Space, arrows, M, F, Escape). The letter keys also work with a Georgian keyboard layout.\n- Opens a video with the Open button (O) or from the command line\n- A drop of blood falls on the green logo and turns it red when the player opens. Any key skips it.\n\n**New in 0.1.1:** it can be installed from ThreadBox, and it no longer needs the Microsoft Visual C++ Redistributable.\n\n**Not included yet:** the library, the mini player, subtitles, themes and settings.\n\n**Needs:** Windows 10 or 11 (64-bit) and a processor with AVX2. The EXE is not signed, so Windows may show a warning.\n",
-      "published_at": "2026-12-31T11:41:27Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-blood-v0.1.1",
+      "tag_name": "threadplayer-blood-v0.2.0",
+      "body": "> **Experimental.** This is ThreadPlayer rewritten in [Blood](https://github.com/anomalyco/blood), a pre-alpha programming language. For everyday watching, use the normal ThreadPlayer.\n\n**New in 0.2.0: the whole player, not only the video window**\n\n- Home, library, search, favorites, history, moments and playlists\n- Subtitles, audio tracks, playback speed, queue and sleep timer\n- Mini player and fullscreen\n- Themes, light and dark mode, and settings, with ThreadPlayer's design in red\n- Covers are made from the videos, and details come from `.nfo` files next to them\n\nThe first start copies your ThreadPlayer library, if there is one. The original is only read and never changed.\n\n**Different from ThreadPlayer:** panels are not blurred, and photos of the cast are shown only when they are saved next to the video.\n\n**Not fully tested yet:** dropping files on the window, previews on the seek bar, Ctrl and Alt shortcuts, and dragging the mini player.\n\n**Needs:** Windows 10 or 11 (64-bit) and a processor with AVX2. The EXE is not signed, so Windows may show a warning.\n",
+      "published_at": "2026-12-31T23:10:04Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-blood-v0.2.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadPlayer-Blood-Experimental-0.1.1-win32-x64.zip",
-          "size": 69090749,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-blood-v0.1.1/ThreadPlayer-Blood-Experimental-0.1.1-win32-x64.zip",
-          "digest": "sha256:998f063df24b3bcc172f0d212248b0145f841b184efe35468780221ed5d2962d"
+          "name": "ThreadPlayer-Blood-Experimental-0.2.0-win32-x64.zip",
+          "size": 93056425,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-blood-v0.2.0/ThreadPlayer-Blood-Experimental-0.2.0-win32-x64.zip",
+          "digest": "sha256:bebd91e9bccfc9ced5facabf02ce8f676bedc5518023d037f06ead77eb81b907"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 454,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-blood-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:367807d421d08f1552505971548a1b946bbe15751ba1ad9aee225f0cbb368c84"
+          "size": 448,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-blood-v0.2.0/toolbox-manifest.json",
+          "digest": "sha256:220cd30cecc87aed22203ffee14494c51dc6c484f5cbb03a652f731cca8869f3"
         }
       ]
     }
