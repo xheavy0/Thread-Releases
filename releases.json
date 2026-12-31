@@ -499,18 +499,6 @@
         "category": "desktop"
       },
       {
-        "repository": "xheavy0/FreeTV",
-        "releaseRepository": "xheavy0/Thread-Releases",
-        "appUserModelId": "app.freetv.desktop",
-        "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
-          "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
-        },
-        "name": "Free TV",
-        "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
-        "category": "desktop"
-      },
-      {
         "repository": "xheavy0/ThreadCreator",
         "releaseRepository": "xheavy0/Thread-Releases",
         "appUserModelId": "app.threadcreator.studio",
@@ -520,6 +508,18 @@
         },
         "name": "ThreadCreator",
         "description": "Open-source 2D/3D level, race track and vehicular combat arena blueprint creator with WebGL2 and live MCP for AI agents.",
+        "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/FreeTV",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "appUserModelId": "app.freetv.desktop",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
+          "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
+        },
+        "name": "Free TV",
+        "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
         "category": "desktop"
       }
     ]
@@ -1536,24 +1536,24 @@
     },
     {
       "repository": "xheavy0/ThreadPlayer",
-      "tag_name": "threadplayer-v0.2.1",
-      "body": "## ThreadPlayer 0.2.1\n\n- Home, the library and the playback bar now show a still from your video, including videos imported from older libraries.\n- ThreadPlayer recreates missing previews from available local videos. Multiple views share one request for the same frame.\n- Pages, playlists and library filters slide into view. Back and Forward follow your navigation history. The transitions respect the system setting for reduced motion.\n\nFor Windows x64 with WebView2. Update in ThreadBox or extract the entire ZIP and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it.\n",
-      "published_at": "2026-12-30T16:23:54Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.1",
+      "tag_name": "threadplayer-v0.2.3",
+      "body": "## ThreadPlayer 0.2.3\r\n\r\n- ThreadPlayer opens much faster. The window appears right away and VLC loads in the background, instead of holding the window back.\r\n- The first start after an update prepares VLC's plugin list once. Later starts reuse it.\r\n- Playback is lighter. The hidden mini player no longer copies every video frame a second time.\r\n- Saving the library or reading a slow drive no longer freezes the window.\r\n- The mini player has a next button that skips to the following file in your play queue, just like the N key. It works in both Classic and Minimal controls, including when the mini player is locked.\r\n\r\nFor Windows x64 with WebView2. Update in ThreadBox or extract the entire ZIP and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it.\r\n",
+      "published_at": "2026-12-31T10:42:36Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.3",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadPlayer-0.2.1-win32-x64.zip",
-          "size": 113582316,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.1/ThreadPlayer-0.2.1-win32-x64.zip",
-          "digest": "sha256:071f947fbeec9700f9ceff22d84ebf0f97df8684a7ea60085545dfd13c3406fd"
+          "name": "ThreadPlayer-0.2.3-win32-x64.zip",
+          "size": 113632656,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.3/ThreadPlayer-0.2.3-win32-x64.zip",
+          "digest": "sha256:4719b2909ebaed04b2b4282ad639c6c151df68c6a3452e79718db770c93bf51b"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 378,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.1/toolbox-manifest.json",
-          "digest": "sha256:dbddc61f45d51218f26e8b50431c29cbd07dc5ab5275ce57ccd4b890277c60aa"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.3/toolbox-manifest.json",
+          "digest": "sha256:8468d9969d2297a3829e6cdc3c04aa0f46abadcf5ce6aa9a946b14946da23703"
         }
       ]
     },
@@ -1599,41 +1599,6 @@
       ]
     },
     {
-      "repository": "xheavy0/FreeTV",
-      "tag_name": "freetv-v0.1.1",
-      "body": "- The home page shows what is on now: your channels with their current programmes\n- 1,500+ more channels, from Pluto TV, Samsung TV Plus and the Roku Channel\n- Rewinding is kept on the disk of the app; Settings can pick another disk or turn it off\n- Buttons to move through the categories\n- Fixed: channels of a busy server were hidden for a day\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
-      "published_at": "2026-12-29T23:30:28Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.1",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "FreeTV-0.1.1-setup.exe",
-          "size": 21132311,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-setup.exe",
-          "digest": "sha256:5f96fdabe6115b4ac9e845263ea14987614c6f3dae472b788828cccfc68e4c34"
-        },
-        {
-          "name": "FreeTV-0.1.1-win32-x64.zip",
-          "size": 32126420,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-win32-x64.zip",
-          "digest": "sha256:c4eecfc6cb835372f2f947dd93363038c681bcbf770525d35c4b849efb78d849"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 270,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/SHA256SUMS.txt",
-          "digest": "sha256:9e93c994d0891e9ee805ebfc99f3ac0fc0e4ab0dac3e645be8260d8e6080d61c"
-        },
-        {
-          "name": "toolbox-manifest.json",
-          "size": 359,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
-        }
-      ]
-    },
-    {
       "repository": "xheavy0/ThreadCreator",
       "tag_name": "threadcreator-v0.1.0",
       "body": "## ThreadCreator 0.1.0 · Windows x64\n\nFirst public Windows release of **ThreadCreator** — open-source 2D/3D level, race track, and vehicular combat arena blueprint creator built with Rust, Tauri v2, WebGL2, and a live MCP bridge for AI agents.\n\n### Highlights\n\n- **Interactive 2D/3D Studio**: WebGL2 3D & 2D top-down views, Quad View, camera bookmarks/viewfinder, world moods, biomes, weather VFX, and full English & Georgian UI.\n- **Road & Spline Editing**: Draw circuits, open roads, bridges, tunnels, rivers, railways, and plazas; single/multi-point selection with elevation strip arrows; straighten between two points (`Shift+Click`), cut lengthwise into two halves (`Shift+C`), lay road ends onto edges (`M` or drag), and sealed edge joints.\n- **Objects, Spawns & Hierarchy**: Race / Battle Arena / Open World / Challenge spawns (drag to aim), copy-drag (`Ctrl+Alt+Left drag`), lock/unlock (`Ctrl+L`), ground following lifted objects, gizmo handle pivot/center modes, outliner drag-to-reorder, `F2` rename, empty child, paste as child, default parent, and auto-sort into groups.\n- **Files & Interop**: Open RaceEdit `.json` maps, drag-and-drop `.json` files onto the window, and export complete AI Reference Blueprint Packs (`BLUEPRINT.md`, `level_spec.json`, `greybox_3d.obj`, camera PNGs).\n- **Live MCP Bridge (`threadtrack`)**: Built-in stdio MCP server with one-click setup for Claude Code, Codex, and Antigravity, including `track_edit_road` and `track_arrange_objects`.\n\nSource code and README: https://github.com/xheavy0/ThreadCreator\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
@@ -1665,6 +1630,41 @@
           "size": 415,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.1.0/toolbox-manifest.json",
           "digest": "sha256:044f169849e15e112e7a0c62b8b90085815f8ee5eeca7a1ec5c29d5313c04a88"
+        }
+      ]
+    },
+    {
+      "repository": "xheavy0/FreeTV",
+      "tag_name": "freetv-v0.1.1",
+      "body": "- The home page shows what is on now: your channels with their current programmes\n- 1,500+ more channels, from Pluto TV, Samsung TV Plus and the Roku Channel\n- Rewinding is kept on the disk of the app; Settings can pick another disk or turn it off\n- Buttons to move through the categories\n- Fixed: channels of a busy server were hidden for a day\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
+      "published_at": "2026-12-29T23:30:28Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.1",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "FreeTV-0.1.1-setup.exe",
+          "size": 21132311,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-setup.exe",
+          "digest": "sha256:5f96fdabe6115b4ac9e845263ea14987614c6f3dae472b788828cccfc68e4c34"
+        },
+        {
+          "name": "FreeTV-0.1.1-win32-x64.zip",
+          "size": 32126420,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-win32-x64.zip",
+          "digest": "sha256:c4eecfc6cb835372f2f947dd93363038c681bcbf770525d35c4b849efb78d849"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 270,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/SHA256SUMS.txt",
+          "digest": "sha256:9e93c994d0891e9ee805ebfc99f3ac0fc0e4ab0dac3e645be8260d8e6080d61c"
+        },
+        {
+          "name": "toolbox-manifest.json",
+          "size": 359,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
+          "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
         }
       ]
     }
