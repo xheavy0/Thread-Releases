@@ -1653,36 +1653,36 @@
     },
     {
       "repository": "xheavy0/FreeTV",
-      "tag_name": "freetv-v0.1.1",
-      "body": "- The home page shows what is on now: your channels with their current programmes\n- 1,500+ more channels, from Pluto TV, Samsung TV Plus and the Roku Channel\n- Rewinding is kept on the disk of the app; Settings can pick another disk or turn it off\n- Buttons to move through the categories\n- Fixed: channels of a busy server were hidden for a day\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
-      "published_at": "2026-12-29T23:30:28Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.1",
+      "tag_name": "freetv-v0.1.2",
+      "body": "- Lighter: the picture behind the page is smaller, writes nothing to the disk, and rests when you scroll away, minimize the window or leave the computer\n- Minimized, Free TV uses almost no processor and less than half the memory it did\n- 1,100+ more channels from smaller free services: LG Channels, Local Now, Xumo and others. Some of them only work in their own country\n- The list of all channels takes less memory\n- Abaza TV is listed under Georgia\n\nWhen you press Watch, the picture starts small and turns to full quality some seconds later.\n\nSource code and README: https://github.com/xheavy0/FreeTV\n",
+      "published_at": "2026-12-31T18:37:27Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/freetv-v0.1.2",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "FreeTV-0.1.1-setup.exe",
-          "size": 21132311,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-setup.exe",
-          "digest": "sha256:5f96fdabe6115b4ac9e845263ea14987614c6f3dae472b788828cccfc68e4c34"
+          "name": "FreeTV-0.1.2-setup.exe",
+          "size": 21116434,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.2/FreeTV-0.1.2-setup.exe",
+          "digest": "sha256:a388013e81e30e4fd6b854530156d5134db32af957fe285eeb977a4cfdb1bd17"
         },
         {
-          "name": "FreeTV-0.1.1-win32-x64.zip",
-          "size": 32126420,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/FreeTV-0.1.1-win32-x64.zip",
-          "digest": "sha256:c4eecfc6cb835372f2f947dd93363038c681bcbf770525d35c4b849efb78d849"
+          "name": "FreeTV-0.1.2-win32-x64.zip",
+          "size": 31264270,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.2/FreeTV-0.1.2-win32-x64.zip",
+          "digest": "sha256:9a18de234c8ff215da03767ec4fa38d6273314e67f3ffac279474fc08150a716"
         },
         {
           "name": "SHA256SUMS.txt",
           "size": 270,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/SHA256SUMS.txt",
-          "digest": "sha256:9e93c994d0891e9ee805ebfc99f3ac0fc0e4ab0dac3e645be8260d8e6080d61c"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.2/SHA256SUMS.txt",
+          "digest": "sha256:faffe429dd225bb5d89cbd16f36b2632ddc2d88c0b90cf78c0e220fbca51d7ff"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 359,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.1/toolbox-manifest.json",
-          "digest": "sha256:efcdf78ad2ee70b1158b49b6967f45b56adcf3c6d86951f0b68e8ae22bb4e85c"
+          "size": 358,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/freetv-v0.1.2/toolbox-manifest.json",
+          "digest": "sha256:8d8844650c9b98b0ebd68b77d6bbab1d722a8badff776dfe10a3e473bd9331ce"
         }
       ]
     },
