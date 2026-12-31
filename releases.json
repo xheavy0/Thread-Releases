@@ -5,7 +5,8 @@
       "xheavy0/ThreadOS",
       "xheavy0/Threadforge-Rust",
       "xheavy0/ThreadSpace",
-      "xheavy0/Threadlendar"
+      "xheavy0/Threadlendar",
+      "xheavy0/ThreadAgentFlow"
     ],
     "schemaVersion": 1,
     "apps": [
@@ -249,19 +250,6 @@
         },
         "name": "VulnWatch",
         "description": "Local vulnerability dashboard: matches your projects' lockfiles against OSV and GitHub advisories, rated with CVSS, EPSS and CISA KEV.",
-        "category": "desktop"
-      },
-      {
-        "repository": "xheavy0/ThreadAgentFlow",
-        "releaseRepository": "xheavy0/Thread-Releases",
-        "appUserModelId": "com.threadagentflow.desktop",
-        "shortcutIcon": "icon.ico",
-        "logo": {
-          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c.png",
-          "sha256": "2abf3729e5d86b966f4cc69ec7d1232d0e4a59b1aebb43401b4563d9d8d6076c"
-        },
-        "name": "ThreadAgentFlow",
-        "description": "Build visual workflows and chat with AI agents, tools and persistent memory.",
         "category": "desktop"
       },
       {
@@ -1163,41 +1151,6 @@
           "size": 3918460,
           "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadwatch-v0.1.2/VulnWatch-0.1.2-windows-x64-setup.exe",
           "digest": "sha256:481cb8b2535417941de97b90e99d8df716f76dfc3793cae7456dc3d1c11ab8da"
-        }
-      ]
-    },
-    {
-      "repository": "xheavy0/ThreadAgentFlow",
-      "tag_name": "threadagentflow-v0.1.0",
-      "body": "ThreadAgentFlow's first Windows desktop release, built with Tauri 2 and Rust.\n\n- Visual workflow editor with branches, loops, schedules, local webhooks, waits and execution history.\n- OpenAI and Anthropic through API keys or installed official Codex/Claude subscription clients.\n- AI agents with calculator, knowledge and HTTP tools; persistent conversation memory.\n- Direct agent chat, Chat Trigger workflows and live response streaming.\n- Durable local execution, encrypted credential vault and conversation storage.\n- Thread ecosystem branding across the app, executable and installer.\n\n**Windows x64:** download `ThreadAgentFlow_0.1.0_x64-setup.exe`. The installer includes\nthe Node runtime and can install WebView2. Official Codex/Claude clients and sign-in\nare needed only for subscription mode.\n\n**ThreadBox:** the `win32-x64.zip` and `toolbox-manifest.json` provide a complete\nportable package. Direct ZIP use requires WebView2 already installed. Keep the\n`runtime` folder beside `threadagentflow.exe`.\n\nData is kept in `%APPDATA%\\com.threadagentflow.desktop`, separate from installation\nfiles. Close the app before backing up that entire folder, including `vault.key`.\n\nThe installer is unsigned. Windows x64 is the supported platform. The app is a\nlocal workflow system and does not provide full n8n compatibility or its complete\nintegration catalog. Closing the app stops schedules until it is reopened.\n\nChecksums for all downloads are provided in `SHA256SUMS.txt`.\n",
-      "published_at": "2026-10-23T17:38:58Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadagentflow-v0.1.0",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 292,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadagentflow-v0.1.0/SHA256SUMS.txt",
-          "digest": "sha256:8d2b05e85303c85a004852e0676a58c133e0df7ade6a45c269d727a3e79fb912"
-        },
-        {
-          "name": "ThreadAgentFlow-0.1.0-win32-x64.zip",
-          "size": 39824004,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadagentflow-v0.1.0/ThreadAgentFlow-0.1.0-win32-x64.zip",
-          "digest": "sha256:9e4998ef73b69ec27068f4f77041f49514c07380e7bd613b06bedb82d158ef46"
-        },
-        {
-          "name": "ThreadAgentFlow_0.1.0_x64-setup.exe",
-          "size": 26272668,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadagentflow-v0.1.0/ThreadAgentFlow_0.1.0_x64-setup.exe",
-          "digest": "sha256:8b89060ab3b40951b074318ddab54077bec01cd3d937318204d7cac400b2c1ce"
-        },
-        {
-          "name": "toolbox-manifest.json",
-          "size": 377,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadagentflow-v0.1.0/toolbox-manifest.json",
-          "digest": "sha256:73851e231885d3b931dd7c4f7497efbc95acbce70206ad4bf9b268e131ae59a7"
         }
       ]
     },
