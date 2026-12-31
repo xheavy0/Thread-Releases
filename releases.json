@@ -521,6 +521,17 @@
         "name": "Free TV",
         "description": "The world's free TV channels in one app: 12,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/ThreadPlayer-Blood",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/db6e88b73e4cf495cec39910f16793604337e6c4362f2edf74b6166505729c99.png",
+          "sha256": "db6e88b73e4cf495cec39910f16793604337e6c4362f2edf74b6166505729c99"
+        },
+        "name": "ThreadPlayer Blood Experimental",
+        "description": "Experimental: a small video player written in the Blood programming language. For everyday watching, use ThreadPlayer.",
+        "category": "desktop"
       }
     ]
   },
@@ -1536,24 +1547,24 @@
     },
     {
       "repository": "xheavy0/ThreadPlayer",
-      "tag_name": "threadplayer-v0.2.3",
-      "body": "## ThreadPlayer 0.2.3\r\n\r\n- ThreadPlayer opens much faster. The window appears right away and VLC loads in the background, instead of holding the window back.\r\n- The first start after an update prepares VLC's plugin list once. Later starts reuse it.\r\n- Playback is lighter. The hidden mini player no longer copies every video frame a second time.\r\n- Saving the library or reading a slow drive no longer freezes the window.\r\n- The mini player has a next button that skips to the following file in your play queue, just like the N key. It works in both Classic and Minimal controls, including when the mini player is locked.\r\n\r\nFor Windows x64 with WebView2. Update in ThreadBox or extract the entire ZIP and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it.\r\n",
-      "published_at": "2026-12-31T10:42:36Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.3",
+      "tag_name": "threadplayer-v0.2.4",
+      "body": "## ThreadPlayer 0.2.4\r\n\r\n- The ThreadPlayer logo with moving film now shows while the app starts, instead of an empty dark window. It leaves as soon as the first screen is ready and does not make the start longer.\r\n- Keyboard shortcuts with letters, such as M, F, P and Ctrl+O, now work with Georgian and other non-Latin keyboard layouts.\r\n\r\nFor Windows x64 with WebView2. Update in ThreadBox or extract the entire ZIP and run ThreadPlayer.exe. Keep the vlc folder and ffmpeg.exe next to it.\r\n",
+      "published_at": "2026-12-31T11:39:13Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadplayer-v0.2.4",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
-          "name": "ThreadPlayer-0.2.3-win32-x64.zip",
-          "size": 113632656,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.3/ThreadPlayer-0.2.3-win32-x64.zip",
-          "digest": "sha256:4719b2909ebaed04b2b4282ad639c6c151df68c6a3452e79718db770c93bf51b"
+          "name": "ThreadPlayer-0.2.4-win32-x64.zip",
+          "size": 113633794,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.4/ThreadPlayer-0.2.4-win32-x64.zip",
+          "digest": "sha256:f90907591c24b62b9b6cb4361d336adfb117f6780159a7ab229048060254af5f"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 378,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.3/toolbox-manifest.json",
-          "digest": "sha256:8468d9969d2297a3829e6cdc3c04aa0f46abadcf5ce6aa9a946b14946da23703"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadplayer-v0.2.4/toolbox-manifest.json",
+          "digest": "sha256:b3284b008622f130ca03e77e1916209ed5f08b42a56d5f28c38fea2151e09e19"
         }
       ]
     },
