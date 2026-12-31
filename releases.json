@@ -1512,36 +1512,36 @@
     },
     {
       "repository": "xheavy0/Threadbots",
-      "tag_name": "threadbots-v0.4.7",
-      "body": "## Threadbot 0.4.7 for Windows x64\n\nChoose from **139 animated faces** in **New Bot**, **Change picture** or **Settings → Appearance**. The gallery adds 20 plush characters, 28 flat and felt designs and eight gradient portraits. Each Bot flips once when it starts thinking. Reduced motion keeps the portrait still during the flip.\n\nOpen **Workspace tools** in the sidebar to pause and edit queued messages, branch a conversation, review condensed history or plan your day. You can now schedule multi-Bot workflows with approval steps, share a channel between Bots and update instructions for several Bots together.\n\nConnect an OpenAI-compatible endpoint, choose backup models for routine tasks or try the optional MCP and ACP integrations. The optional Google Meet extension can collect visible captions for a private summary. Ask participants for consent before sharing captions.\n\n### Install\n\nOpen **Updates → Threadbot** in ThreadBox, or choose **All Apps → Threadbot** for a first installation. ThreadBox checks the ZIP against the SHA-256 in `toolbox-manifest.json`.\n\nFor a standalone installation, close Threadbot and run `Threadbots-Windows-0.4.7-setup.exe`. The installer is unsigned and Windows may show a SmartScreen warning.\n\n### Artwork license\n\nThe 47 original Bloub plush image files and associated character poses are for noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Both packages include the terms and third-party notices.\n\nRequired Notice: Copyright 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością.\n\nRequired Notice: For a commercial license, contact licenses@openbot.run.\r\n",
-      "published_at": "2026-12-30T21:13:54Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.7",
+      "tag_name": "threadbots-v0.4.8",
+      "body": "## Threadbot 0.4.8 for Windows x64\n\nOpen **Settings** from your profile in the main workspace. The floating panel keeps Activity, Chat, Files, mute and close. The separate settings window and its tray shortcut are gone. Manage Claude Code hooks, the session chat account and monitored services under **Settings → Models and accounts → Service connections**.\n\n### Fixes\n\n- Greetings and profile questions no longer trigger a warning about a previous file read. Threadbot still checks that it has read a file before describing its contents.\n- Queued messages and saved tasks stay in the outbox until Threadbot confirms delivery. Retrying an acknowledged request restores the original message without running it twice.\n- Late replies and file transfers can no longer overwrite a newer conversation. Closing the floating panel during a permission request returns the decision to the terminal.\n- Switching Bots on a paired phone keeps each draft with its conversation. A delayed reply cannot clear a newer draft.\n- Shuffle respects your saved tint and the Original colors option. Phone portraits stay still when reduced motion or Battery Saver is on.\n\n### Install\n\nOpen **Updates → Threadbot** in ThreadBox, or choose **All Apps → Threadbot** for a first installation. ThreadBox checks the ZIP against the SHA-256 in `toolbox-manifest.json`.\n\nFor a standalone installation, close Threadbot and run `Threadbots-Windows-0.4.8-setup.exe`. The installer is unsigned and Windows may show a SmartScreen warning.\n\n### Artwork license\n\nThe 47 original Bloub plush image files and associated character poses are for noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Both packages include the terms and third-party notices.\n\nRequired Notice: Copyright 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością.\n\nRequired Notice: For a commercial license, contact licenses@openbot.run.\n",
+      "published_at": "2026-12-31T11:42:20Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadbots-v0.4.8",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 285,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/SHA256SUMS.txt",
-          "digest": "sha256:4018459e7e6005cc9fd6e3cf3691b939f303e53cf8d2587492ae86b008453bf7"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.8/SHA256SUMS.txt",
+          "digest": "sha256:f09988787167ebbfb3a7b7a3e9352778fd126bb76a28cd2f2314a9a4c3b0a3f1"
         },
         {
-          "name": "Threadbot-0.4.7-win32-x64.zip",
-          "size": 22956173,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/Threadbot-0.4.7-win32-x64.zip",
-          "digest": "sha256:e801ce0f365399ef54f17b03ec5cd28dffecb348e296c23cd92cc6aab7b9c338"
+          "name": "Threadbot-0.4.8-win32-x64.zip",
+          "size": 22941269,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.8/Threadbot-0.4.8-win32-x64.zip",
+          "digest": "sha256:f3fcd4f0c1ddd9d5c07d06891a542a5f22f024a865bf564c8b0c8252b2749f59"
         },
         {
-          "name": "Threadbots-Windows-0.4.7-setup.exe",
-          "size": 19980280,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/Threadbots-Windows-0.4.7-setup.exe",
-          "digest": "sha256:5da5c727b70a9543e7d3d4a0f534ede9a3996bcae53d1cc305b9905760d52b82"
+          "name": "Threadbots-Windows-0.4.8-setup.exe",
+          "size": 19716727,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.8/Threadbots-Windows-0.4.8-setup.exe",
+          "digest": "sha256:6b58f6417e2426a3f8ccf52d42bf55f30f1d094e94b64c9980a4dfaf9f6cd9db"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 418,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.7/toolbox-manifest.json",
-          "digest": "sha256:432c5585dd918ca8bdb0e69440663ed39d23ff4d62721df7d5ddbe4be6f31e63"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadbots-v0.4.8/toolbox-manifest.json",
+          "digest": "sha256:3767ba5928aaa9a8c6ed697d953d5d39d9321041be04719527de99766621fcd1"
         }
       ]
     },
