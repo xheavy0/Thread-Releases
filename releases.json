@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "catalog": {
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace",
+      "xheavy0/Threadlendar",
+      "xheavy0/ThreadAgentFlow"
+    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -560,13 +567,6 @@
         "description": "ThreadLabs local network dashboard, traffic monitoring and VMware management",
         "category": "project"
       }
-    ],
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace",
-      "xheavy0/Threadlendar",
-      "xheavy0/ThreadAgentFlow"
     ]
   },
   "releases": [
@@ -1616,36 +1616,42 @@
     },
     {
       "repository": "xheavy0/ThreadCreator",
-      "tag_name": "threadcreator-v0.1.0",
-      "body": "## ThreadCreator 0.1.0 · Windows x64\n\nFirst public Windows release of **ThreadCreator** — open-source 2D/3D level, race track, and vehicular combat arena blueprint creator built with Rust, Tauri v2, WebGL2, and a live MCP bridge for AI agents.\n\n### Highlights\n\n- **Interactive 2D/3D Studio**: WebGL2 3D & 2D top-down views, Quad View, camera bookmarks/viewfinder, world moods, biomes, weather VFX, and full English & Georgian UI.\n- **Road & Spline Editing**: Draw circuits, open roads, bridges, tunnels, rivers, railways, and plazas; single/multi-point selection with elevation strip arrows; straighten between two points (`Shift+Click`), cut lengthwise into two halves (`Shift+C`), lay road ends onto edges (`M` or drag), and sealed edge joints.\n- **Objects, Spawns & Hierarchy**: Race / Battle Arena / Open World / Challenge spawns (drag to aim), copy-drag (`Ctrl+Alt+Left drag`), lock/unlock (`Ctrl+L`), ground following lifted objects, gizmo handle pivot/center modes, outliner drag-to-reorder, `F2` rename, empty child, paste as child, default parent, and auto-sort into groups.\n- **Files & Interop**: Open RaceEdit `.json` maps, drag-and-drop `.json` files onto the window, and export complete AI Reference Blueprint Packs (`BLUEPRINT.md`, `level_spec.json`, `greybox_3d.obj`, camera PNGs).\n- **Live MCP Bridge (`threadtrack`)**: Built-in stdio MCP server with one-click setup for Claude Code, Codex, and Antigravity, including `track_edit_road` and `track_arrange_objects`.\n\nSource code and README: https://github.com/xheavy0/ThreadCreator\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2026-12-30T22:35:01Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcreator-v0.1.0",
+      "tag_name": "threadcreator-v0.3.0",
+      "body": "## ThreadCreator 0.3.0 · Windows x64 (Native Rust + Rune GPU)\n\nA complete native rewrite of ThreadCreator moving off Tauri / WebView2 onto pure **Rust**, **[Rune](https://github.com/anomalyco/rune)** GPU UI, and custom WGSL 3D rendering via **`rune-gpu`** (DirectX 12 on Windows, Metal on macOS, Vulkan on Linux) — **zero browser runtime required**.\n\n### Highlights\n\n- **100% Native GPU Architecture**: Replaced the entire WebView2 + JavaScript frontend with a single standalone Rust executable powered by Rune and DirectX 12 (`rune-gpu`), keeping the exact **Matte Obsidian & Crisp White** studio layout, all 102 original 24×24 duotone vector SVG icons, and full **Georgian (`ka`) / English (`en`)** UI parity.\n- **Custom WGSL 3D & Vector 2D Engine**: Hardware-accelerated 3D perspective/orthographic rendering, 4-pane **Quad View**, camera bookmarks & viewfinder PIP, live GPU PNG readback for Blueprint Packs and MCP screenshots, 3D/2D transform gizmos, and multi-point amber elevation profile editing.\n- **Redesigned Fixed-Size Settings Studio (`900×620`)**: Enlarged two-column Settings window (General / Keyboard Shortcuts / MCP AI Agents) locked to a consistent `900×620` frame across every tab, featuring official **Claude Code**, **Codex**, and **Antigravity** brand SVG logos in the MCP panel.\n- **Polished Performance & Low Memory Footprint**: Zero-copy `Rc<RoadGeo>` spline geometry caching, dynamic pruning of inactive offscreen GPU targets, automatic GPU vertex buffer compaction, off-thread crash-safe autosave, bounded undo/redo history, and near-0% idle CPU (~116 MB working set at rest).\n- **Live MCP Bridge (`threadtrack`)**: Full backward compatibility with all 15 MCP tools and one-click connect for **Claude Code**, **Codex**, and **Antigravity**.\n\nSource code and README: https://github.com/xheavy0/ThreadCreator\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2027-01-01T17:24:10Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcreator-v0.3.0",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "size": 100,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.1.0/SHA256SUMS.txt",
-          "digest": "sha256:d427eaa4f65f9a2a48f51ff98067eb366c115b5108ed1cc17c5a7455efc6f063"
+          "size": 203,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/SHA256SUMS.txt",
+          "digest": "sha256:932825b87a5a143382f6d034147e8b108627f5709975845812ba5444131eeee1"
         },
         {
-          "name": "ThreadCreator-0.1.0-win32-x64.zip",
-          "size": 3266674,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.1.0/ThreadCreator-0.1.0-win32-x64.zip",
-          "digest": "sha256:62e20d04ce7861ca4741a43d24035e7b7d1a653aeb112b2a43f195c6efcbfb0b"
+          "name": "ThreadCreator-0.3.0-win32-x64.zip",
+          "size": 20096643,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator-0.3.0-win32-x64.zip",
+          "digest": "sha256:3b9cb604de65d2844a51e243638486a801d1091cc99c5bb462f0b71a73970546"
         },
         {
-          "name": "ThreadCreator_0.1.0_x64-setup.exe",
-          "size": 2627967,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.1.0/ThreadCreator_0.1.0_x64-setup.exe",
-          "digest": "sha256:91cae30cf50e44bac9af50b5f75d5c9559afa20d1b4f95c4661a215563696f30"
+          "name": "ThreadCreator_0.3.0_x64-portable.zip",
+          "size": 19674725,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator_0.3.0_x64-portable.zip",
+          "digest": "sha256:a582f4e0fdaae2fb3b26f43c58822cbcb24f6610ed560ca6f664dfc0188c8354"
+        },
+        {
+          "name": "ThreadCreator_0.3.0_x64-setup.exe",
+          "size": 13915594,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator_0.3.0_x64-setup.exe",
+          "digest": "sha256:f621ea4bc53abb8313d22b9e4f90d46dadba7490ed3190a0c5ab1cb1138c3311"
         },
         {
           "name": "toolbox-manifest.json",
-          "size": 415,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.1.0/toolbox-manifest.json",
-          "digest": "sha256:044f169849e15e112e7a0c62b8b90085815f8ee5eeca7a1ec5c29d5313c04a88"
+          "size": 420,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/toolbox-manifest.json",
+          "digest": "sha256:2f19e15fa197b7c6888835de34e5de3c726b9574a40d2662554e3b16f7660c50"
         }
       ]
     },
