@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "catalog": {
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace",
-      "xheavy0/Threadlendar",
-      "xheavy0/ThreadAgentFlow"
-    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -495,7 +488,7 @@
           "sha256": "8ed8355e3f03d8ca0d573b570002fe179bba9160b70588156fd3791ab046dc81"
         },
         "name": "ThreadCreator",
-        "description": "Open-source 2D/3D Level, Track & Arena Blueprint Creator built with Rust, Tauri v2, WebGL2 & live MCP for AI agents",
+        "description": "Open-source 2D/3D Level, Track & Arena Blueprint Creator built natively with Pure Rust, Rune GPU UI & live MCP for AI agents",
         "category": "desktop"
       },
       {
@@ -567,6 +560,13 @@
         "description": "ThreadLabs local network dashboard, traffic monitoring and VMware management",
         "category": "project"
       }
+    ],
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace",
+      "xheavy0/Threadlendar",
+      "xheavy0/ThreadAgentFlow"
     ]
   },
   "releases": [
