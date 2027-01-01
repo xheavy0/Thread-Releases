@@ -1616,42 +1616,42 @@
     },
     {
       "repository": "xheavy0/ThreadCreator",
-      "tag_name": "threadcreator-v0.3.0",
-      "body": "## ThreadCreator 0.3.0 · Windows x64 (Native Rust + Rune GPU)\n\nA complete native rewrite of ThreadCreator moving off Tauri / WebView2 onto pure **Rust**, **[Rune](https://github.com/anomalyco/rune)** GPU UI, and custom WGSL 3D rendering via **`rune-gpu`** (DirectX 12 on Windows, Metal on macOS, Vulkan on Linux) — **zero browser runtime required**.\n\n### Highlights\n\n- **100% Native GPU Architecture**: Replaced the entire WebView2 + JavaScript frontend with a single standalone Rust executable powered by Rune and DirectX 12 (`rune-gpu`), keeping the exact **Matte Obsidian & Crisp White** studio layout, all 102 original 24×24 duotone vector SVG icons, and full **Georgian (`ka`) / English (`en`)** UI parity.\n- **Custom WGSL 3D & Vector 2D Engine**: Hardware-accelerated 3D perspective/orthographic rendering, 4-pane **Quad View**, camera bookmarks & viewfinder PIP, live GPU PNG readback for Blueprint Packs and MCP screenshots, 3D/2D transform gizmos, and multi-point amber elevation profile editing.\n- **Redesigned Fixed-Size Settings Studio (`900×620`)**: Enlarged two-column Settings window (General / Keyboard Shortcuts / MCP AI Agents) locked to a consistent `900×620` frame across every tab, featuring official **Claude Code**, **Codex**, and **Antigravity** brand SVG logos in the MCP panel.\n- **Polished Performance & Low Memory Footprint**: Zero-copy `Rc<RoadGeo>` spline geometry caching, dynamic pruning of inactive offscreen GPU targets, automatic GPU vertex buffer compaction, off-thread crash-safe autosave, bounded undo/redo history, and near-0% idle CPU (~116 MB working set at rest).\n- **Live MCP Bridge (`threadtrack`)**: Full backward compatibility with all 15 MCP tools and one-click connect for **Claude Code**, **Codex**, and **Antigravity**.\n\nSource code and README: https://github.com/xheavy0/ThreadCreator\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
-      "published_at": "2027-01-01T17:24:10Z",
-      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcreator-v0.3.0",
+      "tag_name": "threadcreator-v0.3.1",
+      "body": "## ThreadCreator 0.3.1 · Windows x64\n\nClean empty startup workspace, closable project tabs (including the last open tab), and English default startup with full Georgian switching preserved.\n\n### What's New & Fixed\n\n- **Clean Startup Without Auto-Loaded Map**: Removed the embedded `default_track.json` demo track and automatic demo map loading on launch. ThreadCreator now opens on a clean Matte Obsidian start workspace where you can click **+ New Map**, **Open Track…**, or **Presets**.\n- **Close Any Open Project Tab**: Every open map project tab now always shows a close (`×`) button—including when only a single project tab is open—alongside **File → Close Project** (`Ctrl+W`) and an **Unsaved Changes** prompt with **Save & Close**, **Discard & Close**, and **Cancel**. Closing the last tab returns cleanly to the empty start workspace.\n- **English Default Language**: ThreadCreator now launches directly in **English** out of the box, while keeping instant switching to **ქართული (Georgian)** and back in **Settings → General**.\n\nSource code and README: https://github.com/xheavy0/ThreadCreator\n\n## Thread Toolbox\n\nThe Toolbox ZIP contains the application payload from the original release above, without rebuilding or running it. Install it through Thread Toolbox; the original downloads are also retained.\n",
+      "published_at": "2027-01-01T17:47:43Z",
+      "html_url": "https://github.com/xheavy0/Thread-Releases/releases/tag/threadcreator-v0.3.1",
       "draft": false,
       "prerelease": false,
       "assets": [
         {
           "name": "SHA256SUMS.txt",
           "size": 203,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/SHA256SUMS.txt",
-          "digest": "sha256:932825b87a5a143382f6d034147e8b108627f5709975845812ba5444131eeee1"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.1/SHA256SUMS.txt",
+          "digest": "sha256:c997693d47b71d7b33d1692e756d17df38b0781eb9420fb903d76242c9006d00"
         },
         {
-          "name": "ThreadCreator-0.3.0-win32-x64.zip",
-          "size": 20096643,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator-0.3.0-win32-x64.zip",
-          "digest": "sha256:3b9cb604de65d2844a51e243638486a801d1091cc99c5bb462f0b71a73970546"
+          "name": "ThreadCreator-0.3.1-win32-x64.zip",
+          "size": 20093823,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.1/ThreadCreator-0.3.1-win32-x64.zip",
+          "digest": "sha256:0949ef3291e71190d94bd941955227cf4e448900b26cc200976a6d580fee52cc"
         },
         {
-          "name": "ThreadCreator_0.3.0_x64-portable.zip",
-          "size": 19674725,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator_0.3.0_x64-portable.zip",
-          "digest": "sha256:a582f4e0fdaae2fb3b26f43c58822cbcb24f6610ed560ca6f664dfc0188c8354"
+          "name": "ThreadCreator_0.3.1_x64-portable.zip",
+          "size": 19670912,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.1/ThreadCreator_0.3.1_x64-portable.zip",
+          "digest": "sha256:962d054fad1564cfe41ceeb2372b768deba29f41b35fe2b940eccc5b748293d9"
         },
         {
-          "name": "ThreadCreator_0.3.0_x64-setup.exe",
-          "size": 13915594,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/ThreadCreator_0.3.0_x64-setup.exe",
-          "digest": "sha256:f621ea4bc53abb8313d22b9e4f90d46dadba7490ed3190a0c5ab1cb1138c3311"
+          "name": "ThreadCreator_0.3.1_x64-setup.exe",
+          "size": 13922016,
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.1/ThreadCreator_0.3.1_x64-setup.exe",
+          "digest": "sha256:a9d8063a78ba6ba99012a888b55bbaabe98349bade4560eca2d2c3f7cebe1404"
         },
         {
           "name": "toolbox-manifest.json",
           "size": 420,
-          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.0/toolbox-manifest.json",
-          "digest": "sha256:2f19e15fa197b7c6888835de34e5de3c726b9574a40d2662554e3b16f7660c50"
+          "browser_download_url": "https://github.com/xheavy0/Thread-Releases/releases/download/threadcreator-v0.3.1/toolbox-manifest.json",
+          "digest": "sha256:1c19a6f2a35f4b31f1a72a438c513e83e8ce3a1d217c2c092208c32eab7d6953"
         }
       ]
     },
