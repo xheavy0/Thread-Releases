@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "catalog": {
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace",
-      "xheavy0/Threadlendar",
-      "xheavy0/ThreadAgentFlow"
-    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -495,7 +488,7 @@
           "sha256": "8ed8355e3f03d8ca0d573b570002fe179bba9160b70588156fd3791ab046dc81"
         },
         "name": "ThreadCreator",
-        "description": "Open-source 2D/3D level, race track and vehicular combat arena blueprint creator with WebGL2 and live MCP for AI agents.",
+        "description": "Open-source 2D/3D Level, Track & Arena Blueprint Creator built with Rust, Tauri v2, WebGL2 & live MCP for AI agents",
         "category": "desktop"
       },
       {
@@ -533,7 +526,47 @@
         "name": "ThreadPlayer Blood Experimental",
         "description": "Experimental: a small video player written in the Blood programming language. For everyday watching, use ThreadPlayer.",
         "category": "desktop"
+      },
+      {
+        "repository": "xheavy0/ThreadBeat",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "name": "ThreadBeat",
+        "description": "",
+        "category": "project",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2d595252a0902b5334063e22eac1e63b70edd4b6ace491476f49b39a2b6be81d.png",
+          "sha256": "2d595252a0902b5334063e22eac1e63b70edd4b6ace491476f49b39a2b6be81d"
+        }
+      },
+      {
+        "repository": "xheavy0/Threadform-3D",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "name": "Threadform-3D",
+        "description": "",
+        "category": "project",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/c785ef98f8b411986157bbd2001c50c0a5e3fe00407770f979675ebcec167275.png",
+          "sha256": "c785ef98f8b411986157bbd2001c50c0a5e3fe00407770f979675ebcec167275"
+        }
+      },
+      {
+        "repository": "xheavy0/ThreadLabs",
+        "releaseRepository": "xheavy0/Thread-Releases",
+        "name": "ThreadLabs",
+        "description": "ThreadLabs local network dashboard, traffic monitoring and VMware management",
+        "category": "project",
+        "logo": {
+          "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/929377823e1985ce4617fb062a72149ce8151e0f067d27d5787282947720876c.png",
+          "sha256": "929377823e1985ce4617fb062a72149ce8151e0f067d27d5787282947720876c"
+        }
       }
+    ],
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace",
+      "xheavy0/Threadlendar",
+      "xheavy0/ThreadAgentFlow"
     ]
   },
   "releases": [

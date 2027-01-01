@@ -7,8 +7,8 @@
       "appUserModelId": "com.threadforge.app",
       "shortcutIcon": "resources/icon.ico",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/60e0686243ccb7a51d0dac1ecc92ee1f797a5e31828a2fa23a8eb01b9550a9f9.png",
-        "sha256": "60e0686243ccb7a51d0dac1ecc92ee1f797a5e31828a2fa23a8eb01b9550a9f9"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/23e53fab24a09ed33ae16d2597838a35845b43473413953ae06454bc2aab4020.png",
+        "sha256": "23e53fab24a09ed33ae16d2597838a35845b43473413953ae06454bc2aab4020"
       },
       "name": "Threadforge",
       "description": "Code editor and workspace for AI agents.",
@@ -19,8 +19,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "dev.threadmap.desktop",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891.png",
-        "sha256": "9d0b4d285573075e219a76b36ea8854bb798ef47a06b3f251292be53197e9891"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/41e44a7316ee0b2040cfa98f4288a13a49e9154eee6486b53562db69e1f9e320.png",
+        "sha256": "41e44a7316ee0b2040cfa98f4288a13a49e9154eee6486b53562db69e1f9e320"
       },
       "name": "ThreadMap",
       "description": "Local architecture maps, dependency graphs, and change tracking for your codebases.",
@@ -43,8 +43,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadshot.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16.png",
-        "sha256": "688a3e91addcf392c9f11ae9b0bc36e30bffc5c84f11c5ba815b87a7771f0a16"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/98ad900023ecaca378a6c5ade61df4fb612711bb86c3a1ba1f4450701e655121.png",
+        "sha256": "98ad900023ecaca378a6c5ade61df4fb612711bb86c3a1ba1f4450701e655121"
       },
       "name": "Threadshot",
       "description": "Capture your screen and annotate images.",
@@ -79,8 +79,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadaccount.desktop",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f2ae1f1741de5d61d09470847b4fd1e2d09a916273f55b0dab8476d0d6443a1d.png",
-        "sha256": "f2ae1f1741de5d61d09470847b4fd1e2d09a916273f55b0dab8476d0d6443a1d"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/22630d4f2b877c499b71cc4623c596f22805ed4311a6b8fe372d10d6f74a46b6.png",
+        "sha256": "22630d4f2b877c499b71cc4623c596f22805ed4311a6b8fe372d10d6f74a46b6"
       },
       "name": "ThreadAccount",
       "description": "Track Codex and Claude accounts, usage limits, and token analytics.",
@@ -104,8 +104,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadaura.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/283f6593438b3194bd77617aa88619a7a8b19ccef129da296cecd4edd2753cb3.png",
-        "sha256": "283f6593438b3194bd77617aa88619a7a8b19ccef129da296cecd4edd2753cb3"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/426f908883df497a64f3e6da1f31e810da534b2cd3fe5e310bc52c7a217fb937.png",
+        "sha256": "426f908883df497a64f3e6da1f31e810da534b2cd3fe5e310bc52c7a217fb937"
       },
       "name": "ThreadAura",
       "description": "Wallpapers, animations, and a scene editor.",
@@ -188,8 +188,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadboard.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/0a4f37210e9e870ea9544bd3d98fefedeb92f21950f2818d6fe9d83805bd0989.png",
-        "sha256": "0a4f37210e9e870ea9544bd3d98fefedeb92f21950f2818d6fe9d83805bd0989"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/741aba93f2ba8f933cbc57fea024f10d0f164ba9316da8849d50be794f1e18df.png",
+        "sha256": "741aba93f2ba8f933cbc57fea024f10d0f164ba9316da8849d50be794f1e18df"
       },
       "name": "ThreadBoard",
       "description": "A desktop GitHub client for repositories, pull requests, issues and Actions, with multiple accounts.",
@@ -295,8 +295,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threaddock.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/1ca0614c5233788b6d98a5259e43633886d207a29832da799faa40b0b10da488.png",
-        "sha256": "1ca0614c5233788b6d98a5259e43633886d207a29832da799faa40b0b10da488"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b1d85e94e9dddbf7f98c8f2c657175caba50a178beafb1d97bca7654651c318d.png",
+        "sha256": "b1d85e94e9dddbf7f98c8f2c657175caba50a178beafb1d97bca7654651c318d"
       },
       "name": "ThreadDock",
       "description": "Widget dock for Windows 11: 125 live widgets (AI limits, system, weather, music, GitHub, home network and more), the open and pinned apps of every monitor, and Clawd typing while Claude Code works.",
@@ -307,8 +307,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadplay.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6.png",
-        "sha256": "561740ef3a9270dbdef9f842b41d7caa485a4e2d6913bf8f651ec6954af9b6b6"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd.png",
+        "sha256": "8b68eb17934f9e0caeb08ed509980f605973c535b39b132b1dd41828f35613fd"
       },
       "name": "ThreadPlay",
       "description": "Skinnable local music player: tags, covers and synced lyrics, sound-reactive turntable, playlists and imports from YouTube, Spotify and Apple Music links.",
@@ -319,8 +319,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "com.threadgrab.app",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6.png",
-        "sha256": "746188be7d70e252b06e30b0d64862e06ff62934c40d6c75145760ff57808ed6"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe.png",
+        "sha256": "cbc1e07979ba2f144758c8fd37bc1329952bf41dd6777ddbd73f936522d59bbe"
       },
       "name": "ThreadGrab",
       "description": "Video and playlist downloader: YouTube, Vimeo and 1,800+ sites (or any page with a video) in the best quality, kept in a library that plays in VLC with one click.",
@@ -331,8 +331,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "app.thread3d.desktop",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97.png",
-        "sha256": "b8353db107bf89715b1e4e0a1e5636052d009c3db21057437f3dca91c6f3ea97"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/c7b911f2f4fa9b76ce78d320a554e2d5c906679cc48d0d9ab63b84b9455ad560.png",
+        "sha256": "c7b911f2f4fa9b76ce78d320a554e2d5c906679cc48d0d9ab63b84b9455ad560"
       },
       "name": "Thread3D",
       "description": "Local 3D asset browser: your models, PBR materials, HDRIs and textures with previews, imported with one click into Blender, Cinema 4D, Houdini, Maya, 3ds Max, Unreal Engine and Substance Painter, plus Forge, an AI chat next to your 3D apps.",
@@ -434,8 +434,8 @@
       "releaseRepository": "xheavy0/Thread-Releases",
       "appUserModelId": "app.slopcord.desktop",
       "logo": {
-        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/11fe96a56c03cf9dc5f1a27856513a08cf5b4b15ea1774066925d20762bb71c4.png",
-        "sha256": "11fe96a56c03cf9dc5f1a27856513a08cf5b4b15ea1774066925d20762bb71c4"
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/f205a513ca46165e45692bbc2b691abde79ba649a1178a0f25b8477b00eb31f9.png",
+        "sha256": "f205a513ca46165e45692bbc2b691abde79ba649a1178a0f25b8477b00eb31f9"
       },
       "name": "Slopcord",
       "description": "Chat, voice calls and screen sharing with friends on a private server.",
@@ -486,7 +486,7 @@
         "sha256": "8ed8355e3f03d8ca0d573b570002fe179bba9160b70588156fd3791ab046dc81"
       },
       "name": "ThreadCreator",
-      "description": "Open-source 2D/3D level, race track and vehicular combat arena blueprint creator with WebGL2 and live MCP for AI agents.",
+      "description": "Open-source 2D/3D Level, Track & Arena Blueprint Creator built with Rust, Tauri v2, WebGL2 & live MCP for AI agents",
       "category": "desktop"
     },
     {
@@ -501,6 +501,62 @@
       "name": "ThreadRelay",
       "description": "Build and run visual workflows with Stories and Node Studio. Connect APIs, webhooks, schedules and AI agents.",
       "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/FreeTV",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "appUserModelId": "app.freetv.desktop",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605.png",
+        "sha256": "cf3d30f4f186e740e582cb0297cffbfeec29ef8b06288a49f8b9fd5468b85605"
+      },
+      "name": "Free TV",
+      "description": "The world's free TV channels in one app: 15,000+ channels from 180+ countries, pause and rewind live TV, country and category filters.",
+      "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadPlayer-Blood",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/db6e88b73e4cf495cec39910f16793604337e6c4362f2edf74b6166505729c99.png",
+        "sha256": "db6e88b73e4cf495cec39910f16793604337e6c4362f2edf74b6166505729c99"
+      },
+      "name": "ThreadPlayer Blood Experimental",
+      "description": "Experimental: a small video player written in the Blood programming language. For everyday watching, use ThreadPlayer.",
+      "category": "desktop"
+    },
+    {
+      "repository": "xheavy0/ThreadBeat",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "name": "ThreadBeat",
+      "description": "",
+      "category": "project",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/2d595252a0902b5334063e22eac1e63b70edd4b6ace491476f49b39a2b6be81d.png",
+        "sha256": "2d595252a0902b5334063e22eac1e63b70edd4b6ace491476f49b39a2b6be81d"
+      }
+    },
+    {
+      "repository": "xheavy0/Threadform-3D",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "name": "Threadform-3D",
+      "description": "",
+      "category": "project",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/c785ef98f8b411986157bbd2001c50c0a5e3fe00407770f979675ebcec167275.png",
+        "sha256": "c785ef98f8b411986157bbd2001c50c0a5e3fe00407770f979675ebcec167275"
+      }
+    },
+    {
+      "repository": "xheavy0/ThreadLabs",
+      "releaseRepository": "xheavy0/Thread-Releases",
+      "name": "ThreadLabs",
+      "description": "ThreadLabs local network dashboard, traffic monitoring and VMware management",
+      "category": "project",
+      "logo": {
+        "url": "https://raw.githubusercontent.com/xheavy0/Thread-Releases/main/logos/929377823e1985ce4617fb062a72149ce8151e0f067d27d5787282947720876c.png",
+        "sha256": "929377823e1985ce4617fb062a72149ce8151e0f067d27d5787282947720876c"
+      }
     }
   ],
   "excludedRepositories": [
