@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "catalog": {
-    "excludedRepositories": [
-      "xheavy0/ThreadOS",
-      "xheavy0/Threadforge-Rust",
-      "xheavy0/ThreadSpace",
-      "xheavy0/Threadlendar",
-      "xheavy0/ThreadAgentFlow"
-    ],
     "schemaVersion": 1,
     "apps": [
       {
@@ -567,6 +560,13 @@
         "description": "ThreadLabs local network dashboard, traffic monitoring and VMware management",
         "category": "project"
       }
+    ],
+    "excludedRepositories": [
+      "xheavy0/ThreadOS",
+      "xheavy0/Threadforge-Rust",
+      "xheavy0/ThreadSpace",
+      "xheavy0/Threadlendar",
+      "xheavy0/ThreadAgentFlow"
     ]
   },
   "releases": [
